@@ -27,7 +27,8 @@ def transition_render(plan, output):
     for boundary in transitions:
         name = boundary["type"]
         frames = boundary["frames"]
-        if name not in TRANSITIONS or type(frames) is not int or not 2 <= frames <= 2*fps:
+        if type(frames) is not int or not ((name == "cut" and frames == 0) or
+                                          (name in TRANSITIONS and 2 <= frames <= 2*fps)):
             raise ValueError("Invalid transition type or frame count")
         names.append(name)
         overlaps.append(frames)
@@ -52,8 +53,12 @@ def transition_render(plan, output):
         video, audio = "v0", "a0"
         for i, (name, frames) in enumerate(zip(names,overlaps), start=1):
             start = (counter-frames)/fps
-            graph += [f"[{video}][v{i}]xfade=transition={name}:duration={frames/fps:.9f}:offset={start:.9f}[x{i}]",
-                      f"[{audio}][a{i}]acrossfade=ns={frames*48000//fps}:c1=tri:c2=tri[m{i}]"]
+            if name == "cut":
+                graph += [f"[{video}][v{i}]concat=n=2:v=1:a=0,settb=1/{fps},setpts=N[x{i}]",
+                          f"[{audio}][a{i}]concat=n=2:v=0:a=1,asetpts=N/SR/TB[m{i}]"]
+            else:
+                graph += [f"[{video}][v{i}]xfade=transition={name}:duration={frames/fps:.9f}:offset={start:.9f}[x{i}]",
+                          f"[{audio}][a{i}]acrossfade=ns={frames*48000//fps}:c1=tri:c2=tri[m{i}]"]
             video, audio = f"x{i}", f"m{i}"
             counter += durations[i]-frames
         candidate = Path(scratch) / "out.mp4"

@@ -1,6 +1,6 @@
-# Universal Content Studio v0.3 with core workflow updates
+# Universal Content Studio
 
-This folder extends the v0.3 skill with FFmpeg editing, render review, provider analytics and a brand learning journal. See [the handoff](HANDOFF.md) for the evidence and open work.
+This folder contains the Agent Skill and checksum-verified installer. Start with [SKILL.md](SKILL.md). Use [creative finishing](references/creative-finishing.md) for story beats, editorial titles, stems, loudness mastering and review.
 
 ## Local editing
 

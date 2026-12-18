@@ -133,13 +133,13 @@ def report(db):
         if r['watch_fraction'] is not None and r['watch_fraction']<.35: r['hypotheses'].append('Explore hook and pacing; inspect retention curve and compare similar-length posts. Threshold is heuristic, not platform rule.')
         if r['impressions'] is None: r['hypotheses'].append('Reach cannot be diagnosed without distribution metrics.')
     return rows
-def hyperframes(project,out):
+def hyperframes(project,out,*,runtime=None,fps=None):
     project=P(project).resolve(strict=True); out=P(out).resolve()
-    exe=shutil.which('hyperframes')
+    exe=shutil.which('hyperframes') if runtime is None else None
     if exe and P(exe).suffix.lower() not in {'.cmd','.bat'}:
         command=[exe]
     else:
-        installed=project/'node_modules'/'hyperframes'
+        installed=(P(runtime).resolve(strict=True) if runtime else project)/'node_modules'/'hyperframes'
         node=shutil.which('node')
         if not node or not (installed/'package.json').is_file():
             raise RuntimeError('HyperFrames not found. Use an audited project-local installation on Windows.')
@@ -150,10 +150,22 @@ def hyperframes(project,out):
         command=[node,str(entry)]
     if out.exists(): raise ValueError('output exists')
     if out.suffix.lower() != '.mp4': raise ValueError('output must be a new MP4')
-    run(command+['check'],cwd=project)
+    check_options = ['--samples=5', '--at-transitions', '--max-transition-samples=12'] if runtime else []
+    try:
+        run(command+['check',*check_options],cwd=project,encoding='utf-8',errors='replace')
+    except subprocess.CalledProcessError as error:
+        diagnostic = (error.stderr or error.stdout or '')[-2500:]
+        raise RuntimeError(f'HyperFrames check failed: {diagnostic}') from error
     with tempfile.TemporaryDirectory() as folder:
         temporary=P(folder)/'render.mp4'
-        run(command+['render','--output',str(temporary)],cwd=project)
+        options = ['--fps',str(fps)] if fps is not None else []
+        if runtime:
+            options += ['--workers','2']
+        try:
+            run(command+['render','--output',str(temporary),*options],cwd=project,encoding='utf-8',errors='replace')
+        except subprocess.CalledProcessError as error:
+            diagnostic = (error.stderr or error.stdout or '')[-2500:]
+            raise RuntimeError(f'HyperFrames render failed: {diagnostic}') from error
         verified=probe(temporary)
         if not any(s['codec_type']=='video' for s in verified['streams']):
             raise ValueError('HyperFrames did not produce a video stream')

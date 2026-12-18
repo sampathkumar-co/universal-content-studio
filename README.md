@@ -4,14 +4,14 @@
 
 Universal Content Studio brings video editing, motion graphics, media analysis, content strategy, and performance intelligence into a single modular workflow for **Codex** and **Claude Code**. It coordinates existing tools rather than attempting to replace professional editing software.
 
-> **Project status:** v0.4 development release. The local build has been reported to pass 20 automated tests across two installed skill copies, with 24 prior technical benchmark renders. The full v0.4 source and release assets have not yet been uploaded to this GitHub repository. Reports of successful local tests are not GitHub CI results.
+> **Project status:** The creative development build is on `integration/creative-editing`. The research archive and paired comparisons are on [`research/real-footage-audit`](https://github.com/sampathkumar-co/universal-content-studio/tree/research/real-footage-audit/research/ucs-audit). Check GitHub Actions for CI status on the exact commit you install.
 
 ## What it does
 
 | Area | Capabilities |
 | --- | --- |
-| Creative planning | Shot selection, concept development, luxury/product video guides, reference pacing and colour workflows |
-| Video production | FFmpeg editing, transitions, speed and colour controls, captions, audio processing, and HyperFrames motion graphics |
+| Creative planning | Brief-aware shot selection, narrative beats, timed music accents, reference composition and guarded colour |
+| Video production | FFmpeg edits and transitions, selectable captions, local HyperFrames titles, multibus sound mixing, ducking and measured mastering |
 | Editable workflows | FCPXML timeline export for compatible editors; live DaVinci Resolve import remains to be verified |
 | Visual analysis | Scene and frame analysis, tracking, masks, following crops, and technical render checks |
 | Voice and sound | Audio inspection and local Telugu narration experiments; native-speaker listening review remains open |
@@ -38,9 +38,16 @@ It is **not** a new video editor, website, SaaS service or mandatory paid subscr
 
 ## Installation
 
-**The public source package is not yet present in this repository.** Until the audited release is uploaded, installation from a GitHub clone is not available. The latest locally prepared archive is named `universal-content-studio-v0.4.zip`.
+Install the development skill from a fresh checkout. Use Python 3.11 or later. Provide an existing project directory distinct from the checkout when you want to keep the source tree clean.
 
-Once the release contents are published, the supported installation procedure and required tool versions will be documented here. In general, Codex looks for project skills under `.agents/skills/`, while Claude Code uses `.claude/skills/`. The installed package must contain a valid `SKILL.md`; simply cloning this README is not an installation.
+```sh
+git clone --branch integration/creative-editing https://github.com/sampathkumar-co/universal-content-studio.git
+cd universal-content-studio
+python universal-content-studio/install.py /path/to/project
+python universal-content-studio/install.py /path/to/project --check
+```
+
+The installer verifies the checkout manifest before copying and checks both the `.agents/skills/` and `.claude/skills/` layouts. Install FFmpeg and FFprobe for editing. HyperFrames, vision models and other finishing tools are optional. See [the skill entry point](universal-content-studio/SKILL.md) for workflow selection.
 
 ## Example requests
 

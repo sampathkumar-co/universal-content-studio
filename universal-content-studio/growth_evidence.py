@@ -70,6 +70,58 @@ def summarize(rows):
     return result
 
 
+def retention_curve(row):
+    points = row.get("retention", [])
+    duration = number(row, "duration_seconds")
+    if not points:
+        return {}
+    if not isinstance(points, list) or len(points) > 120 or not duration:
+        raise ValueError("Provide up to 120 retention points and the source duration")
+    result = {}
+    for point in points:
+        second, remaining = (number(point, key) for key in ("seconds", "fraction"))
+        if second is None or remaining is None or second > duration or remaining > 2 or second in result:
+            raise ValueError("Retention points need unique in-range times and fractions")
+        result[second] = remaining
+    return result
+
+
+def find_retention_intervention(target, private, edit_beats):
+    curve = retention_curve(target)
+    support = number(target, "qualified_starts")
+    if not curve or support is None or support < 200 or not target.get("retention_definition"):
+        return None
+    settings = ("retention_definition", "retention_source")
+    cohort = [retention_curve(row) for row in private
+              if (number(row, "qualified_starts") or 0) >= 200 and
+              all(target.get(k) and target[k] == row.get(k) for k in settings)]
+    windows = []
+    times = sorted(curve)
+    for start, end in zip(times, times[1:]):
+        if end - start > 5 or curve[start] == 0:
+            continue
+        benchmark = [(peer[start]-peer[end])/peer[start] for peer in cohort
+                     if start in peer and end in peer and peer[start] > 0]
+        if len(benchmark) < 5:
+            continue
+        actual = (curve[start]-curve[end])/curve[start]
+        delta = actual - statistics.median(benchmark)
+        if delta >= .08 and actual > 0:
+            windows.append((delta, start, end, actual, len(benchmark)))
+    if not windows:
+        return None
+    excess, start, end, loss, count = max(windows)
+    beat = next((item.get("purpose") for item in edit_beats
+                 if float(item["start"]) <= (start+end)/2 < float(item["end"])), None)
+    return {"seconds": [start, end], "observed_loss_fraction": round(loss, 3),
+            "excess_loss_fraction": round(excess, 3), "matched_retention_posts": count,
+            "qualified_starts": support, "edit_beat": beat,
+            "experiment": {"change_one": "Move the next verified payoff or piece of evidence into this window.",
+                           "primary_metric": "Viewer loss across the same two timestamps",
+                           "guard_metric": "Completion per qualified start",
+                           "hold_fixed": ["traffic source", "distribution type", "viewer eligibility", "format", "opening"]}}
+
+
 def evaluate(payload):
     target=payload["first_party"]
     observations=owned_facts(target)
@@ -112,8 +164,10 @@ def evaluate(payload):
             peers.append(dict(id=row["id"],source=row.get("source"),age_hours=age_hours(row),
                               **metrics,likes_per_view=fraction(metrics["likes"],metrics["views"]),
                               comments_per_view=fraction(metrics["comments"],metrics["views"])))
+    intervention = find_retention_intervention(target, unique.values(), payload.get("edit_beats", []))
     return dict(observed=observations,matched_posts=len(private),owned_baseline=baseline,
                 hypotheses=hypotheses,public_peers=peers,
+                retention_intervention=intervention,
                 limits="Thresholds propose tests and do not establish causality. Public counts cannot reveal competitor reach, recommendation eligibility, retention or sales.")
 
 

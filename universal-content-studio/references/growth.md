@@ -6,6 +6,8 @@ Diagnose in stages: recommendation eligibility/account status; distribution and 
 
 Test one primary variable where feasible (hook, packaging, pacing, concept, CTA); predefine metric and observation window. Report sample sizes, confounders and uncertainty. Use authorized tracking links and aggregate conversion data. Maintain a local learning log with creative attributes, metrics, hypotheses, results and decisions. Do not automatically change permanent rules based on one post.
 
+For a time-specific pacing test, give `growth_evidence.py` retention rows with `retention_definition`, `retention_source`, and `retention` points containing `seconds` and `fraction`. Attach optional `edit_beats` with `start`, `end` and `purpose`. The helper compares the loss over identical short time spans using at least five matched posts, each with at least 200 qualified starts. It can nominate a specific editing window, one intervention, and a completion guard. Check the actual scene and transfer only the proposed variable to the next experiment.
+
 Official references: https://developers.google.com/youtube/analytics/metrics and https://developers.facebook.com/docs/insights/references/ .
 
 ## Live provider commands
