@@ -17,7 +17,7 @@ def probe(p):
     return json.loads(run(['ffprobe','-v','error','-show_format','-show_streams','-of','json',*local_input(p)]).stdout)
 
 
-def segment_filters(clip, start, end, width, height, fps, has_audio):
+def segment_filters(clip, start, end, width, height, fps, has_audio, lut_name=None):
     def setting(name, default, minimum, maximum):
         value = clip.get(name, default)
         if type(value) not in (int, float) or not minimum <= value <= maximum:
@@ -34,11 +34,25 @@ def segment_filters(clip, start, end, width, height, fps, has_audio):
     fade_out = setting('fade_out', 0, 0, duration)
     if fade_in + fade_out > duration or duration < 1 / fps:
         raise ValueError('segment is too short for the selected effects')
-    video = [
-        f'trim=duration={end-start}', f'setpts=(PTS-STARTPTS)/{speed}',
-        f'scale={width}:{height}:force_original_aspect_ratio=decrease:force_divisible_by=2',
-        f'pad={width}:{height}:(ow-iw)/2:(oh-ih)/2', 'setsar=1', f'fps={fps}',
-    ]
+    video = [f'trim=duration={end-start}', f'setpts=(PTS-STARTPTS)/{speed}']
+    if lut_name:
+        # Grade original pixels before adding neutral canvas padding.
+        video += ['format=rgb24', f'lut3d=file={lut_name}:interp=tetrahedral']
+    if 'crop_anchor' in clip:
+        anchor = setting('crop_anchor', .5, 0, 1)
+        if 'crop_coverage' in clip:
+            coverage = setting('crop_coverage', .5, .25, 1)
+            crop_width = f"'trunc(min(iw,max(iw*{coverage},ih*{width}/{height}))/2)*2'"
+            video += [f'crop={crop_width}:ih:(iw-ow)*{anchor}:0',
+                      f'scale={width}:{height}:force_original_aspect_ratio=decrease:force_divisible_by=2',
+                      f'pad={width}:{height}:(ow-iw)/2:(oh-ih)/2']
+        else:
+            video += [f'scale={width}:{height}:force_original_aspect_ratio=increase:force_divisible_by=2',
+                      f'crop={width}:{height}:(iw-ow)*{anchor}:(ih-oh)/2']
+    else:
+        video += [f'scale={width}:{height}:force_original_aspect_ratio=decrease:force_divisible_by=2',
+                  f'pad={width}:{height}:(ow-iw)/2:(oh-ih)/2']
+    video += ['setsar=1', f'fps={fps}']
     if (saturation, contrast, brightness) != (1, 1, 0):
         video.append(f'eq=saturation={saturation}:contrast={contrast}:brightness={brightness}')
     audio = ['asetpts=PTS-STARTPTS']
@@ -73,10 +87,15 @@ def render(plan,out):
             if not 0<=a<b<=dur+0.001: raise ValueError('invalid source range')
             if not any(s['codec_type']=='video' for s in meta['streams']): raise ValueError('no video')
             audio=any(s['codec_type']=='audio' for s in meta['streams'])
-            duration, video_filter, audio_filter = segment_filters(c,a,b,w,h,fps,audio)
+            lut_name = None
+            if 'grade_lut' in c:
+                from grade_assist import write_cube
+                lut_name = f'grade-{i}.cube'
+                write_cube(P(c['grade_lut']), P(d) / lut_name)
+            duration, video_filter, audio_filter = segment_filters(c,a,b,w,h,fps,audio,lut_name)
             args=['ffmpeg','-v','error','-nostdin','-ss',str(a),*local_input(p)]
             if not audio: args+=['-f','lavfi','-i','anullsrc=r=48000:cl=stereo']
-            args+=['-t',str(duration),'-map','0:v:0','-map','0:a:0' if audio else '1:a:0','-vf',video_filter,'-af',audio_filter,'-c:v','libx264','-pix_fmt','yuv420p','-threads','2','-c:a','aac','-ar','48000','-ac','2',str(P(d)/f'{i}.mp4')]; run(args)
+            args+=['-t',str(duration),'-map','0:v:0','-map','0:a:0' if audio else '1:a:0','-vf',video_filter,'-af',audio_filter,'-c:v','libx264','-pix_fmt','yuv420p','-threads','2','-c:a','aac','-ar','48000','-ac','2',str(P(d)/f'{i}.mp4')]; run(args,cwd=d)
         manifest=P(d)/'list.txt'; manifest.write_text(''.join(f"file '{i}.mp4'\n" for i in range(len(clips))))
         temp=P(d)/'result.mp4'
         run(['ffmpeg','-v','error','-nostdin','-f','concat','-safe','1',*local_input(manifest),'-c','copy',str(temp)])

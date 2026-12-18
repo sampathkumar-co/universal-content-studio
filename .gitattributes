@@ -1,0 +1,2 @@
+# The install manifest verifies the exact stored bytes of the skill package.
+universal-content-studio/** -text
