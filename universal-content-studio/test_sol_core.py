@@ -59,6 +59,8 @@ class CoreTests(unittest.TestCase):
                             speed=2, saturation=0.8, fade_in=0.2, gain_db=-2)]), root / 'output.mp4')
             self.assertAlmostEqual(float(result['format']['duration']), 1, delta=0.09)
             self.assertEqual({s['codec_type'] for s in result['streams']}, {'video', 'audio', 'subtitle'})
+            audio = next(s for s in result['streams'] if s['codec_type'] == 'audio')
+            self.assertAlmostEqual(float(audio['duration']), 1, delta=0.04)
 
     def test_experiment_result_links_to_brand_plan(self):
         with tempfile.TemporaryDirectory() as folder:
