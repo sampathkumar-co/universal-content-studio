@@ -1,6 +1,6 @@
-# Universal Content Studio v0.3 with core workflow updates
+# Universal Content Studio v0.4
 
-This folder extends the v0.3 skill with FFmpeg editing, render review, provider analytics and a brand learning journal. See [the handoff](HANDOFF.md) for the evidence and open work.
+This v0.4 release extends the earlier v0.3 skill with FFmpeg editing, render review, provider analytics and a brand learning journal. See [the handoff](HANDOFF.md) for the evidence and open work.
 
 ## Local editing
 
