@@ -4,7 +4,7 @@
 
 Universal Content Studio brings video editing, motion graphics, media analysis, content strategy, and performance intelligence into a single modular workflow for **Codex** and **Claude Code**. It coordinates existing tools rather than attempting to replace professional editing software.
 
-> **Project status:** v0.4 development release. The local build has been reported to pass 20 automated tests across two installed skill copies, with 24 prior technical benchmark renders. The full v0.4 source and release assets have not yet been uploaded to this GitHub repository. Reports of successful local tests are not GitHub CI results.
+> **Project status:** v0.4 development release. The local build has been reported to pass 20 automated tests across two installed skill copies, with 24 prior technical benchmark renders. The v0.4 source and release assets are available in this repository. Reports of successful local tests are not GitHub CI results.
 
 ## What it does
 
@@ -38,9 +38,18 @@ It is **not** a new video editor, website, SaaS service or mandatory paid subscr
 
 ## Installation
 
-**The public source package is not yet present in this repository.** Until the audited release is uploaded, installation from a GitHub clone is not available. The latest locally prepared archive is named `universal-content-studio-v0.4.zip`.
+1. Download the [v0.4 ZIP](release/universal-content-studio-v0.4.zip) and [SHA-256 checksum](release/universal-content-studio-v0.4.zip.sha256).
+2. Extract the archive. Install Python 3.11+ and FFmpeg/FFprobe on PATH.
+3. From the extracted skill folder, run:
 
-Once the release contents are published, the supported installation procedure and required tool versions will be documented here. In general, Codex looks for project skills under `.agents/skills/`, while Claude Code uses `.claude/skills/`. The installed package must contain a valid `SKILL.md`; simply cloning this README is not an installation.
+```powershell
+python install.py C:\path\to\your\project
+python install.py C:\path\to\your\project --check
+```
+
+Open the project in Codex and mention `$universal-content-studio`, or in Claude Code invoke `/universal-content-studio`. Optional runtimes and model weights require separate setup.
+
+See the [full setup guide](universal-content-studio/README.md), [master skill](universal-content-studio/SKILL.md), [release verification](universal-content-studio/RELEASE-VERIFICATION.md), [benchmarks](universal-content-studio/benchmarks/REPORT.md), and [security and licensing review](universal-content-studio/SECURITY-LICENSING.md).
 
 ## Example requests
 
@@ -70,13 +79,13 @@ Known open items include:
 - Confirmation of compatibility and performance on Windows 11 with an RTX 2050.
 - Claude Code CLI discovery of the installed skill.
 - Native Telugu speaker review of narration quality and intelligibility.
-- Full upstream dependency and redistribution checks before publishing the entire implementation.
+- Full upstream dependency and redistribution checks to confirm redistribution compliance.
 
 ## Repository and licensing
 
 The repository currently declares **Apache License 2.0**. This applies to original material distributed under that licence. Third-party repositories, models, fonts, audio, shaders and media may carry **different** terms. Their notices and applicable licences must be preserved, and inclusion requires a separate redistribution check.
 
-Contributions, bug reports and reproducible examples are welcome as the public source is prepared.
+Contributions, bug reports and reproducible examples are welcome as the project develops.
 
 ---
 
