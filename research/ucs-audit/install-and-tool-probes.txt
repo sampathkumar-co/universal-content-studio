@@ -1,0 +1,42 @@
+C:\Users\USER\Documents\Codex\2026-12-18\the\work\ucs-audit\fresh-install\.claude\skills\universal-content-studio
+C:\Users\USER\Documents\Codex\2026-12-18\the\work\ucs-audit\fresh-install\.agents\skills\universal-content-studio
+Fresh ZIP install exit: 0
+C:\Users\USER\Documents\Codex\2026-12-18\the\work\ucs-audit\fresh-install\.claude\skills\universal-content-studio
+C:\Users\USER\Documents\Codex\2026-12-18\the\work\ucs-audit\fresh-install\.agents\skills\universal-content-studio
+Fresh ZIP verification exit: 0
+manifest entries: 54 release byte mismatches: []
+CRLF normalization changes 44 files; first ['HANDOFF.md', 'IMPLEMENTATION.md', 'README.md', 'RELEASE-VERIFICATION.md', 'SECURITY-LICENSING.md']
+ZIP size: 386922
+Traceback (most recent call last):
+  File "C:\Users\USER\Documents\Codex\2026-12-18\the\work\upstreams\video-agent\video_agent.py", line 2100, in <module>
+    main()
+  File "C:\Users\USER\Documents\Codex\2026-12-18\the\work\upstreams\video-agent\video_agent.py", line 1723, in main
+    from dotenv import load_dotenv
+ModuleNotFoundError: No module named 'dotenv'
+usage: measure_motion.py [-h] --start START --end END [--roi ROI]
+                         [--output-roi OUTPUT_ROI] [--max-width MAX_WIDTH]
+                         --out OUT
+                         reference [output]
+
+Observe source feature travel or compare corresponding source/output regions.
+Optional helper using managed NumPy and OpenCV. Tracks a continuous interval
+at each video's native frame rate. It reports observations and possible
+suppression, with unresolved tracking kept explicit. It does not grade
+semantic fidelity.
+
+positional arguments:
+  reference
+  output                Output video. Omit it to observe source motion before
+                        authoring.
+
+options:
+  -h, --help            show this help message and exit
+  --start START
+  --end END
+  --roi ROI             Reference region in original pixels.
+  --output-roi OUTPUT_ROI
+                        Output region in its original pixels. Supply this when
+                        --roi needs different output coordinates.
+  --max-width MAX_WIDTH
+  --out OUT
+C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe: No module named pytest

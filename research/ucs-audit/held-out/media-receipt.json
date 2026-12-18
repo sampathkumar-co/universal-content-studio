@@ -1,0 +1,26 @@
+[
+  {
+    "file": "jimmy.webm",
+    "bytes": 7288101,
+    "sha256": "0f2f2ca581be0ea204abf8accde56812f7c60ab3dce56b332c33457ac2d18d96",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Wikipedia_20_-_Jimmy.webm"
+  },
+  {
+    "file": "lviw.webm",
+    "bytes": 18742227,
+    "sha256": "fc3c593f3f9e598ac22d3e9c06219105129eb00cd9a7ee9a9e3bb24d9b18b4ec",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/LVIV_CYCLING_TRACK_COMPETITION.webm"
+  },
+  {
+    "file": "traffic.webm",
+    "bytes": 26490572,
+    "sha256": "e5facb24baf755f0c1193999d823e99f6032661ad2bdef5cc28cc1cbbfde03e2",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Street_traffic.webm"
+  },
+  {
+    "file": "velos.webm",
+    "bytes": 53128586,
+    "sha256": "d146cdcbca1462e20791687c80e46993a0a0a551bb524cf7c8e9b7de351c960b",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Vicart_-_v%C3%A9lo.webm"
+  }
+]

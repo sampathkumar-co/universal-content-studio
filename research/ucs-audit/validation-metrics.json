@@ -1,0 +1,13 @@
+{
+  "manifest_eol_test": {
+    "only_change": "LF to CRLF in HANDOFF.md in an isolated release copy",
+    "exit_code": 1,
+    "message": "ValueError: Missing or modified release file: HANDOFF.md"
+  },
+  "context_proxy": {
+    "full_json_bytes": 6629,
+    "four_frame_summary_bytes": 471,
+    "reduction_percent": 92.9,
+    "scope": "Track JSON transport bytes only; no actual agent tokens or image tokens measured."
+  }
+}

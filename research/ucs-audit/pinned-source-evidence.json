@@ -1,0 +1,135 @@
+{
+  "pins": [
+    {
+      "repo": "nateherkai/herk-edit-kit",
+      "branch": "main",
+      "commit": "10511e5af86fc47756ea89803b397422e2d89284"
+    },
+    {
+      "repo": "Param141/davinci-resolve-ai-bridge",
+      "branch": "main",
+      "commit": "51233694adf31ef0abf1b92da575993e16599a85"
+    },
+    {
+      "repo": "Breakthrough/PySceneDetect",
+      "branch": "main",
+      "commit": "30337dd07c3ae399def2d685e3bff3c5c26518b8"
+    },
+    {
+      "repo": "GuanYixuan/pyJianYingDraft",
+      "branch": "main",
+      "commit": "1e228479dda361e312e85f6037002346cf6dca9a"
+    },
+    {
+      "repo": "FunAudioLLM/SenseVoice",
+      "branch": "main",
+      "commit": null
+    },
+    {
+      "repo": "PaddlePaddle/PaddleVideo",
+      "branch": "develop",
+      "commit": "18afeb51827c5bb12cc69a79fffef33b1a23fb25"
+    }
+  ],
+  "files": [
+    {
+      "repo": "nateherkai/herk-edit-kit",
+      "path": "scripts/validate-beat-sync.mjs",
+      "ref": "10511e5af86fc47756ea89803b397422e2d89284",
+      "sha": "0598585a72d0d6e421267e06c219b4c679b7419c"
+    },
+    {
+      "repo": "nateherkai/herk-edit-kit",
+      "path": "LICENSE",
+      "ref": "10511e5af86fc47756ea89803b397422e2d89284",
+      "sha": "ac910de62354ed873c7e5c873a7ef58b73365bab"
+    },
+    {
+      "repo": "Param141/davinci-resolve-ai-bridge",
+      "path": "bridge/operations.py",
+      "ref": "51233694adf31ef0abf1b92da575993e16599a85",
+      "sha": "bd5f16947ae6ff59e4b329acefd209d7d3eea0b7"
+    },
+    {
+      "repo": "Param141/davinci-resolve-ai-bridge",
+      "path": "bridge/client.py",
+      "ref": "51233694adf31ef0abf1b92da575993e16599a85",
+      "sha": "365fbeafe0f982095dc825530d910c3f6a797da5"
+    },
+    {
+      "repo": "Param141/davinci-resolve-ai-bridge",
+      "path": "bridge/transport.py",
+      "ref": "51233694adf31ef0abf1b92da575993e16599a85",
+      "sha": "ca24d58e8bab2b2f83abf9cd9823c4d0f409b2d8"
+    },
+    {
+      "repo": "Param141/davinci-resolve-ai-bridge",
+      "path": "LICENSE",
+      "ref": "51233694adf31ef0abf1b92da575993e16599a85",
+      "sha": "dc50a8b1691f52f563e818de19bac50c0d6986c0"
+    },
+    {
+      "repo": "Breakthrough/PySceneDetect",
+      "path": "scenedetect/detectors/adaptive_detector.py",
+      "ref": "30337dd07c3ae399def2d685e3bff3c5c26518b8",
+      "sha": "655cdf5118465731756d2cac3be4d991df4fc844"
+    },
+    {
+      "repo": "GuanYixuan/pyJianYingDraft",
+      "path": "pyJianYingDraft/script_file.py",
+      "ref": "1e228479dda361e312e85f6037002346cf6dca9a",
+      "sha": "7770981d77ec98a977961f2bb9b443784de45634"
+    },
+    {
+      "repo": "GuanYixuan/pyJianYingDraft",
+      "path": "pyJianYingDraft/jianying_controller.py",
+      "ref": "1e228479dda361e312e85f6037002346cf6dca9a",
+      "sha": "8c03f72cc049a6a52db0701adebb7b68aee42835"
+    },
+    {
+      "repo": "GuanYixuan/pyJianYingDraft",
+      "path": "LICENSE",
+      "ref": "1e228479dda361e312e85f6037002346cf6dca9a",
+      "sha": "5302cc0db9d6273e466d14acbf0fa9b34b2990f1"
+    },
+    {
+      "repo": "PaddlePaddle/PaddleVideo",
+      "path": "applications/TransNetV2/predict.py",
+      "ref": "18afeb51827c5bb12cc69a79fffef33b1a23fb25",
+      "error": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+    },
+    {
+      "repo": "PaddlePaddle/PaddleVideo",
+      "path": "LICENSE",
+      "ref": "18afeb51827c5bb12cc69a79fffef33b1a23fb25",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+    },
+    {
+      "repo": "FunAudioLLM/SenseVoice",
+      "path": "model.py",
+      "ref": null,
+      "error": "Action failed"
+    }
+  ],
+  "herk_timing_fixture": {
+    "exit": 0,
+    "result": {
+      "rows": [
+        {
+          "id": "intro",
+          "start": 0.25,
+          "duration": 2,
+          "src": "parts/one.html",
+          "startExpr": "0.25",
+          "anchor": "detail",
+          "wordStart": 0.62,
+          "slack": 0.37,
+          "status": "OK",
+          "detail": ""
+        }
+      ],
+      "LEAD_MIN": -0.2,
+      "LEAD_MAX": 1.8
+    }
+  }
+}

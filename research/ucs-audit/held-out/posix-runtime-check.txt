@@ -1,0 +1,23 @@
+Host Windows build: 10.0.19045.0 wsl.exe --list --quiet exit: 1 Output begins:
+Copyright (c) Microsoft Corporation. All rights reserved.
+Usage: wsl.exe [Argument]
+Arguments:
+    --install <Options>
+        Install Windows Subsystem for Linux features. If no options are specified,
+        the recommended features will be installed along with the default distribution.
+        To view the default distribution as well as a list of other valid distributions,
+        use 'wsl --list --online'.
+        Options:
+            --distribution, -d [Argument]
+
+Native Windows Cutscene import exit: 1
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "<workspace>\work\upstreams\cutscene\src\cutscene\reference\__init__.py", line 34, in <module>
+    from cutscene.config import Config
+  File "<workspace>\work\upstreams\cutscene\src\cutscene\config.py", line 109, in <module>
+    from cutscene import safefs
+  File "<workspace>\work\upstreams\cutscene\src\cutscene\safefs.py", line 95, in <module>
+    _DIR_FLAGS = os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW | getattr(os, "O_CLOEXEC", 0)
+                               ^^^^^^^^^^^^^^
+AttributeError: module 'os' has no attribute 'O_DIRECTORY'

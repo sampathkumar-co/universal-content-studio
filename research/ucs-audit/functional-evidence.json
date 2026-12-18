@@ -1,0 +1,89 @@
+{
+  "video_agent_reframe": {
+    "state": "passed",
+    "seconds": 0.141,
+    "evidence": {
+      "duration": 3.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 304,
+          "height": 540,
+          "nb_frames": "75"
+        }
+      ],
+      "production_change_required": "Override macOS default codec on Windows; static crop."
+    }
+  },
+  "video_editing_music_mix": {
+    "state": "passed",
+    "seconds": 1.245,
+    "evidence": {
+      "duration": 4.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 540,
+          "height": 960,
+          "nb_frames": "117"
+        },
+        {
+          "codec_type": "audio",
+          "nb_frames": "189"
+        }
+      ],
+      "log": "premix       -17.6 LUFS  peak  -2.9 dBFS\nstem-vo      -17.6 LUFS  peak  -2.9 dBFS\nstem-music   -41.8 LUFS  peak -37.6 dBFS\nmaster gain +1.70 dB -> C:\\Users\\USER\\Documents\\Codex\\2026-12-18\\the\\work\\ucs-audit\\experiments\\mix\\master.mp4: -16.0 LUFS, true peak -1.9 dBFS\n",
+      "stems": [
+        "premix.wav",
+        "stem-music.wav",
+        "stem-vo.wav"
+      ]
+    }
+  },
+  "openkatana_color_and_loudness": {
+    "state": "passed",
+    "seconds": 1.206,
+    "evidence": {
+      "real_audio_loudness": {
+        "integrated_lufs": -21.8,
+        "true_peak_dbtp": -9.2,
+        "lra": 1.1
+      },
+      "same-shot_fit": {
+        "before": {
+          "levels": [
+            29.57,
+            29.78,
+            34.78
+          ],
+          "chroma": [
+            0.0246,
+            0.036
+          ]
+        },
+        "local_lift_gamma_gain": {
+          "levels": [
+            3.24,
+            3.0,
+            3.33
+          ],
+          "chroma": [
+            0.036,
+            0.036
+          ]
+        },
+        "local_curves": {
+          "levels": [
+            3.79,
+            3.0,
+            3.56
+          ],
+          "chroma": [
+            0.0357,
+            0.036
+          ]
+        }
+      }
+    }
+  }
+}

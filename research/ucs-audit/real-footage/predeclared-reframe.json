@@ -1,0 +1,90 @@
+{
+  "source": "product.mp4",
+  "brief_cases": [
+    "Hero edit must retain screen-right presenter",
+    "Conversation edit must retain both presenters"
+  ],
+  "labels": [
+    {
+      "left": [
+        0.217,
+        0.269
+      ],
+      "right": [
+        0.63,
+        0.683
+      ]
+    },
+    {
+      "left": [
+        0.217,
+        0.267
+      ],
+      "right": [
+        0.648,
+        0.696
+      ]
+    },
+    {
+      "left": [
+        0.215,
+        0.265
+      ],
+      "right": [
+        0.65,
+        0.698
+      ]
+    },
+    {
+      "left": [
+        0.214,
+        0.269
+      ],
+      "right": [
+        0.638,
+        0.688
+      ]
+    },
+    {
+      "left": [
+        0.218,
+        0.274
+      ],
+      "right": [
+        0.645,
+        0.696
+      ]
+    },
+    {
+      "left": [
+        0.218,
+        0.273
+      ],
+      "right": [
+        0.636,
+        0.694
+      ]
+    },
+    {
+      "left": [
+        0.217,
+        0.273
+      ],
+      "right": [
+        0.625,
+        0.675
+      ]
+    },
+    {
+      "left": [
+        0.216,
+        0.266
+      ],
+      "right": [
+        0.615,
+        0.668
+      ]
+    }
+  ],
+  "method": "Approximate normalized horizontal face bounds manually marked from the source contact sheet before testing, one still per second. FFmpeg fps sampling and the evaluator may differ within half a second. Containment is a horizontal screen-space measure, not an identity match or whole-body/product annotation."
+}

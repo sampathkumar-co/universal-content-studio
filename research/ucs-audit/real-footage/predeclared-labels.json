@@ -1,0 +1,141 @@
+{
+  "ranking": [
+    {
+      "source": "jewellery.mp4",
+      "brief": "Demonstrate how the bangle sits on the wrist. Prefer clear proof with the bangle separated from the wall display.",
+      "windows": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "grades": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "notes": [
+        "Hands crowd display with unclear product",
+        "Selection apparent but product still among display",
+        "Piece is isolated as it is moved onto wrist",
+        "Fit and wrist placement are the clearest"
+      ]
+    },
+    {
+      "source": "product.mp4",
+      "brief": "Introduce the handheld product and its presenters. Prefer the product being held visibly in relation to the people.",
+      "windows": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          8,
+          10
+        ]
+      ],
+      "grades": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "notes": [
+        "Presenter faces audience and holds product up",
+        "Large pointing gesture gives projection precedence",
+        "Low or inward-facing gesture and weaker product presentation",
+        "Forward-facing hold returns, with both presenters gesturing"
+      ]
+    },
+    {
+      "source": "talking-head.mp4",
+      "brief": "Select a visibly animated section for a silent presenter teaser with clear expression and readable gesture.",
+      "windows": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          8,
+          10
+        ]
+      ],
+      "grades": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "notes": [
+        "Frontal, early gestures low in frame",
+        "A clear raised-hand gesture and clean face",
+        "Frontal gestures remain readable",
+        "Less distinct gesture for opener in sampled frames"
+      ]
+    },
+    {
+      "source": "cinematic.webm",
+      "brief": "Choose a sci-fi highlight that establishes the strange practical prop or supports the reveal. Prefer a sustained clear composition.",
+      "windows": [
+        [
+          53,
+          55
+        ],
+        [
+          54,
+          56
+        ],
+        [
+          57,
+          59
+        ],
+        [
+          60,
+          62
+        ]
+      ],
+      "grades": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "notes": [
+        "Mixed opening coverage and little prop clarity",
+        "Strong lab context but prop indistinct",
+        "The prop dominates and the action reads immediately",
+        "Face/prop relationship adds reaction, prop partly soft"
+      ]
+    }
+  ],
+  "protocol": "Locked by the same agent from chronological one-frame-per-second source contact sheets before running ranking. Ordinal grades 0 to 3 within case only. Cinematic first two windows overlap by one second, so cases and candidates are not independent. No native listening or human inter-rater agreement."
+}

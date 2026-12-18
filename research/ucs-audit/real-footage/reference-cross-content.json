@@ -1,0 +1,147 @@
+{
+  "source_sha256": "2e4cc139be5094cd11044141e4ccfc201634fb6a7e6735d14e8df61c35588a03",
+  "reference_sha256": "4a68433ae037feed08a0f284e51b963a6cd85f30f04e4dbe4b533ff3f9fa0726",
+  "output_sha256": "760ba525e790812ceecb1c371186e796acbca7f8fed7a4c9f887db6597188669",
+  "total_expected_frames": 144,
+  "shots": [
+    {
+      "index": 0,
+      "reference_scene": [
+        0,
+        2.687988
+      ],
+      "source_window": {
+        "file": "C:\\Users\\USER\\Documents\\Codex\\2026-12-18\\the\\work\\phase8\\media\\jewellery.mp4",
+        "start": 2,
+        "end": 4.7
+      },
+      "source_distance": {
+        "luma": 0.2948,
+        "spread": 0.0637,
+        "saturation": 0.1334
+      },
+      "v04_distance": {
+        "luma": 0.1751,
+        "spread": 0.0358,
+        "saturation": 0.114
+      },
+      "lgg_distance": {
+        "luma": 0.0051,
+        "spread": 0.0132,
+        "saturation": 0.0763
+      },
+      "lgg_change_from_source_central_rgb": 64.97,
+      "lgg_fit": {
+        "before": {
+          "levels": [
+            82.0,
+            62.0,
+            15.56
+          ],
+          "chroma": [
+            0.1346,
+            0.061
+          ]
+        },
+        "local_lift_gamma_gain": {
+          "levels": [
+            8.0,
+            4.44,
+            4.11
+          ],
+          "chroma": [
+            0.0611,
+            0.061
+          ]
+        },
+        "local_curves": {
+          "levels": [
+            1.44,
+            1.67,
+            0.89
+          ],
+          "chroma": [
+            0.0705,
+            0.061
+          ]
+        }
+      },
+      "v04_controls": {
+        "speed": 0.99692308,
+        "brightness": -0.12,
+        "contrast": 1.18,
+        "saturation": 0.7
+      }
+    },
+    {
+      "index": 1,
+      "reference_scene": [
+        2.687988,
+        6
+      ],
+      "source_window": {
+        "file": "C:\\Users\\USER\\Documents\\Codex\\2026-12-18\\the\\work\\phase8\\media\\jewellery.mp4",
+        "start": 5,
+        "end": 8.3
+      },
+      "source_distance": {
+        "luma": 0.1378,
+        "spread": 0.0878,
+        "saturation": 0.0512
+      },
+      "v04_distance": {
+        "luma": 0.0521,
+        "spread": 0.0571,
+        "saturation": 0.0146
+      },
+      "lgg_distance": {
+        "luma": 0.0107,
+        "spread": 0.0145,
+        "saturation": 0.0098
+      },
+      "lgg_change_from_source_central_rgb": 27.37,
+      "lgg_fit": {
+        "before": {
+          "levels": [
+            37.11,
+            35.11,
+            15.22
+          ],
+          "chroma": [
+            0.1286,
+            0.1135
+          ]
+        },
+        "local_lift_gamma_gain": {
+          "levels": [
+            13.67,
+            9.56,
+            5.78
+          ],
+          "chroma": [
+            0.1116,
+            0.1135
+          ]
+        },
+        "local_curves": {
+          "levels": [
+            0.67,
+            0.67,
+            0.44
+          ],
+          "chroma": [
+            0.1185,
+            0.1135
+          ]
+        }
+      },
+      "v04_controls": {
+        "speed": 1.00253165,
+        "brightness": -0.0869,
+        "contrast": 1.18,
+        "saturation": 0.9751
+      }
+    }
+  ],
+  "caveat": "Different content and lighting. Target appearance is not known. RGB changes from source and whole-frame distances are risk indicators, never proof of faithful product colour."
+}

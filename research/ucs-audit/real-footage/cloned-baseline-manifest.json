@@ -1,0 +1,19 @@
+{
+  "previous_release": {
+    "commit": "aacdaf08254638fe9c0004e277bfe7d93d081332",
+    "count": 54,
+    "mismatches": []
+  },
+  "cloned_HEAD": {
+    "commit": "e85aae8e8327a6d90a9bb0eb23a4c1b9f1c8acd0",
+    "count": 54,
+    "mismatches": [
+      {
+        "file": "README.md",
+        "expected": "d116b2ecf5e82bfcbacd8b618ee6e42b023f5969a68b42c41592c18d6e4f84a5",
+        "observed": "66fcd824e41e78614dc0fa2cf1d7a97d61380b0e31fc29e42ece29b97e00c7d9"
+      }
+    ]
+  },
+  "changes": "M\tREADME.md\nM\tuniversal-content-studio/README.md\n"
+}

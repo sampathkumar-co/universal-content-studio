@@ -1,0 +1,456 @@
+{
+  "detector": "YuNet tiled (three regions)",
+  "source_sha256": "24efea730549a169e49b0316e94e730478082a054cf4bcc2fe9b9a9ac5bf85bf",
+  "rows": [
+    {
+      "second": 0,
+      "detections": [
+        [
+          0.2479732483625412,
+          0.27598336338996887,
+          0.8428228497505188
+        ],
+        [
+          0.6265495419502258,
+          0.6656500101089478,
+          0.904390811920166
+        ]
+      ],
+      "manual": {
+        "left": [
+          0.217,
+          0.269
+        ],
+        "right": [
+          0.63,
+          0.683
+        ]
+      },
+      "scores": {
+        "fixed_center": {
+          "right": 0.5346,
+          "left": 0.0,
+          "fit": false
+        },
+        "face_or_fit": {
+          "right": 1.0,
+          "left": 0.0,
+          "fit": false
+        },
+        "region_fit_prior": {
+          "right": 1.0,
+          "left": 0.0,
+          "fit": false
+        },
+        "oracle_crop": {
+          "right": 1.0,
+          "left": 0.0,
+          "fit": false
+        },
+        "fit": {
+          "right": 1.0,
+          "left": 1.0,
+          "fit": true
+        }
+      }
+    },
+    {
+      "second": 1,
+      "detections": [
+        [
+          0.2659067213535309,
+          0.2936720550060272,
+          0.8156194090843201
+        ],
+        [
+          0.6464847326278687,
+          0.6886953711509705,
+          0.9008352756500244
+        ]
+      ],
+      "manual": {
+        "left": [
+          0.217,
+          0.267
+        ],
+        "right": [
+          0.648,
+          0.696
+        ]
+      },
+      "scores": {
+        "fixed_center": {
+          "right": 0.2153,
+          "left": 0.0,
+          "fit": false
+        },
+        "face_or_fit": {
+          "right": 1.0,
+          "left": 0.0,
+          "fit": false
+        },
+        "region_fit_prior": {
+          "right": 1.0,
+          "left": 0.0,
+          "fit": false
+        },
+        "oracle_crop": {
+          "right": 1.0,
+          "left": 0.0,
+          "fit": false
+        },
+        "fit": {
+          "right": 1.0,
+          "left": 1.0,
+          "fit": true
+        }
+      }
+    },
+    {
+      "second": 2,
+      "detections": [
+        [
+          0.268133282661438,
+          0.2976721525192261,
+          0.871418833732605
+        ],
+        [
+          0.6459447741508484,
+          0.6765032410621643,
+          0.7205986380577087
+        ]
+      ],
+      "manual": {
+        "left": [
+          0.215,
+          0.265
+        ],
+        "right": [
+          0.65,
+          0.698
+        ]
+      },
+      "scores": {
+        "fixed_center": {
+          "right": 0.1736,
+          "left": 0.0,
+          "fit": false
+        },
+        "face_or_fit": {
+          "right": 1.0,
+          "left": 0.0,
+          "fit": false
+        },
+        "region_fit_prior": {
+          "right": 1.0,
+          "left": 0.0,
+          "fit": false
+        },
+        "oracle_crop": {
+          "right": 1.0,
+          "left": 0.0,
+          "fit": false
+        },
+        "fit": {
+          "right": 1.0,
+          "left": 1.0,
+          "fit": true
+        }
+      }
+    },
+    {
+      "second": 3,
+      "detections": [
+        [
+          0.2742144763469696,
+          0.30254077911376953,
+          0.8363264203071594
+        ],
+        [
+          0.6566517949104309,
+          0.6831090450286865,
+          0.6913257837295532
+        ]
+      ],
+      "manual": {
+        "left": [
+          0.214,
+          0.269
+        ],
+        "right": [
+          0.638,
+          0.688
+        ]
+      },
+      "scores": {
+        "fixed_center": {
+          "right": 0.4067,
+          "left": 0.0,
+          "fit": false
+        },
+        "face_or_fit": {
+          "right": 1.0,
+          "left": 0.0,
+          "fit": false
+        },
+        "region_fit_prior": {
+          "right": 1.0,
+          "left": 0.0,
+          "fit": false
+        },
+        "oracle_crop": {
+          "right": 1.0,
+          "left": 0.0,
+          "fit": false
+        },
+        "fit": {
+          "right": 1.0,
+          "left": 1.0,
+          "fit": true
+        }
+      }
+    },
+    {
+      "second": 4,
+      "detections": [
+        [
+          0.2640675902366638,
+          0.29210376739501953,
+          0.8319559693336487
+        ],
+        [
+          0.6405763030052185,
+          0.6675713658332825,
+          0.77971351146698
+        ]
+      ],
+      "manual": {
+        "left": [
+          0.218,
+          0.274
+        ],
+        "right": [
+          0.645,
+          0.696
+        ]
+      },
+      "scores": {
+        "fixed_center": {
+          "right": 0.2614,
+          "left": 0.0,
+          "fit": false
+        },
+        "face_or_fit": {
+          "right": 1.0,
+          "left": 0.0,
+          "fit": false
+        },
+        "region_fit_prior": {
+          "right": 1.0,
+          "left": 0.0,
+          "fit": false
+        },
+        "oracle_crop": {
+          "right": 1.0,
+          "left": 0.0,
+          "fit": false
+        },
+        "fit": {
+          "right": 1.0,
+          "left": 1.0,
+          "fit": true
+        }
+      }
+    },
+    {
+      "second": 5,
+      "detections": [
+        [
+          0.26460063457489014,
+          0.2934160828590393,
+          0.8163027167320251
+        ],
+        [
+          0.6337839365005493,
+          0.661447286605835,
+          0.7196711301803589
+        ]
+      ],
+      "manual": {
+        "left": [
+          0.218,
+          0.273
+        ],
+        "right": [
+          0.636,
+          0.694
+        ]
+      },
+      "scores": {
+        "fixed_center": {
+          "right": 0.3851,
+          "left": 0.0,
+          "fit": false
+        },
+        "face_or_fit": {
+          "right": 1.0,
+          "left": 0.0,
+          "fit": false
+        },
+        "region_fit_prior": {
+          "right": 1.0,
+          "left": 0.0,
+          "fit": false
+        },
+        "oracle_crop": {
+          "right": 1.0,
+          "left": 0.0,
+          "fit": false
+        },
+        "fit": {
+          "right": 1.0,
+          "left": 1.0,
+          "fit": true
+        }
+      }
+    },
+    {
+      "second": 6,
+      "detections": [
+        [
+          0.2605588138103485,
+          0.2901204526424408,
+          0.8192429542541504
+        ],
+        [
+          0.6362701654434204,
+          0.6640564203262329,
+          0.7744370102882385
+        ]
+      ],
+      "manual": {
+        "left": [
+          0.217,
+          0.273
+        ],
+        "right": [
+          0.625,
+          0.675
+        ]
+      },
+      "scores": {
+        "fixed_center": {
+          "right": 0.6667,
+          "left": 0.0,
+          "fit": false
+        },
+        "face_or_fit": {
+          "right": 1.0,
+          "left": 0.0,
+          "fit": false
+        },
+        "region_fit_prior": {
+          "right": 1.0,
+          "left": 0.0,
+          "fit": false
+        },
+        "oracle_crop": {
+          "right": 1.0,
+          "left": 0.0,
+          "fit": false
+        },
+        "fit": {
+          "right": 1.0,
+          "left": 1.0,
+          "fit": true
+        }
+      }
+    },
+    {
+      "second": 7,
+      "detections": [
+        [
+          0.24494892358779907,
+          0.27459704875946045,
+          0.8755484223365784
+        ],
+        [
+          0.6297175884246826,
+          0.6666537523269653,
+          0.8194001317024231
+        ]
+      ],
+      "manual": {
+        "left": [
+          0.216,
+          0.266
+        ],
+        "right": [
+          0.615,
+          0.668
+        ]
+      },
+      "scores": {
+        "fixed_center": {
+          "right": 0.8176,
+          "left": 0.0,
+          "fit": false
+        },
+        "face_or_fit": {
+          "right": 1.0,
+          "left": 0.0,
+          "fit": false
+        },
+        "region_fit_prior": {
+          "right": 1.0,
+          "left": 0.0,
+          "fit": false
+        },
+        "oracle_crop": {
+          "right": 1.0,
+          "left": 0.0,
+          "fit": false
+        },
+        "fit": {
+          "right": 1.0,
+          "left": 1.0,
+          "fit": true
+        }
+      }
+    }
+  ],
+  "summary": {
+    "fixed_center": {
+      "hero95_percent": 0.0,
+      "both95_percent": 0.0,
+      "use_fit_percent": 0.0,
+      "x_pan_max_normalized": 0.0
+    },
+    "face_or_fit": {
+      "hero95_percent": 100.0,
+      "both95_percent": 0.0,
+      "use_fit_percent": 0.0,
+      "x_pan_max_normalized": 0.009
+    },
+    "region_fit_prior": {
+      "hero95_percent": 100.0,
+      "both95_percent": 0.0,
+      "use_fit_percent": 0.0,
+      "x_pan_max_normalized": 0.009
+    },
+    "oracle_crop": {
+      "hero95_percent": 100.0,
+      "both95_percent": 0.0,
+      "use_fit_percent": 0.0,
+      "x_pan_max_normalized": 0.0155
+    },
+    "fit": {
+      "hero95_percent": 100.0,
+      "both95_percent": 100.0,
+      "use_fit_percent": 100.0,
+      "x_pan_max_normalized": 0.0
+    }
+  },
+  "elapsed_seconds": 4.26,
+  "rationale": "A half-to-three-quarter right prior is scene-specific. Fit preserves annotated width but reduces people to a small part of portrait frame. Oracle reads annotations and is upper bound only."
+}

@@ -1,0 +1,425 @@
+{
+  "cases": [
+    {
+      "source_sha256": "2e4cc139be5094cd11044141e4ccfc201634fb6a7e6735d14e8df61c35588a03",
+      "source": "jewellery.mp4",
+      "brief": "Demonstrate how the bangle sits on the wrist. Prefer clear proof with the bangle separated from the wall display.",
+      "windows": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "grades": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "notes": [
+        "Hands crowd display with unclear product",
+        "Selection apparent but product still among display",
+        "Piece is isolated as it is moved onto wrist",
+        "Fit and wrist placement are the clearest"
+      ],
+      "features": [
+        {
+          "start": 0,
+          "end": 2,
+          "sharpness": 1517.7977,
+          "extreme_luma_fraction": 0.0226,
+          "roughness": 2.4984,
+          "failed_tracks": 0
+        },
+        {
+          "start": 2,
+          "end": 4,
+          "sharpness": 1294.4631,
+          "extreme_luma_fraction": 0.0186,
+          "roughness": 2.9967,
+          "failed_tracks": 0
+        },
+        {
+          "start": 4,
+          "end": 6,
+          "sharpness": 585.9651,
+          "extreme_luma_fraction": 0.0164,
+          "roughness": 6.0061,
+          "failed_tracks": 0
+        },
+        {
+          "start": 6,
+          "end": 8,
+          "sharpness": 280.1475,
+          "extreme_luma_fraction": 0.0186,
+          "roughness": 2.0399,
+          "failed_tracks": 0
+        }
+      ],
+      "results": {
+        "chronological": {
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "ndcg_3": 0.2269,
+          "picked_best": false
+        },
+        "shotpilot_steadiness": {
+          "order": [
+            3,
+            0,
+            1,
+            2
+          ],
+          "ndcg_3": 0.7985,
+          "picked_best": true
+        },
+        "quality_proxy": {
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "ndcg_3": 0.2269,
+          "picked_best": false
+        }
+      }
+    },
+    {
+      "source_sha256": "24efea730549a169e49b0316e94e730478082a054cf4bcc2fe9b9a9ac5bf85bf",
+      "source": "product.mp4",
+      "brief": "Introduce the handheld product and its presenters. Prefer the product being held visibly in relation to the people.",
+      "windows": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          8,
+          10
+        ]
+      ],
+      "grades": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "notes": [
+        "Presenter faces audience and holds product up",
+        "Large pointing gesture gives projection precedence",
+        "Low or inward-facing gesture and weaker product presentation",
+        "Forward-facing hold returns, with both presenters gesturing"
+      ],
+      "features": [
+        {
+          "start": 0,
+          "end": 2,
+          "sharpness": 149.7888,
+          "extreme_luma_fraction": 0.0,
+          "roughness": 0.7029,
+          "failed_tracks": 0
+        },
+        {
+          "start": 2,
+          "end": 4,
+          "sharpness": 141.6991,
+          "extreme_luma_fraction": 0.0,
+          "roughness": 0.7327,
+          "failed_tracks": 0
+        },
+        {
+          "start": 4,
+          "end": 6,
+          "sharpness": 134.459,
+          "extreme_luma_fraction": 0.0,
+          "roughness": 0.3238,
+          "failed_tracks": 0
+        },
+        {
+          "start": 8,
+          "end": 10,
+          "sharpness": 158.1832,
+          "extreme_luma_fraction": 0.0001,
+          "roughness": 0.5316,
+          "failed_tracks": 0
+        }
+      ],
+      "results": {
+        "chronological": {
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "ndcg_3": 0.8124,
+          "picked_best": true
+        },
+        "shotpilot_steadiness": {
+          "order": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "ndcg_3": 0.5741,
+          "picked_best": false
+        },
+        "quality_proxy": {
+          "order": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "ndcg_3": 0.9468,
+          "picked_best": true
+        }
+      }
+    },
+    {
+      "source_sha256": "71ea86cb618df1a36ca3a2e9ef88fc74c229d86e8033f4905826e394b2ce8f53",
+      "source": "talking-head.mp4",
+      "brief": "Select a visibly animated section for a silent presenter teaser with clear expression and readable gesture.",
+      "windows": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          8,
+          10
+        ]
+      ],
+      "grades": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "notes": [
+        "Frontal, early gestures low in frame",
+        "A clear raised-hand gesture and clean face",
+        "Frontal gestures remain readable",
+        "Less distinct gesture for opener in sampled frames"
+      ],
+      "features": [
+        {
+          "start": 0,
+          "end": 2,
+          "sharpness": 826.7146,
+          "extreme_luma_fraction": 0.0264,
+          "roughness": 4.8838,
+          "failed_tracks": 0
+        },
+        {
+          "start": 2,
+          "end": 4,
+          "sharpness": 861.0593,
+          "extreme_luma_fraction": 0.026,
+          "roughness": 3.0514,
+          "failed_tracks": 0
+        },
+        {
+          "start": 6,
+          "end": 8,
+          "sharpness": 855.2486,
+          "extreme_luma_fraction": 0.0278,
+          "roughness": 2.8253,
+          "failed_tracks": 0
+        },
+        {
+          "start": 8,
+          "end": 10,
+          "sharpness": 864.8633,
+          "extreme_luma_fraction": 0.0253,
+          "roughness": 3.9487,
+          "failed_tracks": 0
+        }
+      ],
+      "results": {
+        "chronological": {
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "ndcg_3": 0.7364,
+          "picked_best": false
+        },
+        "shotpilot_steadiness": {
+          "order": [
+            2,
+            1,
+            3,
+            0
+          ],
+          "ndcg_3": 0.7896,
+          "picked_best": false
+        },
+        "quality_proxy": {
+          "order": [
+            3,
+            1,
+            2,
+            0
+          ],
+          "ndcg_3": 0.6299,
+          "picked_best": false
+        }
+      }
+    },
+    {
+      "source_sha256": "4a787dcd18245b5741e8fb1484de28aa157b9ff5ea4f6aa879d51673b9672b4a",
+      "source": "cinematic.webm",
+      "brief": "Choose a sci-fi highlight that establishes the strange practical prop or supports the reveal. Prefer a sustained clear composition.",
+      "windows": [
+        [
+          53,
+          55
+        ],
+        [
+          54,
+          56
+        ],
+        [
+          57,
+          59
+        ],
+        [
+          60,
+          62
+        ]
+      ],
+      "grades": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "notes": [
+        "Mixed opening coverage and little prop clarity",
+        "Strong lab context but prop indistinct",
+        "The prop dominates and the action reads immediately",
+        "Face/prop relationship adds reaction, prop partly soft"
+      ],
+      "features": [
+        {
+          "start": 53,
+          "end": 55,
+          "sharpness": 1363.0096,
+          "extreme_luma_fraction": 0.0026,
+          "roughness": 0.7681,
+          "failed_tracks": 1
+        },
+        {
+          "start": 54,
+          "end": 56,
+          "sharpness": 1429.6307,
+          "extreme_luma_fraction": 0.0003,
+          "roughness": 0.2761,
+          "failed_tracks": 0
+        },
+        {
+          "start": 57,
+          "end": 59,
+          "sharpness": 1020.4161,
+          "extreme_luma_fraction": 0.0244,
+          "roughness": 0.849,
+          "failed_tracks": 0
+        },
+        {
+          "start": 60,
+          "end": 62,
+          "sharpness": 533.9424,
+          "extreme_luma_fraction": 0.003,
+          "roughness": 0.6765,
+          "failed_tracks": 0
+        }
+      ],
+      "results": {
+        "chronological": {
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "ndcg_3": 0.4398,
+          "picked_best": false
+        },
+        "shotpilot_steadiness": {
+          "order": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "ndcg_3": 0.308,
+          "picked_best": false
+        },
+        "quality_proxy": {
+          "order": [
+            1,
+            0,
+            3,
+            2
+          ],
+          "ndcg_3": 0.2662,
+          "picked_best": false
+        }
+      }
+    }
+  ],
+  "summary": {
+    "chronological": {
+      "avg_ndcg_3": 0.5539,
+      "best_pick_count": 1,
+      "total": 4
+    },
+    "shotpilot_steadiness": {
+      "avg_ndcg_3": 0.6175,
+      "best_pick_count": 1,
+      "total": 4
+    },
+    "quality_proxy": {
+      "avg_ndcg_3": 0.5174,
+      "best_pick_count": 1,
+      "total": 4
+    }
+  }
+}

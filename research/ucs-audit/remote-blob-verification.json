@@ -1,0 +1,349 @@
+{
+  "commit": "aacdaf08254638fe9c0004e277bfe7d93d081332",
+  "method": "GitHub Contents API Git blob SHA compared to locally computed Git blob SHA",
+  "matches": 57,
+  "files": [
+    {
+      "path": "universal-content-studio/DEPENDENCIES.json",
+      "expected": "d43adc10939f68a99f3dcf08368dd1aa97fc4562",
+      "got": "d43adc10939f68a99f3dcf08368dd1aa97fc4562",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/HANDOFF.md",
+      "expected": "18092c4327cf340c0ed794f4e3a6e7e6ee48ddb5",
+      "got": "18092c4327cf340c0ed794f4e3a6e7e6ee48ddb5",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/IMPLEMENTATION.md",
+      "expected": "74b1934495807d33b67b6d75fff84d345fd352c1",
+      "got": "74b1934495807d33b67b6d75fff84d345fd352c1",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/MANIFEST.json",
+      "expected": "28a555f5c35b84b1756ca5a2a14303d4a385b459",
+      "got": "28a555f5c35b84b1756ca5a2a14303d4a385b459",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/README.md",
+      "expected": "3a607144dbc9c6aa0994a887f8187b0292b33d4f",
+      "got": "3a607144dbc9c6aa0994a887f8187b0292b33d4f",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/RELEASE-VERIFICATION.md",
+      "expected": "cd5decd457d92687edbf4f52e952994c8948b4b9",
+      "got": "cd5decd457d92687edbf4f52e952994c8948b4b9",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/SECURITY-LICENSING.md",
+      "expected": "b76bfdc26495a71f46398c91e57211be2814f1e1",
+      "got": "b76bfdc26495a71f46398c91e57211be2814f1e1",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/SKILL.md",
+      "expected": "2011eff60ba6aa5b08605417fa5b3046c3dfc295",
+      "got": "2011eff60ba6aa5b08605417fa5b3046c3dfc295",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/SOURCES.md",
+      "expected": "731acc0c35eeebcd18e03c431217804646dd3855",
+      "got": "731acc0c35eeebcd18e03c431217804646dd3855",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/TEST_RESULTS.txt",
+      "expected": "6e5524771e9ce0a93d4d7a3c88af9caae3960688",
+      "got": "6e5524771e9ce0a93d4d7a3c88af9caae3960688",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/audio_review.py",
+      "expected": "a918c3d2feb6f7b277504b4027cd914d4743b7a4",
+      "got": "a918c3d2feb6f7b277504b4027cd914d4743b7a4",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/benchmarks/REPORT.md",
+      "expected": "1c7b87848e79dd7af7fdf344ef07ca974ad8b97b",
+      "got": "1c7b87848e79dd7af7fdf344ef07ca974ad8b97b",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/benchmarks/cases.json",
+      "expected": "c9d57078fd89fcae7ca5c3e575658f3dd65cd196",
+      "got": "c9d57078fd89fcae7ca5c3e575658f3dd65cd196",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/benchmarks/reproduce.py",
+      "expected": "9efbd255beba5444db22b06a99b2d0dafccf2316",
+      "got": "9efbd255beba5444db22b06a99b2d0dafccf2316",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/benchmarks/results.json",
+      "expected": "9cd48d2b08e27cd237e4414a199932885bae3ba6",
+      "got": "9cd48d2b08e27cd237e4414a199932885bae3ba6",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/examples/design-audit/package-lock.json",
+      "expected": "1c7a1a0e8a90bacfad8c756de61464c634c694d0",
+      "got": "1c7a1a0e8a90bacfad8c756de61464c634c694d0",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/examples/design-audit/package.json",
+      "expected": "33d9558285b3427bbe2dfb49429fb43aa2931b07",
+      "got": "33d9558285b3427bbe2dfb49429fb43aa2931b07",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/examples/ffmpeg-stills.jpg",
+      "expected": "2aae13b7bd9a15a8325eaeb66d79ea5a9fc5faba",
+      "got": "2aae13b7bd9a15a8325eaeb66d79ea5a9fc5faba",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/examples/gain-history.json",
+      "expected": "39815828037074b13574bbd36b71529de88aa0ca",
+      "got": "39815828037074b13574bbd36b71529de88aa0ca",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/examples/motion/index.html",
+      "expected": "d6a54c3b90424e45e651a84072528a32ecafb257",
+      "got": "d6a54c3b90424e45e651a84072528a32ecafb257",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/examples/motion/motion-sheet.jpg",
+      "expected": "fac0113b5d73449c7939ddc5b1ba81723db8426f",
+      "got": "fac0113b5d73449c7939ddc5b1ba81723db8426f",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/examples/motion/npm-audit.json",
+      "expected": "a02899429bdb015f69bc97292be79f2f3cfd5dfe",
+      "got": "a02899429bdb015f69bc97292be79f2f3cfd5dfe",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/examples/motion/package-lock.json",
+      "expected": "062c8882db5e907586d3dd2fd01f6ee52bcc8200",
+      "got": "062c8882db5e907586d3dd2fd01f6ee52bcc8200",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/examples/motion/package.json",
+      "expected": "df4d48a23cd7a10a729ee1c06441b0ec86c2a552",
+      "got": "df4d48a23cd7a10a729ee1c06441b0ec86c2a552",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/examples/telugu-script.json",
+      "expected": "dafbd4103afaea9389dd7afd6184053fac7bc31f",
+      "got": "dafbd4103afaea9389dd7afd6184053fac7bc31f",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/ffmpeg-qa-sample.mp4",
+      "expected": "83b51ada933126cfe768ccccee599659cf66e3aa",
+      "got": "83b51ada933126cfe768ccccee599659cf66e3aa",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/growth_evidence.py",
+      "expected": "611f76bc5641b0e18812a5a4524ebe2890846949",
+      "got": "611f76bc5641b0e18812a5a4524ebe2890846949",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/hyperframes-qa-sample.mp4",
+      "expected": "e501c6b5187835c03ac42c333423e5fa45b5105d",
+      "got": "e501c6b5187835c03ac42c333423e5fa45b5105d",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/install.py",
+      "expected": "6f37e94d47464d904c10ae44eada5d7d2b732651",
+      "got": "6f37e94d47464d904c10ae44eada5d7d2b732651",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/intelligence.py",
+      "expected": "c8ecf6c25dc6666febf0a4069ed662f15ce7818d",
+      "got": "c8ecf6c25dc6666febf0a4069ed662f15ce7818d",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/learning.py",
+      "expected": "91485e31363fabd0c38c7217debfb6e1906d1aef",
+      "got": "91485e31363fabd0c38c7217debfb6e1906d1aef",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/media_cache.py",
+      "expected": "b41d784cec1de3c8253eff213d3d850e1aa04e7c",
+      "got": "b41d784cec1de3c8253eff213d3d850e1aa04e7c",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/object_track.py",
+      "expected": "b7dc455032c5d4271be17f8b2145327d7c24d095",
+      "got": "b7dc455032c5d4271be17f8b2145327d7c24d095",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/optional-vision.txt",
+      "expected": "3f2ac89b4c180526ce602494a96cfa741aecbe17",
+      "got": "3f2ac89b4c180526ce602494a96cfa741aecbe17",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/optional-voice.txt",
+      "expected": "6fbd4aad96ae0d36d5ecadb825d4fa21e48b539e",
+      "got": "6fbd4aad96ae0d36d5ecadb825d4fa21e48b539e",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/platform_insights.py",
+      "expected": "50a28d6f32092c38eba44af8ccd272713fc21008",
+      "got": "50a28d6f32092c38eba44af8ccd272713fc21008",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/reference_style.py",
+      "expected": "a5fe0293e6bd41ed4d252390bf0fe45ce6ff0c8c",
+      "got": "a5fe0293e6bd41ed4d252390bf0fe45ce6ff0c8c",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/references/brand.md",
+      "expected": "0f3a4d0e945ffa37e2f2b4a9935daebafa5ed024",
+      "got": "0f3a4d0e945ffa37e2f2b4a9935daebafa5ed024",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/references/creative.md",
+      "expected": "8a4b9f84fe9ee2d178a7b2eca30771b5c007f609",
+      "got": "8a4b9f84fe9ee2d178a7b2eca30771b5c007f609",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/references/finishing.md",
+      "expected": "15f6a41a33b12406b7786a406f75d1bde2ff4c40",
+      "got": "15f6a41a33b12406b7786a406f75d1bde2ff4c40",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/references/growth.md",
+      "expected": "f3fef7eddd5f773e44b054e07f3fc10ad428d10d",
+      "got": "f3fef7eddd5f773e44b054e07f3fc10ad428d10d",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/references/production.md",
+      "expected": "9326179e9abc624eaf996bb6eb164dfd3d8408d2",
+      "got": "9326179e9abc624eaf996bb6eb164dfd3d8408d2",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/references/tools.md",
+      "expected": "0f99a753061011f623843309efd7a795585396bd",
+      "got": "0f99a753061011f623843309efd7a795585396bd",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/review_render.py",
+      "expected": "8118a6562bc006f10dbf7257f94ed5b6c7236f62",
+      "got": "8118a6562bc006f10dbf7257f94ed5b6c7236f62",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/studio.py",
+      "expected": "42c4d6635ec37e179e6d6290fbf83dc94724b748",
+      "got": "42c4d6635ec37e179e6d6290fbf83dc94724b748",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/telugu_voice.py",
+      "expected": "a8e1fcec91319d134b39f0e540fa1c1a23d58db1",
+      "got": "a8e1fcec91319d134b39f0e540fa1c1a23d58db1",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/test_advanced.py",
+      "expected": "7da5bbc46237cf664692a2155e7943a4649004db",
+      "got": "7da5bbc46237cf664692a2155e7943a4649004db",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/test_intelligence.py",
+      "expected": "01630c04af09e15b8499b9e662414f780eeac2c1",
+      "got": "01630c04af09e15b8499b9e662414f780eeac2c1",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/test_release.py",
+      "expected": "4acc8fab5597c24f0572d75cca11dcb9508447e9",
+      "got": "4acc8fab5597c24f0572d75cca11dcb9508447e9",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/test_sol_core.py",
+      "expected": "551372e57f2624722e086c2960271484195344a4",
+      "got": "551372e57f2624722e086c2960271484195344a4",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/test_studio.py",
+      "expected": "0532904e9e3ef2d966c19518d8f3ace4ac8fea19",
+      "got": "0532904e9e3ef2d966c19518d8f3ace4ac8fea19",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/timeline.py",
+      "expected": "b3fb2bb996361be7eac991b5c63ae71b8381843a",
+      "got": "b3fb2bb996361be7eac991b5c63ae71b8381843a",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/transitions.py",
+      "expected": "117493ca4ec095fcc15fb1316c8700ef1a5e3a05",
+      "got": "117493ca4ec095fcc15fb1316c8700ef1a5e3a05",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/upstream.py",
+      "expected": "feb6c37cc226269ad122e0fe8bd20402cc1aa859",
+      "got": "feb6c37cc226269ad122e0fe8bd20402cc1aa859",
+      "ok": true
+    },
+    {
+      "path": "universal-content-studio/voice_model.lock.json",
+      "expected": "c896a69962d32f253517b0b9f68ed41e54162537",
+      "got": "c896a69962d32f253517b0b9f68ed41e54162537",
+      "ok": true
+    },
+    {
+      "path": "release/universal-content-studio-v0.4.zip",
+      "expected": "6bb630dace790b2d6df15305ac5ee835ae38800c",
+      "got": "6bb630dace790b2d6df15305ac5ee835ae38800c",
+      "ok": true
+    },
+    {
+      "path": "release/universal-content-studio-v0.4.zip.sha256",
+      "expected": "6bf0c04eacfe1cbb0b26158904f6fb008140b59e",
+      "got": "6bf0c04eacfe1cbb0b26158904f6fb008140b59e",
+      "ok": true
+    }
+  ]
+}

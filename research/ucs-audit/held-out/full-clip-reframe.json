@@ -1,0 +1,174 @@
+[
+  {
+    "id": "product",
+    "source_sha256": "24efea730549a169e49b0316e94e730478082a054cf4bcc2fe9b9a9ac5bf85bf",
+    "fps": 25,
+    "seconds": 40.04,
+    "methods": {
+      "center": {
+        "frames": 334,
+        "labelled_frames": 334,
+        "hero95": 0,
+        "both_labelled_frames": 334,
+        "both95": 0,
+        "fallback_frames": 0,
+        "non_hero_fit_frames": 0,
+        "crop_only_hero95": 0,
+        "longest_hero_loss_frames": 334,
+        "layout_switches": 0,
+        "peak_pan_width_per_second": 0.0
+      },
+      "full_frame_or_fit": {
+        "frames": 334,
+        "labelled_frames": 334,
+        "hero95": 334,
+        "both_labelled_frames": 334,
+        "both95": 302,
+        "fallback_frames": 302,
+        "non_hero_fit_frames": 0,
+        "crop_only_hero95": 32,
+        "longest_hero_loss_frames": 0,
+        "layout_switches": 23,
+        "peak_pan_width_per_second": 0.1637
+      },
+      "fixed_tiles_or_fit": {
+        "frames": 334,
+        "labelled_frames": 334,
+        "hero95": 334,
+        "both_labelled_frames": 334,
+        "both95": 6,
+        "fallback_frames": 6,
+        "non_hero_fit_frames": 0,
+        "crop_only_hero95": 328,
+        "longest_hero_loss_frames": 0,
+        "layout_switches": 10,
+        "peak_pan_width_per_second": 0.2294
+      },
+      "generic_tiles_or_fit": {
+        "frames": 334,
+        "labelled_frames": 334,
+        "hero95": 334,
+        "both_labelled_frames": 334,
+        "both95": 41,
+        "fallback_frames": 41,
+        "non_hero_fit_frames": 0,
+        "crop_only_hero95": 293,
+        "longest_hero_loss_frames": 0,
+        "layout_switches": 26,
+        "peak_pan_width_per_second": 0.1598
+      },
+      "generic_tiles_hold_5": {
+        "frames": 334,
+        "labelled_frames": 334,
+        "hero95": 334,
+        "both_labelled_frames": 334,
+        "both95": 8,
+        "fallback_frames": 8,
+        "non_hero_fit_frames": 0,
+        "crop_only_hero95": 326,
+        "longest_hero_loss_frames": 0,
+        "layout_switches": 6,
+        "peak_pan_width_per_second": 0.2117
+      },
+      "fit": {
+        "frames": 334,
+        "labelled_frames": 334,
+        "hero95": 334,
+        "both_labelled_frames": 334,
+        "both95": 334,
+        "fallback_frames": 334,
+        "non_hero_fit_frames": 0,
+        "crop_only_hero95": 0,
+        "longest_hero_loss_frames": 0,
+        "layout_switches": 0,
+        "peak_pan_width_per_second": 0
+      }
+    }
+  },
+  {
+    "id": "jimmy",
+    "source_sha256": "0f2f2ca581be0ea204abf8accde56812f7c60ab3dce56b332c33457ac2d18d96",
+    "fps": 25,
+    "seconds": 42.8,
+    "methods": {
+      "center": {
+        "frames": 376,
+        "labelled_frames": 87,
+        "hero95": 87,
+        "both_labelled_frames": 0,
+        "both95": 0,
+        "fallback_frames": 0,
+        "non_hero_fit_frames": 0,
+        "crop_only_hero95": 87,
+        "longest_hero_loss_frames": 0,
+        "layout_switches": 0,
+        "peak_pan_width_per_second": 0.0
+      },
+      "full_frame_or_fit": {
+        "frames": 376,
+        "labelled_frames": 87,
+        "hero95": 87,
+        "both_labelled_frames": 0,
+        "both95": 0,
+        "fallback_frames": 220,
+        "non_hero_fit_frames": 220,
+        "crop_only_hero95": 87,
+        "longest_hero_loss_frames": 0,
+        "layout_switches": 19,
+        "peak_pan_width_per_second": 1.12
+      },
+      "fixed_tiles_or_fit": {
+        "frames": 376,
+        "labelled_frames": 87,
+        "hero95": 87,
+        "both_labelled_frames": 0,
+        "both95": 0,
+        "fallback_frames": 206,
+        "non_hero_fit_frames": 206,
+        "crop_only_hero95": 87,
+        "longest_hero_loss_frames": 0,
+        "layout_switches": 25,
+        "peak_pan_width_per_second": 1.1445
+      },
+      "generic_tiles_or_fit": {
+        "frames": 376,
+        "labelled_frames": 87,
+        "hero95": 87,
+        "both_labelled_frames": 0,
+        "both95": 0,
+        "fallback_frames": 185,
+        "non_hero_fit_frames": 185,
+        "crop_only_hero95": 87,
+        "longest_hero_loss_frames": 0,
+        "layout_switches": 13,
+        "peak_pan_width_per_second": 1.1533
+      },
+      "generic_tiles_hold_5": {
+        "frames": 376,
+        "labelled_frames": 87,
+        "hero95": 87,
+        "both_labelled_frames": 0,
+        "both95": 0,
+        "fallback_frames": 152,
+        "non_hero_fit_frames": 152,
+        "crop_only_hero95": 87,
+        "longest_hero_loss_frames": 0,
+        "layout_switches": 7,
+        "peak_pan_width_per_second": 1.1533
+      },
+      "fit": {
+        "frames": 376,
+        "labelled_frames": 87,
+        "hero95": 87,
+        "both_labelled_frames": 0,
+        "both95": 0,
+        "fallback_frames": 376,
+        "non_hero_fit_frames": 289,
+        "crop_only_hero95": 0,
+        "longest_hero_loss_frames": 0,
+        "layout_switches": 0,
+        "peak_pan_width_per_second": 0
+      }
+    }
+  }
+]

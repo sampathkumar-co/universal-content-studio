@@ -1,0 +1,99 @@
+{
+  "fps": 25,
+  "tolerance_frames": 2,
+  "results": [
+    {
+      "case": "montage.mp4",
+      "ground_truth_frames": [
+        50,
+        100,
+        150
+      ],
+      "predictions": {
+        "ffmpeg_scene_0_35": {
+          "frames": [
+            50,
+            100,
+            150
+          ],
+          "seconds": 0.124,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "adaptive": {
+          "frames": [
+            50,
+            100,
+            150
+          ],
+          "seconds": 0.441,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "content": {
+          "frames": [
+            50,
+            100,
+            150
+          ],
+          "seconds": 0.216,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        }
+      }
+    },
+    {
+      "case": "continuous.mp4",
+      "ground_truth_frames": [],
+      "predictions": {
+        "ffmpeg_scene_0_35": {
+          "frames": [],
+          "seconds": 0.088,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "adaptive": {
+          "frames": [],
+          "seconds": 0.283,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "content": {
+          "frames": [],
+          "seconds": 0.267,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        }
+      }
+    }
+  ],
+  "montage_sources": [
+    [
+      "jewellery.mp4",
+      4.0,
+      2
+    ],
+    [
+      "product.mp4",
+      0,
+      2
+    ],
+    [
+      "talking-head.mp4",
+      6,
+      2
+    ],
+    [
+      "cinematic.webm",
+      57,
+      2
+    ]
+  ],
+  "limits": "Straight cuts constructed from real footage and one visually inspected continuous take. No dissolves or independent labels beyond constructed boundaries."
+}

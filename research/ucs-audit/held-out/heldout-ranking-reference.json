@@ -1,0 +1,1135 @@
+{
+  "heldout_ranking": {
+    "cases": [
+      {
+        "source": "velos.webm",
+        "brief": "Show a cyclist pedalling in profile with scenic context.",
+        "windows": [
+          [
+            2,
+            4.5
+          ],
+          [
+            10,
+            12.5
+          ],
+          [
+            18,
+            20.5
+          ],
+          [
+            27,
+            29.5
+          ]
+        ],
+        "grades": [
+          0,
+          1,
+          3,
+          1
+        ],
+        "rationale": "Road markings, aerial road context, clear rider, then the mountain vista.",
+        "sha256": "d146cdcbca1462e20791687c80e46993a0a0a551bb524cf7c8e9b7de351c960b",
+        "scores": {
+          "chronological": {
+            "order_zero_based": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "ndcg_at_3": 0.5080513396093447,
+            "best_first": false,
+            "best_in_top_2": false
+          },
+          "shotpilot_steadiness": {
+            "order_zero_based": [
+              3,
+              1,
+              0,
+              2
+            ],
+            "ndcg_at_3": 0.20058342686518504,
+            "best_first": false,
+            "best_in_top_2": false
+          },
+          "quality_proxy": {
+            "order_zero_based": [
+              1,
+              0,
+              3,
+              2
+            ],
+            "ndcg_at_3": 0.18448074764649575,
+            "best_first": false,
+            "best_in_top_2": false
+          }
+        },
+        "features": [
+          {
+            "sharpness": 1109.1736,
+            "extreme_luma_fraction": 0.0004,
+            "roughness": 0.8616,
+            "failed_tracks": 0
+          },
+          {
+            "sharpness": 1002.3936,
+            "extreme_luma_fraction": 0.0001,
+            "roughness": 0.4225,
+            "failed_tracks": 0
+          },
+          {
+            "sharpness": 903.2372,
+            "extreme_luma_fraction": 0.008,
+            "roughness": 11.506,
+            "failed_tracks": 1
+          },
+          {
+            "sharpness": 715.0101,
+            "extreme_luma_fraction": 0.002,
+            "roughness": 0.222,
+            "failed_tracks": 0
+          }
+        ]
+      },
+      {
+        "source": "velos.webm",
+        "brief": "Open on a broad alpine landscape. Keep distracting built features small.",
+        "windows": [
+          [
+            2,
+            4.5
+          ],
+          [
+            10,
+            12.5
+          ],
+          [
+            18,
+            20.5
+          ],
+          [
+            27,
+            29.5
+          ]
+        ],
+        "grades": [
+          0,
+          2,
+          1,
+          3
+        ],
+        "rationale": "Mountain vista gives the cleanest open geography.",
+        "sha256": "d146cdcbca1462e20791687c80e46993a0a0a551bb524cf7c8e9b7de351c960b",
+        "scores": {
+          "chronological": {
+            "order_zero_based": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "ndcg_at_3": 0.25474746577380225,
+            "best_first": false,
+            "best_in_top_2": false
+          },
+          "shotpilot_steadiness": {
+            "order_zero_based": [
+              3,
+              1,
+              0,
+              2
+            ],
+            "ndcg_at_3": 0.9467676761267002,
+            "best_first": true,
+            "best_in_top_2": true
+          },
+          "quality_proxy": {
+            "order_zero_based": [
+              1,
+              0,
+              3,
+              2
+            ],
+            "ndcg_at_3": 0.6920202103528978,
+            "best_first": false,
+            "best_in_top_2": false
+          }
+        },
+        "features": [
+          {
+            "sharpness": 1109.1736,
+            "extreme_luma_fraction": 0.0004,
+            "roughness": 0.8616,
+            "failed_tracks": 0
+          },
+          {
+            "sharpness": 1002.3936,
+            "extreme_luma_fraction": 0.0001,
+            "roughness": 0.4225,
+            "failed_tracks": 0
+          },
+          {
+            "sharpness": 903.2372,
+            "extreme_luma_fraction": 0.008,
+            "roughness": 11.506,
+            "failed_tracks": 1
+          },
+          {
+            "sharpness": 715.0101,
+            "extreme_luma_fraction": 0.002,
+            "roughness": 0.222,
+            "failed_tracks": 0
+          }
+        ]
+      },
+      {
+        "source": "traffic.webm",
+        "brief": "Lead with a legible bus destination sign on a fully visible foreground bus.",
+        "windows": [
+          [
+            2,
+            4.5
+          ],
+          [
+            10,
+            12.5
+          ],
+          [
+            18,
+            20.5
+          ],
+          [
+            28,
+            30.5
+          ]
+        ],
+        "grades": [
+          2,
+          1,
+          3,
+          0
+        ],
+        "rationale": "The San Bruno bus front and sign have the clearest combined visibility around 18s.",
+        "sha256": "e5facb24baf755f0c1193999d823e99f6032661ad2bdef5cc28cc1cbbfde03e2",
+        "scores": {
+          "chronological": {
+            "order_zero_based": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "ndcg_at_3": 0.7591919243197319,
+            "best_first": false,
+            "best_in_top_2": false
+          },
+          "shotpilot_steadiness": {
+            "order_zero_based": [
+              3,
+              0,
+              1,
+              2
+            ],
+            "ndcg_at_3": 0.25474746577380225,
+            "best_first": false,
+            "best_in_top_2": false
+          },
+          "quality_proxy": {
+            "order_zero_based": [
+              3,
+              0,
+              1,
+              2
+            ],
+            "ndcg_at_3": 0.25474746577380225,
+            "best_first": false,
+            "best_in_top_2": false
+          }
+        },
+        "features": [
+          {
+            "sharpness": 2495.403,
+            "extreme_luma_fraction": 0.0241,
+            "roughness": 0.3818,
+            "failed_tracks": 0
+          },
+          {
+            "sharpness": 2346.8099,
+            "extreme_luma_fraction": 0.004,
+            "roughness": 1.6267,
+            "failed_tracks": 0
+          },
+          {
+            "sharpness": 2011.8945,
+            "extreme_luma_fraction": 0.0085,
+            "roughness": 2.8644,
+            "failed_tracks": 0
+          },
+          {
+            "sharpness": 2027.7456,
+            "extreme_luma_fraction": 0.0035,
+            "roughness": 0.0641,
+            "failed_tracks": 0
+          }
+        ]
+      },
+      {
+        "source": "traffic.webm",
+        "brief": "Establish depth in the street and reveal people crossing in the mid-distance.",
+        "windows": [
+          [
+            2,
+            4.5
+          ],
+          [
+            10,
+            12.5
+          ],
+          [
+            18,
+            20.5
+          ],
+          [
+            28,
+            30.5
+          ]
+        ],
+        "grades": [
+          1,
+          0,
+          1,
+          3
+        ],
+        "rationale": "The last option reveals the gaps between foreground vehicles and crossing pedestrians.",
+        "sha256": "e5facb24baf755f0c1193999d823e99f6032661ad2bdef5cc28cc1cbbfde03e2",
+        "scores": {
+          "chronological": {
+            "order_zero_based": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "ndcg_at_3": 0.18448074764649575,
+            "best_first": false,
+            "best_in_top_2": false
+          },
+          "shotpilot_steadiness": {
+            "order_zero_based": [
+              3,
+              0,
+              1,
+              2
+            ],
+            "ndcg_at_3": 0.938506417451168,
+            "best_first": true,
+            "best_in_top_2": true
+          },
+          "quality_proxy": {
+            "order_zero_based": [
+              3,
+              0,
+              1,
+              2
+            ],
+            "ndcg_at_3": 0.938506417451168,
+            "best_first": true,
+            "best_in_top_2": true
+          }
+        },
+        "features": [
+          {
+            "sharpness": 2495.403,
+            "extreme_luma_fraction": 0.0241,
+            "roughness": 0.3818,
+            "failed_tracks": 0
+          },
+          {
+            "sharpness": 2346.8099,
+            "extreme_luma_fraction": 0.004,
+            "roughness": 1.6267,
+            "failed_tracks": 0
+          },
+          {
+            "sharpness": 2011.8945,
+            "extreme_luma_fraction": 0.0085,
+            "roughness": 2.8644,
+            "failed_tracks": 0
+          },
+          {
+            "sharpness": 2027.7456,
+            "extreme_luma_fraction": 0.0035,
+            "roughness": 0.0641,
+            "failed_tracks": 0
+          }
+        ]
+      },
+      {
+        "source": "lviw.webm",
+        "brief": "Show the launch from the starting line with recognisable rider action.",
+        "windows": [
+          [
+            5,
+            7.5
+          ],
+          [
+            14,
+            16.5
+          ],
+          [
+            27,
+            29.5
+          ],
+          [
+            39,
+            41.5
+          ]
+        ],
+        "grades": [
+          1,
+          1,
+          3,
+          2
+        ],
+        "rationale": "Rider pushes off beside a marshal in the third option.",
+        "sha256": "fc3c593f3f9e598ac22d3e9c06219105129eb00cd9a7ee9a9e3bb24d9b18b4ec",
+        "scores": {
+          "chronological": {
+            "order_zero_based": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "ndcg_at_3": 0.5462626288265326,
+            "best_first": false,
+            "best_in_top_2": false
+          },
+          "shotpilot_steadiness": {
+            "order_zero_based": [
+              1,
+              2,
+              3,
+              0
+            ],
+            "ndcg_at_3": 0.7363636171343382,
+            "best_first": false,
+            "best_in_top_2": true
+          },
+          "quality_proxy": {
+            "order_zero_based": [
+              1,
+              3,
+              0,
+              2
+            ],
+            "ndcg_at_3": 0.36121211352040195,
+            "best_first": false,
+            "best_in_top_2": false
+          }
+        },
+        "features": [
+          {
+            "sharpness": 484.8363,
+            "extreme_luma_fraction": 0.0128,
+            "roughness": 196.8285,
+            "failed_tracks": 10
+          },
+          {
+            "sharpness": 1685.9143,
+            "extreme_luma_fraction": 0.0532,
+            "roughness": 2.3955,
+            "failed_tracks": 1
+          },
+          {
+            "sharpness": 376.1863,
+            "extreme_luma_fraction": 0.0217,
+            "roughness": 2.8686,
+            "failed_tracks": 1
+          },
+          {
+            "sharpness": 753.8596,
+            "extreme_luma_fraction": 0.0093,
+            "roughness": 3.4905,
+            "failed_tracks": 1
+          }
+        ]
+      },
+      {
+        "source": "jimmy.webm",
+        "brief": "Open on a stable, unobstructed interview introduction with a readable face.",
+        "windows": [
+          [
+            0.2,
+            2.2
+          ],
+          [
+            3.5,
+            5.5
+          ],
+          [
+            6.5,
+            8.5
+          ],
+          [
+            12,
+            14
+          ]
+        ],
+        "grades": [
+          3,
+          1,
+          0,
+          0
+        ],
+        "rationale": "Only the first window has sustained direct-to-camera interview framing.",
+        "sha256": "0f2f2ca581be0ea204abf8accde56812f7c60ab3dce56b332c33457ac2d18d96",
+        "scores": {
+          "chronological": {
+            "order_zero_based": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "ndcg_at_3": 1.0,
+            "best_first": true,
+            "best_in_top_2": true
+          },
+          "shotpilot_steadiness": {
+            "order_zero_based": [
+              3,
+              0,
+              1,
+              2
+            ],
+            "ndcg_at_3": 0.6442869262030828,
+            "best_first": false,
+            "best_in_top_2": true
+          },
+          "quality_proxy": {
+            "order_zero_based": [
+              0,
+              3,
+              1,
+              2
+            ],
+            "ndcg_at_3": 0.9828422279067397,
+            "best_first": true,
+            "best_in_top_2": true
+          }
+        },
+        "features": [
+          {
+            "sharpness": 1412.064,
+            "extreme_luma_fraction": 0.0029,
+            "roughness": 3.5,
+            "failed_tracks": 8
+          },
+          {
+            "sharpness": 271.2419,
+            "extreme_luma_fraction": 0.056,
+            "roughness": 286.8192,
+            "failed_tracks": 6
+          },
+          {
+            "sharpness": 246.429,
+            "extreme_luma_fraction": 0.0062,
+            "roughness": 992.1797,
+            "failed_tracks": 8
+          },
+          {
+            "sharpness": 4039.2411,
+            "extreme_luma_fraction": 0.9262,
+            "roughness": 0.3185,
+            "failed_tracks": 0
+          }
+        ]
+      }
+    ],
+    "aggregate": {
+      "chronological": {
+        "avg_ndcg_at_3": 0.5421,
+        "best_first": 1,
+        "best_in_top_2": 1,
+        "briefs": 6
+      },
+      "shotpilot_steadiness": {
+        "avg_ndcg_at_3": 0.6202,
+        "best_first": 2,
+        "best_in_top_2": 4,
+        "briefs": 6
+      },
+      "quality_proxy": {
+        "avg_ndcg_at_3": 0.569,
+        "best_first": 2,
+        "best_in_top_2": 2,
+        "briefs": 6
+      }
+    }
+  },
+  "same_shot_recovery": [
+    {
+      "source": "traffic.webm",
+      "range": [
+        2,
+        6
+      ],
+      "distort": [
+        -0.08,
+        0.9,
+        0.83
+      ],
+      "sha256": "e5facb24baf755f0c1193999d823e99f6032661ad2bdef5cc28cc1cbbfde03e2",
+      "calibration": [
+        0,
+        1,
+        2
+      ],
+      "held_out": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "scores": {
+        "identity": {
+          "center_rgb_mae": 22.0857,
+          "per_frame": [
+            22.57762152777778,
+            22.639288194444443,
+            22.638402777777777,
+            22.7859375,
+            22.572864583333335,
+            22.361319444444444,
+            22.033628472222222,
+            21.59282986111111,
+            21.311597222222222,
+            21.333368055555557,
+            21.486996527777777,
+            21.695069444444446
+          ]
+        },
+        "v04_eq": {
+          "center_rgb_mae": 6.9759,
+          "per_frame": [
+            6.84625,
+            6.8546354166666665,
+            6.856875,
+            6.875659722222222,
+            6.877048611111111,
+            6.8772569444444445,
+            6.939375,
+            7.030590277777778,
+            7.087934027777778,
+            7.161996527777778,
+            7.15375,
+            7.1490277777777775
+          ]
+        },
+        "openkatana_lgg": {
+          "center_rgb_mae": 1.1524,
+          "per_frame": [
+            1.105607638888889,
+            1.0936284722222223,
+            1.1055208333333333,
+            1.1126041666666666,
+            1.1133680555555556,
+            1.1455729166666666,
+            1.1713888888888888,
+            1.1908854166666667,
+            1.2002256944444445,
+            1.1944618055555556,
+            1.1906597222222222,
+            1.2052256944444444
+          ]
+        },
+        "openkatana_curves": {
+          "center_rgb_mae": 2.0195,
+          "per_frame": [
+            1.8129340277777777,
+            1.8011979166666667,
+            1.7940277777777778,
+            1.8310416666666667,
+            1.8441840277777777,
+            1.94421875,
+            2.0528819444444446,
+            2.214861111111111,
+            2.2371006944444445,
+            2.2525347222222223,
+            2.234236111111111,
+            2.2150868055555555
+          ]
+        }
+      }
+    },
+    {
+      "source": "velos.webm",
+      "range": [
+        18.7,
+        22.7
+      ],
+      "distort": [
+        0.06,
+        1.08,
+        1.17
+      ],
+      "sha256": "d146cdcbca1462e20791687c80e46993a0a0a551bb524cf7c8e9b7de351c960b",
+      "calibration": [
+        0,
+        1,
+        2
+      ],
+      "held_out": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "scores": {
+        "identity": {
+          "center_rgb_mae": 16.016,
+          "per_frame": [
+            15.885381944444445,
+            15.88953125,
+            15.948819444444444,
+            15.960381944444444,
+            16.00873263888889,
+            16.01810763888889,
+            16.033350694444444,
+            16.048211805555557,
+            16.06345486111111,
+            16.094461805555557,
+            16.116614583333334,
+            16.125260416666666
+          ]
+        },
+        "v04_eq": {
+          "center_rgb_mae": 10.6933,
+          "per_frame": [
+            10.732847222222222,
+            10.733090277777778,
+            10.713888888888889,
+            10.708229166666667,
+            10.696510416666667,
+            10.688836805555555,
+            10.692152777777778,
+            10.684722222222222,
+            10.682916666666667,
+            10.665243055555555,
+            10.664704861111112,
+            10.656614583333333
+          ]
+        },
+        "openkatana_lgg": {
+          "center_rgb_mae": 1.1561,
+          "per_frame": [
+            1.1603993055555555,
+            1.1800868055555556,
+            1.1799305555555555,
+            1.1630902777777778,
+            1.1628472222222221,
+            1.1565277777777778,
+            1.1419270833333333,
+            1.1439930555555555,
+            1.1488541666666667,
+            1.1460416666666666,
+            1.1463194444444444,
+            1.14375
+          ]
+        },
+        "openkatana_curves": {
+          "center_rgb_mae": 1.1413,
+          "per_frame": [
+            1.1578993055555555,
+            1.2080902777777778,
+            1.1926909722222223,
+            1.16234375,
+            1.142517361111111,
+            1.1337847222222222,
+            1.1172048611111112,
+            1.1128125,
+            1.1216666666666666,
+            1.115625,
+            1.1148958333333334,
+            1.1160416666666666
+          ]
+        }
+      }
+    },
+    {
+      "source": "lviw.webm",
+      "range": [
+        13,
+        17
+      ],
+      "distort": [
+        -0.05,
+        1.07,
+        1.24
+      ],
+      "sha256": "fc3c593f3f9e598ac22d3e9c06219105129eb00cd9a7ee9a9e3bb24d9b18b4ec",
+      "calibration": [
+        0,
+        1,
+        2
+      ],
+      "held_out": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "scores": {
+        "identity": {
+          "center_rgb_mae": 18.6193,
+          "per_frame": [
+            18.47045138888889,
+            18.30027777777778,
+            18.46298611111111,
+            18.57769097222222,
+            18.45078125,
+            18.557378472222222,
+            18.626649305555556,
+            18.58078125,
+            18.66769097222222,
+            18.86470486111111,
+            18.762552083333333,
+            19.109670138888887
+          ]
+        },
+        "v04_eq": {
+          "center_rgb_mae": 5.2908,
+          "per_frame": [
+            5.388715277777778,
+            5.266875,
+            5.260850694444445,
+            5.18109375,
+            5.24703125,
+            5.196857638888889,
+            5.16890625,
+            5.195381944444445,
+            5.166354166666666,
+            5.619826388888889,
+            5.408923611111111,
+            5.388628472222222
+          ]
+        },
+        "openkatana_lgg": {
+          "center_rgb_mae": 5.5539,
+          "per_frame": [
+            5.618940972222222,
+            5.504305555555556,
+            5.5821701388888885,
+            5.579427083333333,
+            5.605086805555556,
+            5.643125,
+            5.449513888888889,
+            5.472743055555555,
+            5.394513888888889,
+            5.755572916666667,
+            5.495243055555555,
+            5.545868055555555
+          ]
+        },
+        "openkatana_curves": {
+          "center_rgb_mae": 9.0417,
+          "per_frame": [
+            9.165746527777777,
+            9.0221875,
+            9.061666666666667,
+            8.92204861111111,
+            8.978975694444445,
+            8.9146875,
+            8.624739583333334,
+            8.6746875,
+            8.530434027777778,
+            9.687534722222223,
+            9.475694444444445,
+            9.442586805555555
+          ]
+        }
+      }
+    },
+    {
+      "source": "jimmy.webm",
+      "range": [
+        0.2,
+        2.6
+      ],
+      "distort": [
+        0.045,
+        0.91,
+        0.84
+      ],
+      "sha256": "0f2f2ca581be0ea204abf8accde56812f7c60ab3dce56b332c33457ac2d18d96",
+      "calibration": [
+        0,
+        1,
+        2
+      ],
+      "held_out": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "scores": {
+        "identity": {
+          "center_rgb_mae": 14.0788,
+          "per_frame": [
+            14.113697916666666,
+            14.104409722222222,
+            14.061822916666667,
+            14.069340277777778,
+            14.041371527777779,
+            14.082378472222222
+          ]
+        },
+        "v04_eq": {
+          "center_rgb_mae": 49.196,
+          "per_frame": [
+            49.31402777777778,
+            49.236302083333335,
+            49.15704861111111,
+            49.190868055555555,
+            49.10861111111111,
+            49.16923611111111
+          ]
+        },
+        "openkatana_lgg": {
+          "center_rgb_mae": 54.795,
+          "per_frame": [
+            54.9278125,
+            54.79447916666667,
+            54.77005208333333,
+            54.80960069444444,
+            54.72743055555556,
+            54.74059027777778
+          ]
+        },
+        "openkatana_curves": {
+          "center_rgb_mae": 32.5959,
+          "per_frame": [
+            32.571163194444445,
+            32.61178819444444,
+            32.594479166666666,
+            32.577465277777776,
+            32.60074652777778,
+            32.619739583333335
+          ]
+        }
+      }
+    }
+  ],
+  "inset_diagnostic": {
+    "source": "jimmy.webm",
+    "region_xyxy": [
+      92,
+      83,
+      228,
+      127
+    ],
+    "scope": "Post-hoc. Both columns score the same manually isolated inset pixels.",
+    "full_calibration_inset_score": {
+      "identity": 11.6473,
+      "v04_eq": 40.9994,
+      "openkatana_lgg": 44.744,
+      "openkatana_curves": 38.5594
+    },
+    "inset_calibration_inset_score": {
+      "identity": 11.6473,
+      "v04_eq": 7.296,
+      "openkatana_lgg": 0.6773,
+      "openkatana_curves": 0.8679
+    }
+  },
+  "cross_production_transfer": [
+    {
+      "source": "jimmy.webm",
+      "source_range": [
+        0.2,
+        2.6
+      ],
+      "reference": "velos.webm",
+      "reference_range": [
+        27,
+        29.5
+      ],
+      "roi": [
+        0.47,
+        0.34,
+        0.565,
+        0.49
+      ],
+      "subject": "Face against neutral background",
+      "source_sha256": "0f2f2ca581be0ea204abf8accde56812f7c60ab3dce56b332c33457ac2d18d96",
+      "reference_sha256": "d146cdcbca1462e20791687c80e46993a0a0a551bb524cf7c8e9b7de351c960b",
+      "calibration_indices": [
+        0,
+        1,
+        2
+      ],
+      "scored_indices_start": 4,
+      "scores": {
+        "identity": {
+          "gap_luma": 0.04067,
+          "gap_luma_std": 0.04557,
+          "gap_saturation": 0.2182,
+          "source_subject_rgb_drift": 0.0
+        },
+        "v04_eq": {
+          "gap_luma": 0.01136,
+          "gap_luma_std": 0.02183,
+          "gap_saturation": 0.12215,
+          "source_subject_rgb_drift": 10.676
+        },
+        "openkatana_lgg": {
+          "gap_luma": 0.31382,
+          "gap_luma_std": 0.0046,
+          "gap_saturation": 0.51392,
+          "source_subject_rgb_drift": 24.841
+        },
+        "openkatana_curves": {
+          "gap_luma": 0.23938,
+          "gap_luma_std": 0.03597,
+          "gap_saturation": 0.04296,
+          "source_subject_rgb_drift": 27.204
+        }
+      }
+    },
+    {
+      "source": "velos.webm",
+      "source_range": [
+        27,
+        29.5
+      ],
+      "reference": "lviw.webm",
+      "reference_range": [
+        13,
+        16
+      ],
+      "roi": [
+        0.3,
+        0.23,
+        0.72,
+        0.55
+      ],
+      "subject": "Alpine skyline and rock",
+      "source_sha256": "d146cdcbca1462e20791687c80e46993a0a0a551bb524cf7c8e9b7de351c960b",
+      "reference_sha256": "fc3c593f3f9e598ac22d3e9c06219105129eb00cd9a7ee9a9e3bb24d9b18b4ec",
+      "calibration_indices": [
+        0,
+        1,
+        2
+      ],
+      "scored_indices_start": 4,
+      "scores": {
+        "identity": {
+          "gap_luma": 0.14744,
+          "gap_luma_std": 0.12903,
+          "gap_saturation": 0.25531,
+          "source_subject_rgb_drift": 0.0
+        },
+        "v04_eq": {
+          "gap_luma": 0.00293,
+          "gap_luma_std": 0.09694,
+          "gap_saturation": 0.07804,
+          "source_subject_rgb_drift": 37.457
+        },
+        "openkatana_lgg": {
+          "gap_luma": 0.00576,
+          "gap_luma_std": 0.02111,
+          "gap_saturation": 0.21903,
+          "source_subject_rgb_drift": 40.559
+        },
+        "openkatana_curves": {
+          "gap_luma": 0.01266,
+          "gap_luma_std": 0.00754,
+          "gap_saturation": 0.01394,
+          "source_subject_rgb_drift": 46.764
+        }
+      }
+    },
+    {
+      "source": "traffic.webm",
+      "source_range": [
+        17.8,
+        20.2
+      ],
+      "reference": "jimmy.webm",
+      "reference_range": [
+        0.2,
+        2.6
+      ],
+      "roi": [
+        0.06,
+        0.33,
+        0.48,
+        0.78
+      ],
+      "subject": "Near bus front",
+      "source_sha256": "e5facb24baf755f0c1193999d823e99f6032661ad2bdef5cc28cc1cbbfde03e2",
+      "reference_sha256": "0f2f2ca581be0ea204abf8accde56812f7c60ab3dce56b332c33457ac2d18d96",
+      "calibration_indices": [
+        0,
+        1,
+        2
+      ],
+      "scored_indices_start": 4,
+      "scores": {
+        "identity": {
+          "gap_luma": 0.09525,
+          "gap_luma_std": 0.08475,
+          "gap_saturation": 0.05579,
+          "source_subject_rgb_drift": 0.0
+        },
+        "v04_eq": {
+          "gap_luma": 0.01669,
+          "gap_luma_std": 0.06581,
+          "gap_saturation": 0.1588,
+          "source_subject_rgb_drift": 42.694
+        },
+        "openkatana_lgg": {
+          "gap_luma": 0.09705,
+          "gap_luma_std": 0.10312,
+          "gap_saturation": 0.16796,
+          "source_subject_rgb_drift": 36.93
+        },
+        "openkatana_curves": {
+          "gap_luma": 0.08403,
+          "gap_luma_std": 0.07392,
+          "gap_saturation": 0.0458,
+          "source_subject_rgb_drift": 37.727
+        }
+      }
+    }
+  ]
+}
