@@ -1,9 +1,12 @@
 import unittest
+from pathlib import Path
+from tempfile import TemporaryDirectory
 
-from audio_finish import gain_expression
+from audio_finish import gain_expression, mix
 from creative_plan import compile_story, correction, review_pair, RUBRIC
 from creative_titles import markup
 from growth_evidence import find_retention_intervention
+from studio import probe, run
 
 
 class CreativeFinishTests(unittest.TestCase):
@@ -55,6 +58,19 @@ class CreativeFinishTests(unittest.TestCase):
         out = find_retention_intervention(target, [model]*5, [{"start": 2, "end": 5, "purpose": "reveal"}])
         self.assertEqual(out["edit_beat"], "reveal")
         self.assertEqual(out["seconds"], [2, 4])
+
+    def test_ducked_music_and_other_buses_keep_exact_pcm_span(self):
+        with TemporaryDirectory() as folder:
+            directory = Path(folder)
+            for name, duration, hz in (("voice", .37, 380), ("bed", 1.25, 160), ("fx", .14, 780)):
+                run(["ffmpeg", "-v", "error", "-nostdin", "-f", "lavfi", "-i",
+                     f"sine=f={hz}:duration={duration}", str(directory / f"{name}.wav")])
+            settings = {"dialogue": [{"file": "voice.wav", "normalize": False}],
+                        "music": {"file": "bed.wav"}, "effects": [{"file": "fx.wav", "at": .1}]}
+            result = mix(settings, directory, directory, .917)
+            self.assertEqual(set(result), {"premix.wav", "stem-dialogue.wav", "stem-music.wav", "stem-effects.wav"})
+            for name in result:
+                self.assertEqual(int(probe(directory / name)["streams"][0]["duration_ts"]), 44016)
 
 
 if __name__ == "__main__":

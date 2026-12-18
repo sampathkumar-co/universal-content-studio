@@ -111,7 +111,8 @@ def mix(spec, base, directory, total):
             values = ":".join(f"{k}={setting(duck.get(k, d), a, b, k)}"
                               for k, (d, a, b) in bounds.items())
             graph.append(chain + "[bed]")
-            chain = f"[bed][key]sidechaincompress={values}:makeup=1"
+            # Some FFmpeg builds stop the sidechain output at the key's last packet.
+            chain = f"[bed][key]sidechaincompress={values}:makeup=1,{pad}"
         graph.append(chain + ",asplit=2[musicmix][musicstem]")
         buses.append("[musicmix]")
         stems.append(("musicstem", "stem-music.wav"))
@@ -120,7 +121,14 @@ def mix(spec, base, directory, total):
     for label, name in [("premix", "premix.wav"), *stems]:
         args.extend(["-map", f"[{label}]", "-c:a", "pcm_f32le", str(directory / name)])
     run(args)
-    return {name: loudness(directory / name) for name in ["premix.wav", *(name for _, name in stems)]}
+    measurements = {}
+    for name in ["premix.wav", *(name for _, name in stems)]:
+        path = directory / name
+        audio = next(stream for stream in probe(path)["streams"] if stream["codec_type"] == "audio")
+        if audio["time_base"] != "1/48000" or int(audio["duration_ts"]) != round(total * 48000):
+            raise RuntimeError(f"{name} did not retain its exact timeline sample count")
+        measurements[name] = loudness(path)
+    return measurements
 
 
 def master(picture, premix, directory, settings, total):
