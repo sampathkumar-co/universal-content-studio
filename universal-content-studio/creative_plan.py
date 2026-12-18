@@ -44,7 +44,20 @@ def compile_story(job):
     timeline = 0
     for index, beat in enumerate(job["beats"]):
         by_id = {c["id"]: c for c in beat["candidates"]}
-        result = shortlist(beat["candidates"], beat["weights"])
+        required = beat.get("required_tags", [])
+        if not isinstance(required, list) or any(not isinstance(tag, str) for tag in required):
+            raise ValueError("required_tags must be a list of observed tags")
+        ordered = [item for item in beat["candidates"] if set(required).issubset(item["tags"])]
+        if not ordered:
+            raise ValueError(f"No candidate preserves the required evidence for {beat['purpose']}")
+        if selected:
+            # At equal relevance, prefer a distinct angle over a repeat of the exact source range.
+            def repeats_previous(item):
+                previous = selected[-1]
+                return (item["file"] == previous["file"]
+                        and item["start"] < previous["end"] and item["end"] > previous["start"])
+            ordered = sorted(ordered, key=repeats_previous)
+        result = shortlist(ordered, beat["weights"])
         winner = result["candidates"][0]
         if not winner["matched"]:
             raise ValueError(f"No observed evidence matches beat {beat['purpose']}")
@@ -74,7 +87,14 @@ def compile_story(job):
         timeline = first_frame + length
         part = {"file": candidate["file"], "start": start, "end": round(start + length/fps, 8)}
         anchor = candidate.get("crop_anchor", ref.get("crop_anchor"))
-        if anchor is not None:
+        if "protected_region" in candidate:
+            part["protected_region"] = candidate["protected_region"]
+            for key in ("crop_coverage", "region_margin"):
+                if key in candidate:
+                    part[key] = candidate[key]
+        elif candidate.get("native_fit"):
+            part["native_fit"] = True
+        elif anchor is not None:
             part["crop_anchor"] = setting(anchor, 0, 1, "composition anchor")
             if "crop_coverage" in candidate:
                 part["crop_coverage"] = setting(candidate["crop_coverage"], .25, 1, "composition coverage")
@@ -86,6 +106,8 @@ def compile_story(job):
                          "first_frame": first_frame, "end_frame": timeline, "music_mark": accent,
                          "unsnapped_end_frame": intended_end, "join": boundary["type"]})
     plan = {"size": job.get("size", [1080, 1920]), "fps": fps, "clips": selected}
+    if "encoder" in job:
+        plan["encoder"] = job["encoder"]
     if any(boundary["frames"] for boundary in overlaps):
         plan["transitions"] = overlaps
     title = {**job.get("title", {}), "style": design}

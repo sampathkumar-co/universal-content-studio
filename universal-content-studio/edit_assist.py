@@ -167,7 +167,12 @@ def plan_framing(plan, detect=None, cuts=None):
             part = {**base, "start": start, "end": end}
             detail = {"reason": mode}
             if mode == "region":
-                part["crop_anchor"] = scalar(clip["framing"]["anchor"], 0, 1)
+                if "protected_region" in clip["framing"]:
+                    part["protected_region"] = clip["framing"]["protected_region"]
+                    if "coverage" in clip["framing"]:
+                        part["crop_coverage"] = scalar(clip["framing"]["coverage"], .25, 1)
+                else:
+                    part["crop_anchor"] = scalar(clip["framing"]["anchor"], 0, 1)
             elif mode == "face" and detect is not None:
                 anchor, detail = detect(clip["file"], start, end, scalar(clip["framing"]["hint"], 0, 1))
                 if anchor is not None:
@@ -177,11 +182,12 @@ def plan_framing(plan, detect=None, cuts=None):
             if "crop_anchor" in part and "coverage" in clip["framing"]:
                 part["crop_coverage"] = scalar(clip["framing"]["coverage"], .25, 1)
             # Contiguous fit ranges are identical. Preserve continuous audio across their source cut.
-            if parts and "crop_anchor" not in parts[-1] and "crop_anchor" not in part:
+            crop_keys = {"crop_anchor", "protected_region"}
+            if parts and not (crop_keys & parts[-1].keys() or crop_keys & part.keys()):
                 parts[-1]["end"] = end
             else:
                 parts.append(part)
-            evidence.append({"start": start, "end": end, "layout": "crop" if "crop_anchor" in part else "fit",
+            evidence.append({"start": start, "end": end, "layout": "crop" if crop_keys & part.keys() else "fit",
                              **detail})
         result["clips"].extend(parts)
     return {"plan": result, "framing": evidence}

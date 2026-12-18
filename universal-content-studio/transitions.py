@@ -5,6 +5,7 @@ from pathlib import Path
 import tempfile
 
 from studio import local_input, probe, render, run
+from encoding import CPU, FAILURES, qualify
 
 TRANSITIONS = ("fade", "dissolve", "smoothleft", "smoothright", "wipeleft", "wiperight",
                "circlecrop", "pixelize", "fadeblack")
@@ -38,7 +39,7 @@ def transition_render(plan, output):
         graph = []
         for i, clip in enumerate(clips):
             segment = Path(scratch) / f"{i}.mp4"
-            result = render(dict(clips=[clip], fps=fps, size=plan.get("size",[1080,1920])),segment)
+            result = render(dict(clips=[clip], fps=fps, size=plan.get("size",[1080,1920]), encoder="cpu"),segment)
             stream = next(s for s in result["streams"] if s["codec_type"]=="video")
             frames = int(stream["nb_frames"])
             before = overlaps[i-1] if i else 0
@@ -62,18 +63,36 @@ def transition_render(plan, output):
             video, audio = f"x{i}", f"m{i}"
             counter += durations[i]-frames
         candidate = Path(scratch) / "out.mp4"
-        run(args + ["-filter_complex",";".join(graph),"-map",f"[{video}]","-map",f"[{audio}]",
-                    "-c:v","libx264","-preset","fast","-threads","2","-pix_fmt","yuv420p",
-                    "-c:a","aac",str(candidate)])
-        run(["ffmpeg","-v","error","-nostdin","-xerror",*local_input(candidate),"-f","null","-"])
-        result = probe(candidate)
-        stream = next(s for s in result["streams"] if s["codec_type"]=="video")
-        if int(stream["nb_frames"]) != counter:
-            raise RuntimeError(f"Expected {counter} video frames, encoded {stream['nb_frames']}")
+        mode = plan.get("encoder", "auto")
+        if mode not in {"auto", "cpu"}:
+            raise ValueError("encoder must be auto or cpu")
+        command = args + ["-filter_complex",";".join(graph),"-map",f"[{video}]","-map",f"[{audio}]"]
+        cpu = (*CPU, "-preset", "fast")
+        options, sample = cpu, {}
+        if mode == "auto" and counter / fps >= 8:
+            options, sample = qualify(command, Path(scratch), run, cpu=cpu)
+        evidence = {"selected": options[1], "sample": sample}
+
+        def encode(options):
+            run([*command, *options, "-c:a","aac",str(candidate)])
+            run(["ffmpeg","-v","error","-nostdin","-xerror",*local_input(candidate),"-f","null","-"])
+            result = probe(candidate)
+            stream = next(s for s in result["streams"] if s["codec_type"]=="video")
+            if int(stream["nb_frames"]) != counter:
+                raise RuntimeError(f"Expected {counter} video frames, encoded {stream['nb_frames']}")
+
+        try:
+            encode(options)
+        except (*FAILURES, RuntimeError):
+            if options == cpu:
+                raise
+            candidate.unlink(missing_ok=True)
+            evidence.update(fallback="hardware render or validation failed", selected=cpu[1])
+            encode(cpu)
         import shutil
         with candidate.open("rb") as source, output.open("xb") as destination:
             shutil.copyfileobj(source,destination)
-    return {"frames":counter,"fps":fps,"seconds":counter/fps,"transitions":names}
+    return {"frames":counter,"fps":fps,"seconds":counter/fps,"transitions":names, "encoding":evidence}
 
 
 def main():

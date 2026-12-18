@@ -73,3 +73,26 @@ See [benchmarks](benchmarks/REPORT.md) and the [security, dependency and licensi
 ## v0.4 finishing release
 
 See [finishing workflows](references/finishing.md) for FCPXML, advanced transitions, masks, camera motion and voice cues. See [the current source audit](SOURCES.md) for what each adapter actually runs. Read [release verification](RELEASE-VERIFICATION.md) for the creative review, real outputs and external blockers.
+
+## v0.7
+
+See [daily use](references/daily-use.md). Run `python studio.py doctor` to check
+core dependencies and optionally initialize the hardware encoders. On edits of
+at least eight seconds, auto mode compares up to 48 frames from the opening
+shot or transition timeline to CPU x264. It requires at least 0.975 SSIM,
+a sample within 150% of the CPU size and a measured 10% encoding speed advantage.
+Set `"encoder":"cpu"` for predictable calibration-free export. Inspect the full
+export for visible quality. Failed hardware encode or decode retries on CPU.
+
+Shot plans can explicitly preserve a horizontal subject/context range through
+`protected_region: [left, right]` in normalized source pixels. Add
+`region_margin` to protect edges and `crop_coverage` to retain more source width.
+Use `native_fit: true` to fit the complete frame without enlargement. Existing
+explicit crop controls continue to behave as authored. For story planning,
+`required_tags` on a beat can require evidence the selected shot must contain.
+
+Runtime safety remains scoped to trusted inputs and tools. The motion wrapper
+requires browser sandboxing, disables automatic installation and telemetry, and
+uses a per-job cache and temporary directory. These settings do not isolate
+untrusted HTML from the network. Optional H.264 encoders use your installed
+FFmpeg build and drivers. No new dependencies are distributed.

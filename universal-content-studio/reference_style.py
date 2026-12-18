@@ -7,6 +7,7 @@ import statistics
 import tempfile
 
 from intelligence import inspect_media
+from media_cache import inspect_cached
 from object_track import modules
 from studio import local_input, probe, render, run
 
@@ -52,6 +53,7 @@ def shot_signature(source, start, end):
 
 
 def profile(path, *, cache=None, start=0.0, end=None):
+    path = Path(path).resolve(strict=True)
     metrics = inspect_media(path, cache=cache)
     end = min(metrics["duration"], end) if end is not None else metrics["duration"]
     if not 0 <= start < end or end-start > 120:
@@ -63,11 +65,24 @@ def profile(path, *, cache=None, start=0.0, end=None):
     boundaries.append(end)
     if len(boundaries) > 25:
         raise ValueError("Choose a reference window with at most 24 usable shots")
-    shots = []
-    for a, b in zip(boundaries, boundaries[1:]):
-        shots.append(dict(start=a, end=b, seconds=round(b-a, 4), **shot_signature(path,a,b)))
-    return dict(reference_sha256=metrics["sha256"], shots=shots,
-                limitations="Scene changes and colour are measurements. Motion includes both camera and subject changes.")
+    def measure(source, digest):
+        shots = [dict(start=a, end=b, seconds=round(b-a, 4), **shot_signature(source,a,b))
+                 for a, b in zip(boundaries, boundaries[1:])]
+        return dict(reference_sha256=digest, shots=shots,
+                    limitations="Scene changes and colour are measurements. Motion includes camera and subject changes.")
+
+    if cache is not None:
+        from importlib.metadata import PackageNotFoundError, version
+        try:
+            vision = version("opencv-python-headless")
+        except PackageNotFoundError:
+            try:
+                vision = version("opencv-python")
+            except PackageNotFoundError:
+                vision = None
+        if vision:
+            return inspect_cached(path, cache, measure, scope=["reference-profile-v1", boundaries, vision])
+    return measure(path, metrics["sha256"])
 
 
 def derive(profile_result, shots, size, fps):
