@@ -21,7 +21,7 @@ class AdvancedTests(unittest.TestCase):
                                          "avg_frame_rate":"30/1","duration":"6"}],
                             "format":{"duration":"6","start_time":"0"}}
         with tempfile.TemporaryDirectory() as scratch:
-            project=Path(scratch)
+            project=Path(scratch).resolve()
             clip=project/"a & b.mp4"
             clip.touch()
             output=project/"edit.fcpxml"
@@ -37,7 +37,7 @@ class AdvancedTests(unittest.TestCase):
 
     def test_resolve_import_requires_matching_project(self):
         with tempfile.TemporaryDirectory() as scratch:
-            xml=Path(scratch)/"local.fcpxml"
+            xml=Path(scratch).resolve()/"local.fcpxml"
             xml.touch()
             resolve=MagicMock()
             project=resolve.GetProjectManager().GetCurrentProject()
