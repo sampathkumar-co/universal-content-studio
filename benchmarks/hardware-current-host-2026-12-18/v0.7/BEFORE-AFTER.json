@@ -1,0 +1,75 @@
+{
+  "cpu": {
+    "seconds": 15.299,
+    "bytes": 5421394,
+    "frames": 432,
+    "encoding": {
+      "selected": "libx264"
+    }
+  },
+  "auto": {
+    "seconds": 19.9,
+    "bytes": 5421394,
+    "frames": 432,
+    "encoding": {
+      "selected": "libx264",
+      "sample": {
+        "cpu": {
+          "seconds": 1.845,
+          "bytes": 542629
+        },
+        "nvenc": {
+          "reason": "initialization_or_decode_failed"
+        },
+        "qsv": {
+          "reason": "size",
+          "seconds": 0.72,
+          "bytes": 837232,
+          "ssim_vs_cpu": 0.981634
+        },
+        "amf": {
+          "reason": "initialization_or_decode_failed"
+        }
+      }
+    }
+  },
+  "fill": {
+    "seconds": 0.971,
+    "bytes": 176429
+  },
+  "protected": {
+    "seconds": 0.674,
+    "bytes": 70720
+  },
+  "cold": 1.536,
+  "warm": 0.022,
+  "documentary_overlap": {
+    "frames": 232,
+    "fps": 24,
+    "seconds": 9.666666666666666,
+    "transitions": [
+      "fade"
+    ],
+    "encoding": {
+      "selected": "libx264",
+      "sample": {
+        "cpu": {
+          "seconds": 0.336,
+          "bytes": 142281
+        },
+        "nvenc": {
+          "reason": "initialization_or_decode_failed"
+        },
+        "qsv": {
+          "reason": "speed",
+          "seconds": 0.382,
+          "bytes": 173243,
+          "ssim_vs_cpu": 0.987337
+        },
+        "amf": {
+          "reason": "initialization_or_decode_failed"
+        }
+      }
+    }
+  }
+}
