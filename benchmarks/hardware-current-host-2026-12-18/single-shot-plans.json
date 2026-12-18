@@ -1,0 +1,194 @@
+[
+  {
+    "id": "jewellery",
+    "source": "jewellery.mp4",
+    "start": 2,
+    "end": 6,
+    "size": [
+      540,
+      960
+    ],
+    "fps": 30,
+    "brief": "A restrained luxury bangles detail; keep the gold and hand action legible.",
+    "v06": {
+      "saturation": 0.98,
+      "contrast": 1.03
+    },
+    "v04_plan": {
+      "fps": 30,
+      "size": [
+        540,
+        960
+      ],
+      "clips": [
+        {
+          "file": "jewellery.mp4",
+          "start": 2,
+          "end": 6
+        }
+      ]
+    },
+    "v06_plan": {
+      "fps": 30,
+      "size": [
+        540,
+        960
+      ],
+      "clips": [
+        {
+          "file": "jewellery.mp4",
+          "start": 2,
+          "end": 6,
+          "saturation": 0.98,
+          "contrast": 1.03
+        }
+      ]
+    }
+  },
+  {
+    "id": "product",
+    "source": "product.mp4",
+    "start": 2,
+    "end": 6,
+    "size": [
+      540,
+      960
+    ],
+    "fps": 25,
+    "brief": "Turn the wide presentation into a portrait product showcase; keep people and screen in context.",
+    "v06": {
+      "crop_anchor": 0.48,
+      "crop_coverage": 0.56,
+      "contrast": 1.05,
+      "brightness": 0.015
+    },
+    "v04_plan": {
+      "fps": 25,
+      "size": [
+        540,
+        960
+      ],
+      "clips": [
+        {
+          "file": "product.mp4",
+          "start": 2,
+          "end": 6
+        }
+      ]
+    },
+    "v06_plan": {
+      "fps": 25,
+      "size": [
+        540,
+        960
+      ],
+      "clips": [
+        {
+          "file": "product.mp4",
+          "start": 2,
+          "end": 6,
+          "crop_anchor": 0.48,
+          "crop_coverage": 0.56,
+          "contrast": 1.05,
+          "brightness": 0.015
+        }
+      ]
+    }
+  },
+  {
+    "id": "talking-head",
+    "source": "talking-head.mp4",
+    "start": 1,
+    "end": 5,
+    "size": [
+      540,
+      960
+    ],
+    "fps": 25,
+    "brief": "Keep the speaker face, microphone and gestures inside safe portrait framing.",
+    "v06": {
+      "crop_anchor": 0.5,
+      "crop_coverage": 0.8
+    },
+    "v04_plan": {
+      "fps": 25,
+      "size": [
+        540,
+        960
+      ],
+      "clips": [
+        {
+          "file": "talking-head.mp4",
+          "start": 1,
+          "end": 5
+        }
+      ]
+    },
+    "v06_plan": {
+      "fps": 25,
+      "size": [
+        540,
+        960
+      ],
+      "clips": [
+        {
+          "file": "talking-head.mp4",
+          "start": 1,
+          "end": 5,
+          "crop_anchor": 0.5,
+          "crop_coverage": 0.8
+        }
+      ]
+    }
+  },
+  {
+    "id": "cinematic",
+    "source": "cinematic.webm",
+    "start": 54,
+    "end": 60,
+    "size": [
+      640,
+      360
+    ],
+    "fps": 24,
+    "brief": "Preserve the wide live-action composition while adapting it to a landscape delivery.",
+    "v06": {
+      "crop_anchor": 0.5,
+      "crop_coverage": 0.68,
+      "contrast": 1.04,
+      "saturation": 0.98
+    },
+    "v04_plan": {
+      "fps": 24,
+      "size": [
+        640,
+        360
+      ],
+      "clips": [
+        {
+          "file": "cinematic.webm",
+          "start": 54,
+          "end": 60
+        }
+      ]
+    },
+    "v06_plan": {
+      "fps": 24,
+      "size": [
+        640,
+        360
+      ],
+      "clips": [
+        {
+          "file": "cinematic.webm",
+          "start": 54,
+          "end": 60,
+          "crop_anchor": 0.5,
+          "crop_coverage": 0.68,
+          "contrast": 1.04,
+          "saturation": 0.98
+        }
+      ]
+    }
+  }
+]

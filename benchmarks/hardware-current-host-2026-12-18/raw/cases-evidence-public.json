@@ -1,0 +1,126 @@
+[
+  {
+    "id": "jewellery",
+    "brief": "A restrained luxury bangles detail; keep the gold and hand action legible.",
+    "source": "jewellery.mp4",
+    "source_bytes": 31471161,
+    "output_size": [
+      540,
+      960
+    ],
+    "fps": 30,
+    "versions": {
+      "v04": {
+        "path": "v04.mp4",
+        "seconds": 4.439,
+        "width": 540,
+        "height": 960,
+        "fps": "30/1",
+        "duration": 4.021354,
+        "bytes": 692412
+      },
+      "v06": {
+        "path": "v06.mp4",
+        "seconds": 4.322,
+        "width": 540,
+        "height": 960,
+        "fps": "30/1",
+        "duration": 4.021354,
+        "bytes": 700731
+      }
+    }
+  },
+  {
+    "id": "product",
+    "brief": "Turn the wide presentation into a portrait product showcase; keep people and screen in context.",
+    "source": "product.mp4",
+    "source_bytes": 34793110,
+    "output_size": [
+      540,
+      960
+    ],
+    "fps": 25,
+    "versions": {
+      "v04": {
+        "path": "v04.mp4",
+        "seconds": 2.889,
+        "width": 540,
+        "height": 960,
+        "fps": "25/1",
+        "duration": 4.021333,
+        "bytes": 73982
+      },
+      "v06": {
+        "path": "v06.mp4",
+        "seconds": 3.076,
+        "width": 540,
+        "height": 960,
+        "fps": "25/1",
+        "duration": 4.021333,
+        "bytes": 160273
+      }
+    }
+  },
+  {
+    "id": "talking-head",
+    "brief": "Keep the speaker face, microphone and gestures inside safe portrait framing.",
+    "source": "talking-head.mp4",
+    "source_bytes": 7653548,
+    "output_size": [
+      540,
+      960
+    ],
+    "fps": 25,
+    "versions": {
+      "v04": {
+        "path": "v04.mp4",
+        "seconds": 2.111,
+        "width": 540,
+        "height": 960,
+        "fps": "25/1",
+        "duration": 4.021333,
+        "bytes": 467419
+      },
+      "v06": {
+        "path": "v06.mp4",
+        "seconds": 2.146,
+        "width": 540,
+        "height": 960,
+        "fps": "25/1",
+        "duration": 4.021333,
+        "bytes": 467419
+      }
+    }
+  },
+  {
+    "id": "cinematic",
+    "brief": "Preserve the wide live-action composition while adapting it to a landscape delivery.",
+    "source": "cinematic.webm",
+    "source_bytes": 55382514,
+    "output_size": [
+      640,
+      360
+    ],
+    "fps": 24,
+    "versions": {
+      "v04": {
+        "path": "v04.mp4",
+        "seconds": 1.227,
+        "width": 640,
+        "height": 360,
+        "fps": "24/1",
+        "duration": 6.021333,
+        "bytes": 491792
+      },
+      "v06": {
+        "path": "v06.mp4",
+        "seconds": 1.515,
+        "width": 640,
+        "height": 360,
+        "fps": "24/1",
+        "duration": 6.021333,
+        "bytes": 575365
+      }
+    }
+  }
+]

@@ -1,0 +1,179 @@
+{
+  "brief": "Cut a compact portrait of the arrival in landscape. Establish the track, build through the passing wheels and resolve on the cab and engine number. Keep the real locomotive audible over an understated score.",
+  "design": {
+    "plan": {
+      "size": [
+        640,
+        360
+      ],
+      "fps": 24,
+      "clips": [
+        {
+          "file": "workspace\\Documents\\Codex\\2026-12-18\\the\\work\\ucs-creative-wave-media\\engine.webm",
+          "start": 5.1,
+          "end": 8.85
+        },
+        {
+          "file": "workspace\\Documents\\Codex\\2026-12-18\\the\\work\\ucs-creative-wave-media\\engine.webm",
+          "start": 12.4,
+          "end": 16.775
+        },
+        {
+          "file": "workspace\\Documents\\Codex\\2026-12-18\\the\\work\\ucs-creative-wave-media\\engine.webm",
+          "start": 19.7,
+          "end": 24.075
+        }
+      ]
+    },
+    "beats": [
+      {
+        "purpose": "Locate the station and reveal movement",
+        "emotion": "curiosity",
+        "source_id": "approach",
+        "evidence_tags": [
+          "arrival"
+        ],
+        "first_frame": 0,
+        "end_frame": 90,
+        "music_mark": 90,
+        "unsnapped_end_frame": 89,
+        "join": "cut"
+      },
+      {
+        "purpose": "Let the passing locomotive feel large",
+        "emotion": "anticipation",
+        "source_id": "iron",
+        "evidence_tags": [
+          "scale"
+        ],
+        "first_frame": 90,
+        "end_frame": 195,
+        "music_mark": 195,
+        "unsnapped_end_frame": 196,
+        "join": "cut"
+      },
+      {
+        "purpose": "Hold the cab and its number",
+        "emotion": "resolution",
+        "source_id": "cab",
+        "evidence_tags": [
+          "engine-number"
+        ],
+        "first_frame": 195,
+        "end_frame": 300,
+        "music_mark": 300,
+        "unsnapped_end_frame": 298,
+        "join": "cut"
+      }
+    ],
+    "duration_frames": 300,
+    "title": {
+      "title": "No. 29 arrives",
+      "kicker": "Virginia City, Nevada",
+      "subtitle": "Virginia & Truckee Railroad",
+      "start": 0.32,
+      "length": 3.2,
+      "style": "documentary",
+      "position": "bottom"
+    },
+    "reference_axes": {
+      "beat_weights": [
+        0.9,
+        1.1,
+        1.1
+      ],
+      "title_style": "documentary",
+      "title_position": "bottom"
+    }
+  },
+  "compile_seconds": 0.0001,
+  "reference_notes": {
+    "title_style": "documentary",
+    "title_position": "bottom",
+    "beat_weights": [
+      0.9,
+      1.1,
+      1.1
+    ]
+  },
+  "versions": {
+    "baseline": {
+      "wall_seconds": {
+        "picture_seconds": 5.241,
+        "titles_seconds": 0.0,
+        "mix_seconds": 1.44
+      },
+      "retained_timings": [],
+      "audio": {
+        "seconds": 12.5,
+        "stems": {
+          "premix.wav": {
+            "lufs": -20.8,
+            "true_peak_db": -10.2
+          },
+          "stem-dialogue.wav": {
+            "lufs": -21.0,
+            "true_peak_db": -10.2
+          },
+          "stem-music.wav": {
+            "lufs": -33.9,
+            "true_peak_db": -19.5
+          }
+        },
+        "master": {
+          "status": "target_met",
+          "target_lufs": -16,
+          "ceiling_db": -1.5,
+          "attempts": [
+            {
+              "gain_db": 4.800000000000001,
+              "limiter_db": -2.0,
+              "lufs": -16.0,
+              "true_peak_db": -5.5
+            }
+          ]
+        }
+      },
+      "picture_seconds": 12.521322
+    },
+    "upgrade": {
+      "wall_seconds": {
+        "picture_seconds": 5.302,
+        "titles_seconds": 0.0,
+        "mix_seconds": 1.49
+      },
+      "retained_timings": [],
+      "audio": {
+        "seconds": 12.5,
+        "stems": {
+          "premix.wav": {
+            "lufs": -21.0,
+            "true_peak_db": -10.0
+          },
+          "stem-dialogue.wav": {
+            "lufs": -21.0,
+            "true_peak_db": -10.2
+          },
+          "stem-music.wav": {
+            "lufs": -45.2,
+            "true_peak_db": -27.5
+          }
+        },
+        "master": {
+          "status": "target_met",
+          "target_lufs": -16,
+          "ceiling_db": -1.5,
+          "attempts": [
+            {
+              "gain_db": 5.0,
+              "limiter_db": -2.0,
+              "lufs": -16.0,
+              "true_peak_db": -5.0
+            }
+          ]
+        }
+      },
+      "picture_seconds": 12.521322
+    }
+  }
+}

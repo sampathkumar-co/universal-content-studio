@@ -1,0 +1,206 @@
+[
+  {
+    "file": "coffee-baseline.mp4",
+    "path": "work\\hardware-benchmark\\renders\\coffee-baseline.mp4",
+    "bytes": 828608,
+    "video_codec": "h264",
+    "size": [
+      504,
+      896
+    ],
+    "fps": "24/1",
+    "duration": 11.896322,
+    "frame_count": 285,
+    "decode_passed": true,
+    "decode_wall_seconds": 0.14,
+    "whole_frame_black_spans": [],
+    "audio_present": true
+  },
+  {
+    "file": "coffee-upgrade.mp4",
+    "path": "work\\hardware-benchmark\\renders\\coffee-upgrade.mp4",
+    "bytes": 1527082,
+    "video_codec": "h264",
+    "size": [
+      504,
+      896
+    ],
+    "fps": "24/1",
+    "duration": 11.875,
+    "frame_count": 285,
+    "decode_passed": true,
+    "decode_wall_seconds": 0.244,
+    "whole_frame_black_spans": [],
+    "audio_present": true
+  },
+  {
+    "file": "train-baseline.mp4",
+    "path": "work\\hardware-benchmark\\renders\\train-baseline.mp4",
+    "bytes": 1669980,
+    "video_codec": "h264",
+    "size": [
+      640,
+      360
+    ],
+    "fps": "24/1",
+    "duration": 12.521322,
+    "frame_count": 300,
+    "decode_passed": true,
+    "decode_wall_seconds": 0.152,
+    "whole_frame_black_spans": [],
+    "audio_present": true
+  },
+  {
+    "file": "train-upgrade.mp4",
+    "path": "work\\hardware-benchmark\\renders\\train-upgrade.mp4",
+    "bytes": 1674016,
+    "video_codec": "h264",
+    "size": [
+      640,
+      360
+    ],
+    "fps": "24/1",
+    "duration": 12.521322,
+    "frame_count": 300,
+    "decode_passed": true,
+    "decode_wall_seconds": 0.158,
+    "whole_frame_black_spans": [],
+    "audio_present": true
+  },
+  {
+    "file": "v04.mp4",
+    "path": "work\\hardware-benchmark\\renders\\jewellery\\v04.mp4",
+    "bytes": 692412,
+    "video_codec": "h264",
+    "size": [
+      540,
+      960
+    ],
+    "fps": "30/1",
+    "duration": 4.021354,
+    "frame_count": 120,
+    "decode_passed": true,
+    "decode_wall_seconds": 0.136,
+    "whole_frame_black_spans": [],
+    "audio_present": true
+  },
+  {
+    "file": "v06.mp4",
+    "path": "work\\hardware-benchmark\\renders\\jewellery\\v06.mp4",
+    "bytes": 700731,
+    "video_codec": "h264",
+    "size": [
+      540,
+      960
+    ],
+    "fps": "30/1",
+    "duration": 4.021354,
+    "frame_count": 120,
+    "decode_passed": true,
+    "decode_wall_seconds": 0.123,
+    "whole_frame_black_spans": [],
+    "audio_present": true
+  },
+  {
+    "file": "v04.mp4",
+    "path": "work\\hardware-benchmark\\renders\\product\\v04.mp4",
+    "bytes": 73982,
+    "video_codec": "h264",
+    "size": [
+      540,
+      960
+    ],
+    "fps": "25/1",
+    "duration": 4.021333,
+    "frame_count": 100,
+    "decode_passed": true,
+    "decode_wall_seconds": 0.08,
+    "whole_frame_black_spans": [],
+    "audio_present": true
+  },
+  {
+    "file": "v06.mp4",
+    "path": "work\\hardware-benchmark\\renders\\product\\v06.mp4",
+    "bytes": 160273,
+    "video_codec": "h264",
+    "size": [
+      540,
+      960
+    ],
+    "fps": "25/1",
+    "duration": 4.021333,
+    "frame_count": 100,
+    "decode_passed": true,
+    "decode_wall_seconds": 0.08,
+    "whole_frame_black_spans": [],
+    "audio_present": true
+  },
+  {
+    "file": "v04.mp4",
+    "path": "work\\hardware-benchmark\\renders\\talking-head\\v04.mp4",
+    "bytes": 467419,
+    "video_codec": "h264",
+    "size": [
+      540,
+      960
+    ],
+    "fps": "25/1",
+    "duration": 4.021333,
+    "frame_count": 100,
+    "decode_passed": true,
+    "decode_wall_seconds": 0.112,
+    "whole_frame_black_spans": [],
+    "audio_present": true
+  },
+  {
+    "file": "v06.mp4",
+    "path": "work\\hardware-benchmark\\renders\\talking-head\\v06.mp4",
+    "bytes": 467419,
+    "video_codec": "h264",
+    "size": [
+      540,
+      960
+    ],
+    "fps": "25/1",
+    "duration": 4.021333,
+    "frame_count": 100,
+    "decode_passed": true,
+    "decode_wall_seconds": 0.138,
+    "whole_frame_black_spans": [],
+    "audio_present": true
+  },
+  {
+    "file": "v04.mp4",
+    "path": "work\\hardware-benchmark\\renders\\cinematic\\v04.mp4",
+    "bytes": 491792,
+    "video_codec": "h264",
+    "size": [
+      640,
+      360
+    ],
+    "fps": "24/1",
+    "duration": 6.021333,
+    "frame_count": 144,
+    "decode_passed": true,
+    "decode_wall_seconds": 0.087,
+    "whole_frame_black_spans": [],
+    "audio_present": true
+  },
+  {
+    "file": "v06.mp4",
+    "path": "work\\hardware-benchmark\\renders\\cinematic\\v06.mp4",
+    "bytes": 575365,
+    "video_codec": "h264",
+    "size": [
+      640,
+      360
+    ],
+    "fps": "24/1",
+    "duration": 6.021333,
+    "frame_count": 144,
+    "decode_passed": true,
+    "decode_wall_seconds": 0.111,
+    "whole_frame_black_spans": [],
+    "audio_present": true
+  }
+]

@@ -1,0 +1,273 @@
+{
+  "brief": "A short portrait process film. Start with ground coffee, build from preparation to extraction and reward the wait with the finished cup. Keep the source's explanation intact and use a restrained warm title and an original understated score.",
+  "design": {
+    "plan": {
+      "size": [
+        504,
+        896
+      ],
+      "fps": 24,
+      "clips": [
+        {
+          "file": "workspace\\Documents\\Codex\\2026-12-18\\the\\work\\ucs-creative-wave-media\\barista.ogv",
+          "start": 24.9,
+          "end": 28.025,
+          "crop_anchor": 0.56,
+          "crop_coverage": 0.51
+        },
+        {
+          "file": "workspace\\Documents\\Codex\\2026-12-18\\the\\work\\ucs-creative-wave-media\\barista.ogv",
+          "start": 27.9,
+          "end": 31.025,
+          "crop_anchor": 0.56,
+          "crop_coverage": 0.51
+        },
+        {
+          "file": "workspace\\Documents\\Codex\\2026-12-18\\the\\work\\ucs-creative-wave-media\\barista.ogv",
+          "start": 35.7,
+          "end": 39.45,
+          "crop_anchor": 0.53,
+          "crop_coverage": 0.51
+        },
+        {
+          "file": "workspace\\Documents\\Codex\\2026-12-18\\the\\work\\ucs-creative-wave-media\\barista.ogv",
+          "start": 44.2,
+          "end": 46.53333333,
+          "crop_anchor": 0.54,
+          "crop_coverage": 0.51
+        }
+      ],
+      "transitions": [
+        {
+          "type": "cut",
+          "frames": 0
+        },
+        {
+          "type": "dissolve",
+          "frames": 6
+        },
+        {
+          "type": "fade",
+          "frames": 5
+        }
+      ]
+    },
+    "beats": [
+      {
+        "purpose": "Give the viewer the object of the ritual",
+        "emotion": "anticipation",
+        "source_id": "grounds",
+        "evidence_tags": [
+          "grounds"
+        ],
+        "first_frame": 0,
+        "end_frame": 75,
+        "music_mark": 75,
+        "unsnapped_end_frame": 75,
+        "join": "cut"
+      },
+      {
+        "purpose": "Show pressure and repeatable technique",
+        "emotion": "focus",
+        "source_id": "tamp",
+        "evidence_tags": [
+          "pressure"
+        ],
+        "first_frame": 75,
+        "end_frame": 150,
+        "music_mark": 150,
+        "unsnapped_end_frame": 150,
+        "join": "cut"
+      },
+      {
+        "purpose": "Hold long enough to see the stream gather",
+        "emotion": "release",
+        "source_id": "pour",
+        "evidence_tags": [
+          "first-pour"
+        ],
+        "first_frame": 144,
+        "end_frame": 234,
+        "music_mark": null,
+        "unsnapped_end_frame": 234,
+        "join": "dissolve"
+      },
+      {
+        "purpose": "Resolve on the finished espresso",
+        "emotion": "satisfaction",
+        "source_id": "cup",
+        "evidence_tags": [
+          "payoff"
+        ],
+        "first_frame": 229,
+        "end_frame": 285,
+        "music_mark": 285,
+        "unsnapped_end_frame": 289,
+        "join": "fade"
+      }
+    ],
+    "duration_frames": 285,
+    "title": {
+      "title": "Espresso, by hand",
+      "kicker": "The coffee ritual",
+      "subtitle": "Dose. Tamp. Pour.",
+      "start": 0.2,
+      "length": 2.7,
+      "style": "editorial",
+      "position": "bottom"
+    },
+    "reference_axes": {
+      "beat_weights": [
+        1,
+        1,
+        1.2,
+        0.8
+      ],
+      "title_style": "editorial",
+      "title_position": "bottom"
+    }
+  },
+  "compile_seconds": 0.0003,
+  "reference_notes": {
+    "beat_weights": [
+      1,
+      1,
+      1.2,
+      0.8
+    ],
+    "title_style": "editorial",
+    "title_position": "bottom"
+  },
+  "versions": {
+    "baseline": {
+      "wall_seconds": {
+        "picture_seconds": 2.815,
+        "titles_seconds": 0.0,
+        "mix_seconds": 1.602
+      },
+      "retained_timings": [],
+      "audio": {
+        "seconds": 11.875,
+        "stems": {
+          "premix.wav": {
+            "lufs": -23.4,
+            "true_peak_db": -9.1
+          },
+          "stem-dialogue.wav": {
+            "lufs": -24.8,
+            "true_peak_db": -9.8
+          },
+          "stem-music.wav": {
+            "lufs": -28.7,
+            "true_peak_db": -14.4
+          }
+        },
+        "master": {
+          "status": "target_met",
+          "target_lufs": -16,
+          "ceiling_db": -1.5,
+          "attempts": [
+            {
+              "gain_db": 7.399999999999999,
+              "limiter_db": -2.0,
+              "lufs": -16.0,
+              "true_peak_db": -1.7
+            }
+          ]
+        }
+      },
+      "picture_seconds": 11.896322
+    },
+    "upgrade": {
+      "wall_seconds": {
+        "picture_seconds": 7.609,
+        "titles_seconds": 0.0,
+        "mix_seconds": 1.664
+      },
+      "retained_timings": [],
+      "audio": {
+        "seconds": 11.875,
+        "stems": {
+          "premix.wav": {
+            "lufs": -24.6,
+            "true_peak_db": -9.6
+          },
+          "stem-dialogue.wav": {
+            "lufs": -24.8,
+            "true_peak_db": -9.8
+          },
+          "stem-music.wav": {
+            "lufs": -36.7,
+            "true_peak_db": -17.0
+          }
+        },
+        "master": {
+          "status": "target_met",
+          "target_lufs": -16,
+          "ceiling_db": -1.5,
+          "attempts": [
+            {
+              "gain_db": 8.600000000000001,
+              "limiter_db": -2.0,
+              "lufs": -16.0,
+              "true_peak_db": -1.5
+            }
+          ]
+        }
+      },
+      "picture_seconds": 11.875
+    }
+  },
+  "bounded_revision": {
+    "candidate": {
+      "seconds": 11.875,
+      "titles": [
+        {
+          "title": "Espresso, by hand",
+          "kicker": "The coffee ritual",
+          "subtitle": "Dose. Tamp. Pour.",
+          "start": 0.2,
+          "length": 2.7,
+          "style": "editorial",
+          "position": "top"
+        }
+      ],
+      "sound": {
+        "music": {
+          "file": "workspace\\Documents\\Codex\\2026-12-18\\the\\work\\hardware-benchmark\\stages-native\\coffee\\score.wav",
+          "gain_db": -8,
+          "fade_in": 0.1,
+          "fade_out": 0.8,
+          "duck": {
+            "threshold": 0.015,
+            "ratio": 4.2,
+            "attack": 12,
+            "release": 350
+          }
+        },
+        "master": {
+          "lufs": -16,
+          "true_peak_db": -1.5
+        },
+        "dialogue": [
+          {
+            "file": "workspace\\Documents\\Codex\\2026-12-18\\the\\work\\ucs-creative-wave-media\\barista.ogv",
+            "trim": 28.8,
+            "duration": 11.65,
+            "at": 0.1,
+            "gain_db": 3
+          }
+        ]
+      }
+    },
+    "finding": {
+      "issue": "title_subject_overlap",
+      "index": 0,
+      "seconds": 1.45,
+      "free_position": "top"
+    },
+    "attempt": 1,
+    "remaining_attempts": 1,
+    "requires_independent_review": true
+  }
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "case": "cpu_1080p_run1",
+    "encoder": "libx264",
+    "resolution": "1920:1080",
+    "exit_code": 0,
+    "wall_seconds": 19.574,
+    "process_cpu_seconds": 54.406,
+    "average_process_cpu_percent": 69.5,
+    "peak_working_set_MB": 332.5,
+    "max_gpu_video_encode_percent": null,
+    "peak_process_shared_gpu_memory_MB": null,
+    "output_MB": 15.85,
+    "error_tail": null
+  },
+  {
+    "case": "qsv_1080p_run1",
+    "encoder": "h264_qsv",
+    "resolution": "1920:1080",
+    "exit_code": 0,
+    "wall_seconds": 10.929,
+    "process_cpu_seconds": 15.844,
+    "average_process_cpu_percent": 36.2,
+    "peak_working_set_MB": 168.0,
+    "max_gpu_video_encode_percent": null,
+    "peak_process_shared_gpu_memory_MB": 71.4,
+    "output_MB": 17.32,
+    "error_tail": null
+  },
+  {
+    "case": "cpu_1080p_run2",
+    "encoder": "libx264",
+    "resolution": "1920:1080",
+    "exit_code": 0,
+    "wall_seconds": 19.151,
+    "process_cpu_seconds": 48.719,
+    "average_process_cpu_percent": 63.6,
+    "peak_working_set_MB": 332.2,
+    "max_gpu_video_encode_percent": null,
+    "peak_process_shared_gpu_memory_MB": null,
+    "output_MB": 15.85,
+    "error_tail": null
+  },
+  {
+    "case": "qsv_1080p_run2",
+    "encoder": "h264_qsv",
+    "resolution": "1920:1080",
+    "exit_code": 0,
+    "wall_seconds": 13.332,
+    "process_cpu_seconds": 20.688,
+    "average_process_cpu_percent": 38.8,
+    "peak_working_set_MB": 165.0,
+    "max_gpu_video_encode_percent": null,
+    "peak_process_shared_gpu_memory_MB": 68.4,
+    "output_MB": 17.32,
+    "error_tail": null
+  },
+  {
+    "case": "qsv_4k_run1",
+    "encoder": "h264_qsv",
+    "resolution": "3840:2160",
+    "exit_code": 0,
+    "wall_seconds": 32.145,
+    "process_cpu_seconds": 32.281,
+    "average_process_cpu_percent": 25.1,
+    "peak_working_set_MB": 369.2,
+    "max_gpu_video_encode_percent": null,
+    "peak_process_shared_gpu_memory_MB": 240.5,
+    "output_MB": 47.34,
+    "error_tail": null
+  }
+]

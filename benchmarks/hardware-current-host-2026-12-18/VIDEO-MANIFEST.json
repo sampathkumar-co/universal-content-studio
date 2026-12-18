@@ -1,0 +1,62 @@
+[
+  {
+    "path": "renders\\cinematic\\v04.mp4",
+    "bytes": 491792,
+    "sha256": "908b1c8d1b040ce5cfeb5ba82423c1f4ef4260a460a38fa8f3aa1c96910cd570"
+  },
+  {
+    "path": "renders\\cinematic\\v06.mp4",
+    "bytes": 575365,
+    "sha256": "39d4ff6c45c891e4698a22855c73bd94737c3517608f8ad413034f5eeb39b538"
+  },
+  {
+    "path": "renders\\coffee-baseline.mp4",
+    "bytes": 828608,
+    "sha256": "fed5e875f7b463ee988ca414d27512ab1b0264bd7ff15b140d51075b47aa1e3b"
+  },
+  {
+    "path": "renders\\coffee-upgrade.mp4",
+    "bytes": 1527082,
+    "sha256": "39769172ee46c61f88840e847617b1717aeac020d63a7bc51a074545fa1bc8e5"
+  },
+  {
+    "path": "renders\\jewellery\\v04.mp4",
+    "bytes": 692412,
+    "sha256": "2b33fec24be0b57dc837324378a5a2f4b59c29843e0bc547c0a299185ac9a80c"
+  },
+  {
+    "path": "renders\\jewellery\\v06.mp4",
+    "bytes": 700731,
+    "sha256": "42cd97db56dbd1d1ca8a49363929b43b0a93cb3a80b5b407dbbb403c13a3de87"
+  },
+  {
+    "path": "renders\\product\\v04.mp4",
+    "bytes": 73982,
+    "sha256": "8d41d3f4dde1a31a9bddfe6fcb89f56b4353c4c698dc9ddba9a3aa885f23ae96"
+  },
+  {
+    "path": "renders\\product\\v06.mp4",
+    "bytes": 160273,
+    "sha256": "57d610baeafd6dbc1d2360668f1df0dd396162d4d2aa29a8da65e73f05dded6d"
+  },
+  {
+    "path": "renders\\talking-head\\v04.mp4",
+    "bytes": 467419,
+    "sha256": "3e6f265eb8b05eaa4cbfcffe62c60abc1ad7a77ef9bdcc0d8fca594953256c6d"
+  },
+  {
+    "path": "renders\\talking-head\\v06.mp4",
+    "bytes": 467419,
+    "sha256": "3e6f265eb8b05eaa4cbfcffe62c60abc1ad7a77ef9bdcc0d8fca594953256c6d"
+  },
+  {
+    "path": "renders\\train-baseline.mp4",
+    "bytes": 1669980,
+    "sha256": "b1b70ad567ec34a32c71708b8a75683163f662d60c84e33cbf1147863dcbcedf"
+  },
+  {
+    "path": "renders\\train-upgrade.mp4",
+    "bytes": 1674016,
+    "sha256": "9a531fb64d167eb385d4eed0d77b28aeab3115a7efda0c6fc4a394785212b1fc"
+  }
+]
