@@ -1,0 +1,106 @@
+{
+  "case": "documentary",
+  "brief": "Make a short portrait documentary excerpt about the frog conservation interview. Preserve a complete speech window and keep natural gestures visible.",
+  "candidate_labels": [
+    {
+      "id": "documentary-interview",
+      "file": "work/ucs-new-footage/documentary.webm",
+      "start": 2.16,
+      "end": 7.62,
+      "tags": [
+        "speaker",
+        "gestures"
+      ],
+      "framing": {
+        "mode": "face",
+        "hint": 0.66,
+        "scan_cuts": false,
+        "coverage": 0.48
+      }
+    },
+    {
+      "id": "documentary-detail",
+      "file": "work/ucs-new-footage/documentary.webm",
+      "start": 10,
+      "end": 13.44,
+      "tags": [
+        "speaker",
+        "later-detail"
+      ],
+      "framing": {
+        "mode": "face",
+        "hint": 0.66,
+        "scan_cuts": false
+      }
+    }
+  ],
+  "rankings": [
+    {
+      "candidates": [
+        {
+          "id": "documentary-interview",
+          "matched": [
+            "gestures"
+          ],
+          "relevance": 1.0,
+          "technical": {
+            "status": "ok",
+            "frames": 33,
+            "roughness": 0.499,
+            "bad_track_fraction": 0.0,
+            "focus": 1009.395,
+            "extreme_luma_fraction": 0.003
+          }
+        },
+        {
+          "id": "documentary-detail",
+          "matched": [],
+          "relevance": 0.0,
+          "technical": {
+            "status": "ok",
+            "frames": 21,
+            "roughness": 0.465,
+            "bad_track_fraction": 0.0,
+            "focus": 996.707,
+            "extreme_luma_fraction": 0.004
+          }
+        }
+      ],
+      "omitted": 0,
+      "unknown_requirements": [],
+      "method": "Observed brief tags determine order. Technical metrics are advisory."
+    }
+  ],
+  "baseline_order": [
+    "documentary-interview"
+  ],
+  "upgrade_order": [
+    "documentary-interview"
+  ],
+  "reframe": [
+    {
+      "start": 2.16,
+      "end": 7.62,
+      "layout": "crop",
+      "reason": "stable_crop",
+      "observed": 66,
+      "held": 0,
+      "sampled": 66,
+      "inside": 66
+    }
+  ],
+  "grade": null,
+  "analysis_seconds": 4.138,
+  "deterministic_model_calls": 0,
+  "rank_payload_bytes": 522,
+  "baseline": {
+    "render_seconds": 1.551,
+    "seconds": 5.501328,
+    "integrated_summary": "Integrated loudness:\n    I:         -29.3 LUFS\n    Threshold: -39.3 LUFS\n\n  Loudness range:\n    LRA:         2.0 LU\n    Threshold: -48.8 LUFS\n    LRA low:   -30.0 LUFS\n    LRA high:  -28.0 LUFS\n\n  True peak:\n    Peak:       -9.6 dBFS\n[out#0/null @ 00000188710cbc80] video:0KiB audio:1028KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:00:05.48 bitrate=N/A speed= 120x elapsed=0:00:00.04"
+  },
+  "upgrade": {
+    "render_seconds": 1.858,
+    "seconds": 5.501328,
+    "integrated_summary": "Integrated loudness:\n    I:         -29.3 LUFS\n    Threshold: -39.3 LUFS\n\n  Loudness range:\n    LRA:         2.0 LU\n    Threshold: -48.8 LUFS\n    LRA low:   -30.0 LUFS\n    LRA high:  -28.0 LUFS\n\n  True peak:\n    Peak:       -9.6 dBFS\n[out#0/null @ 0000028826e7ae40] video:0KiB audio:1028KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:00:05.48 bitrate=N/A speed= 138x elapsed=0:00:00.03"
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "case": "cinematic",
+  "brief": "Cut a nine-second portrait study of surf. Establish the shore, build with an incoming wave, then resolve on blue water. Avoid overlay titles in source.",
+  "candidate_labels": [
+    {
+      "id": "waves-establish",
+      "file": "work/ucs-new-footage/waves.webm",
+      "start": 17,
+      "end": 20,
+      "tags": [
+        "shore",
+        "context"
+      ],
+      "framing": {
+        "mode": "region",
+        "anchor": 0.52
+      }
+    },
+    {
+      "id": "waves-incoming",
+      "file": "work/ucs-new-footage/waves.webm",
+      "start": 23,
+      "end": 26,
+      "tags": [
+        "motion",
+        "wave"
+      ],
+      "framing": {
+        "mode": "region",
+        "anchor": 0.53
+      }
+    },
+    {
+      "id": "waves-resolve",
+      "file": "work/ucs-new-footage/waves.webm",
+      "start": 31,
+      "end": 34,
+      "tags": [
+        "water",
+        "resolution"
+      ],
+      "framing": {
+        "mode": "region",
+        "anchor": 0.48
+      }
+    }
+  ],
+  "rankings": [
+    {
+      "candidates": [
+        {
+          "id": "waves-establish",
+          "matched": [
+            "shore"
+          ],
+          "relevance": 1.0,
+          "technical": {
+            "status": "ok",
+            "frames": 18,
+            "roughness": 0.292,
+            "bad_track_fraction": 0.0,
+            "focus": 891.171,
+            "extreme_luma_fraction": 0.056
+          }
+        },
+        {
+          "id": "waves-incoming",
+          "matched": [],
+          "relevance": 0.0,
+          "technical": {
+            "status": "ok",
+            "frames": 18,
+            "roughness": 0.267,
+            "bad_track_fraction": 0.0,
+            "focus": 637.196,
+            "extreme_luma_fraction": 0.056
+          }
+        },
+        {
+          "id": "waves-resolve",
+          "matched": [],
+          "relevance": 0.0,
+          "technical": {
+            "status": "ok",
+            "frames": 18,
+            "roughness": 0.157,
+            "bad_track_fraction": 0.294,
+            "focus": 530.402,
+            "extreme_luma_fraction": 0.09
+          }
+        }
+      ],
+      "omitted": 0,
+      "unknown_requirements": [],
+      "method": "Observed brief tags determine order. Technical metrics are advisory."
+    },
+    {
+      "candidates": [
+        {
+          "id": "waves-incoming",
+          "matched": [
+            "motion"
+          ],
+          "relevance": 1.0,
+          "technical": {
+            "status": "ok",
+            "frames": 18,
+            "roughness": 0.267,
+            "bad_track_fraction": 0.0,
+            "focus": 637.196,
+            "extreme_luma_fraction": 0.056
+          }
+        },
+        {
+          "id": "waves-establish",
+          "matched": [],
+          "relevance": 0.0,
+          "technical": {
+            "status": "ok",
+            "frames": 18,
+            "roughness": 0.292,
+            "bad_track_fraction": 0.0,
+            "focus": 891.171,
+            "extreme_luma_fraction": 0.056
+          }
+        },
+        {
+          "id": "waves-resolve",
+          "matched": [],
+          "relevance": 0.0,
+          "technical": {
+            "status": "ok",
+            "frames": 18,
+            "roughness": 0.157,
+            "bad_track_fraction": 0.294,
+            "focus": 530.402,
+            "extreme_luma_fraction": 0.09
+          }
+        }
+      ],
+      "omitted": 0,
+      "unknown_requirements": [],
+      "method": "Observed brief tags determine order. Technical metrics are advisory."
+    },
+    {
+      "candidates": [
+        {
+          "id": "waves-resolve",
+          "matched": [
+            "resolution"
+          ],
+          "relevance": 1.0,
+          "technical": {
+            "status": "ok",
+            "frames": 18,
+            "roughness": 0.157,
+            "bad_track_fraction": 0.294,
+            "focus": 530.402,
+            "extreme_luma_fraction": 0.09
+          }
+        },
+        {
+          "id": "waves-establish",
+          "matched": [],
+          "relevance": 0.0,
+          "technical": {
+            "status": "ok",
+            "frames": 18,
+            "roughness": 0.292,
+            "bad_track_fraction": 0.0,
+            "focus": 891.171,
+            "extreme_luma_fraction": 0.056
+          }
+        },
+        {
+          "id": "waves-incoming",
+          "matched": [],
+          "relevance": 0.0,
+          "technical": {
+            "status": "ok",
+            "frames": 18,
+            "roughness": 0.267,
+            "bad_track_fraction": 0.0,
+            "focus": 637.196,
+            "extreme_luma_fraction": 0.056
+          }
+        }
+      ],
+      "omitted": 0,
+      "unknown_requirements": [],
+      "method": "Observed brief tags determine order. Technical metrics are advisory."
+    }
+  ],
+  "baseline_order": [
+    "waves-establish",
+    "waves-incoming",
+    "waves-resolve"
+  ],
+  "upgrade_order": [
+    "waves-establish",
+    "waves-incoming",
+    "waves-resolve"
+  ],
+  "reframe": [
+    {
+      "start": 17,
+      "end": 20,
+      "layout": "crop",
+      "reason": "region"
+    },
+    {
+      "start": 23,
+      "end": 26,
+      "layout": "crop",
+      "reason": "region"
+    },
+    {
+      "start": 31,
+      "end": 34,
+      "layout": "crop",
+      "reason": "region"
+    }
+  ],
+  "grade": {
+    "decision": "candidate",
+    "initial_distance": 0.026664345098039242,
+    "trials": [
+      {
+        "strength": 1.0,
+        "distance": 0.02676090980392156,
+        "protected": [
+          {
+            "chroma_shift": 0.01992654614150524,
+            "local_chroma_shift_p95": 0.04575163871049881,
+            "added_clipping": -0.0019505160898603512,
+            "luma_shift": 0.07074610888957977
+          }
+        ],
+        "safe": true,
+        "improves": false
+      },
+      {
+        "strength": 0.5,
+        "distance": 0.01334352941176467,
+        "protected": [
+          {
+            "chroma_shift": 0.008701257407665253,
+            "local_chroma_shift_p95": 0.02091503143310547,
+            "added_clipping": 0.0007817243472981166,
+            "luma_shift": 0.03533793240785599
+          }
+        ],
+        "safe": true,
+        "improves": true
+      }
+    ]
+  },
+  "analysis_seconds": 1.132,
+  "deterministic_model_calls": 0,
+  "rank_payload_bytes": 2074,
+  "baseline": {
+    "render_seconds": 1.505,
+    "seconds": 9.021333,
+    "integrated_summary": "Integrated loudness:\n    I:         -70.0 LUFS\n    Threshold:   0.0 LUFS\n\n  Loudness range:\n    LRA:         0.0 LU\n    Threshold:   0.0 LUFS\n    LRA low:     0.0 LUFS\n    LRA high:    0.0 LUFS\n\n  True peak:\n    Peak:       -inf dBFS\n[out#0/null @ 00000221522b93c0] video:0KiB audio:1702KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:00:09.02 bitrate=N/A speed= 169x elapsed=0:00:00.05"
+  },
+  "upgrade": {
+    "render_seconds": 4.155,
+    "seconds": 9.021333,
+    "integrated_summary": "Integrated loudness:\n    I:         -70.0 LUFS\n    Threshold:   0.0 LUFS\n\n  Loudness range:\n    LRA:         0.0 LU\n    Threshold:   0.0 LUFS\n    LRA low:     0.0 LUFS\n    LRA high:    0.0 LUFS\n\n  True peak:\n    Peak:       -inf dBFS\n[out#0/null @ 000002667c229300] video:0KiB audio:1702KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:00:09.02 bitrate=N/A speed= 169x elapsed=0:00:00.05"
+  }
+}

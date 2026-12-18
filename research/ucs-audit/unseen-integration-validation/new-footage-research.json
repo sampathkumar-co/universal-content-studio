@@ -1,0 +1,437 @@
+{
+  "brief_ranking": [
+    {
+      "weights": {
+        "spotlight": 2
+      },
+      "observed_tags": {
+        "product-rig": [
+          "apparatus",
+          "component",
+          "spotlight"
+        ],
+        "product-motion": [
+          "motion",
+          "camera"
+        ],
+        "product-context": [
+          "camera",
+          "apparatus",
+          "context"
+        ]
+      },
+      "brief_top": "product-rig",
+      "steadiness_top": "product-rig",
+      "ranking": {
+        "candidates": [
+          {
+            "id": "product-rig",
+            "matched": [
+              "spotlight"
+            ],
+            "relevance": 1.0,
+            "technical": {
+              "status": "ok",
+              "frames": 18,
+              "roughness": 0.385,
+              "bad_track_fraction": 0.0,
+              "focus": 535.119,
+              "extreme_luma_fraction": 0.01
+            }
+          },
+          {
+            "id": "product-motion",
+            "matched": [],
+            "relevance": 0.0,
+            "technical": {
+              "status": "ok",
+              "frames": 18,
+              "roughness": 0.7,
+              "bad_track_fraction": 0.0,
+              "focus": 707.816,
+              "extreme_luma_fraction": 0.012
+            }
+          },
+          {
+            "id": "product-context",
+            "matched": [],
+            "relevance": 0.0,
+            "technical": {
+              "status": "ok",
+              "frames": 18,
+              "roughness": 18.703,
+              "bad_track_fraction": 1.0,
+              "focus": 395.116,
+              "extreme_luma_fraction": 0.012
+            }
+          }
+        ],
+        "omitted": 0,
+        "unknown_requirements": [],
+        "method": "Observed brief tags determine order. Technical metrics are advisory."
+      }
+    },
+    {
+      "weights": {
+        "context": 2
+      },
+      "observed_tags": {
+        "product-rig": [
+          "apparatus",
+          "component",
+          "spotlight"
+        ],
+        "product-motion": [
+          "motion",
+          "camera"
+        ],
+        "product-context": [
+          "camera",
+          "apparatus",
+          "context"
+        ]
+      },
+      "brief_top": "product-context",
+      "steadiness_top": "product-rig",
+      "ranking": {
+        "candidates": [
+          {
+            "id": "product-context",
+            "matched": [
+              "context"
+            ],
+            "relevance": 1.0,
+            "technical": {
+              "status": "ok",
+              "frames": 18,
+              "roughness": 18.703,
+              "bad_track_fraction": 1.0,
+              "focus": 395.116,
+              "extreme_luma_fraction": 0.012
+            }
+          },
+          {
+            "id": "product-rig",
+            "matched": [],
+            "relevance": 0.0,
+            "technical": {
+              "status": "ok",
+              "frames": 18,
+              "roughness": 0.385,
+              "bad_track_fraction": 0.0,
+              "focus": 535.119,
+              "extreme_luma_fraction": 0.01
+            }
+          },
+          {
+            "id": "product-motion",
+            "matched": [],
+            "relevance": 0.0,
+            "technical": {
+              "status": "ok",
+              "frames": 18,
+              "roughness": 0.7,
+              "bad_track_fraction": 0.0,
+              "focus": 707.816,
+              "extreme_luma_fraction": 0.012
+            }
+          }
+        ],
+        "omitted": 0,
+        "unknown_requirements": [],
+        "method": "Observed brief tags determine order. Technical metrics are advisory."
+      }
+    },
+    {
+      "weights": {
+        "handwork": 2
+      },
+      "observed_tags": {
+        "jewellery-workshop": [
+          "maker",
+          "context"
+        ],
+        "jewellery-hands": [
+          "handwork",
+          "polishing"
+        ],
+        "jewellery-detail": [
+          "polishing",
+          "detail"
+        ]
+      },
+      "brief_top": "jewellery-hands",
+      "steadiness_top": "jewellery-detail",
+      "ranking": {
+        "candidates": [
+          {
+            "id": "jewellery-hands",
+            "matched": [
+              "handwork"
+            ],
+            "relevance": 1.0,
+            "technical": {
+              "status": "ok",
+              "frames": 18,
+              "roughness": 17.025,
+              "bad_track_fraction": 0.059,
+              "focus": 652.539,
+              "extreme_luma_fraction": 0.0
+            }
+          },
+          {
+            "id": "jewellery-workshop",
+            "matched": [],
+            "relevance": 0.0,
+            "technical": {
+              "status": "ok",
+              "frames": 18,
+              "roughness": 10.269,
+              "bad_track_fraction": 0.0,
+              "focus": 1939.679,
+              "extreme_luma_fraction": 0.004
+            }
+          },
+          {
+            "id": "jewellery-detail",
+            "matched": [],
+            "relevance": 0.0,
+            "technical": {
+              "status": "ok",
+              "frames": 18,
+              "roughness": 3.807,
+              "bad_track_fraction": 0.0,
+              "focus": 626.609,
+              "extreme_luma_fraction": 0.0
+            }
+          }
+        ],
+        "omitted": 0,
+        "unknown_requirements": [],
+        "method": "Observed brief tags determine order. Technical metrics are advisory."
+      }
+    },
+    {
+      "weights": {
+        "detail": 2
+      },
+      "observed_tags": {
+        "jewellery-workshop": [
+          "maker",
+          "context"
+        ],
+        "jewellery-hands": [
+          "handwork",
+          "polishing"
+        ],
+        "jewellery-detail": [
+          "polishing",
+          "detail"
+        ]
+      },
+      "brief_top": "jewellery-detail",
+      "steadiness_top": "jewellery-detail",
+      "ranking": {
+        "candidates": [
+          {
+            "id": "jewellery-detail",
+            "matched": [
+              "detail"
+            ],
+            "relevance": 1.0,
+            "technical": {
+              "status": "ok",
+              "frames": 18,
+              "roughness": 3.807,
+              "bad_track_fraction": 0.0,
+              "focus": 626.609,
+              "extreme_luma_fraction": 0.0
+            }
+          },
+          {
+            "id": "jewellery-workshop",
+            "matched": [],
+            "relevance": 0.0,
+            "technical": {
+              "status": "ok",
+              "frames": 18,
+              "roughness": 10.269,
+              "bad_track_fraction": 0.0,
+              "focus": 1939.679,
+              "extreme_luma_fraction": 0.004
+            }
+          },
+          {
+            "id": "jewellery-hands",
+            "matched": [],
+            "relevance": 0.0,
+            "technical": {
+              "status": "ok",
+              "frames": 18,
+              "roughness": 17.025,
+              "bad_track_fraction": 0.059,
+              "focus": 652.539,
+              "extreme_luma_fraction": 0.0
+            }
+          }
+        ],
+        "omitted": 0,
+        "unknown_requirements": [],
+        "method": "Observed brief tags determine order. Technical metrics are advisory."
+      }
+    }
+  ],
+  "cut_reframe": {
+    "native_interview_montage": {
+      "source_sha256": "31eaa16e4c35e32b9748d38faddb13607007c8998d4cc18f3db616940def80e5",
+      "sampling_hz": 12,
+      "window": [
+        6.2,
+        20.0
+      ],
+      "automatic_cuts": [
+        19.082
+      ],
+      "single_pass": {
+        "crop_anchor": null,
+        "reason": "insufficient_subject_coverage",
+        "observed": 73,
+        "held": 6,
+        "sampled": 166
+      },
+      "per_cut": [
+        {
+          "window": [
+            6.2,
+            19.082
+          ],
+          "crop_anchor": null,
+          "reason": "insufficient_subject_coverage",
+          "observed": 62,
+          "held": 6,
+          "sampled": 155
+        },
+        {
+          "window": [
+            19.082,
+            20.0
+          ],
+          "crop_anchor": 0.284883,
+          "reason": "stable_crop",
+          "observed": 11,
+          "held": 0,
+          "sampled": 11,
+          "inside": 11
+        }
+      ]
+    },
+    "known_cuts_on_assembled_real_footage": {
+      "source_sha256": "fd3941af2a9d8269c1b3eef819ac63b44cfe2296bb4300ad4bd12ba774963f46",
+      "sampling_hz": 12,
+      "window": [
+        0.0,
+        7.0
+      ],
+      "automatic_cuts": [
+        2.021328,
+        5.021328
+      ],
+      "single_pass": {
+        "crop_anchor": null,
+        "reason": "insufficient_subject_coverage",
+        "observed": 36,
+        "held": 2,
+        "sampled": 84
+      },
+      "per_cut": [
+        {
+          "window": [
+            0.0,
+            2.021328
+          ],
+          "crop_anchor": null,
+          "reason": "insufficient_subject_coverage",
+          "observed": 0,
+          "held": 0,
+          "sampled": 24
+        },
+        {
+          "window": [
+            2.021328,
+            5.021328
+          ],
+          "crop_anchor": 0.729075,
+          "reason": "stable_crop",
+          "observed": 36,
+          "held": 0,
+          "sampled": 36,
+          "inside": 36
+        },
+        {
+          "window": [
+            5.021328,
+            7.0
+          ],
+          "crop_anchor": null,
+          "reason": "insufficient_subject_coverage",
+          "observed": 0,
+          "held": 0,
+          "sampled": 24
+        }
+      ],
+      "planned_cut_seconds": [
+        2.0,
+        5.0
+      ]
+    }
+  },
+  "colour_guard": {
+    "case": "interview-skin-versus-ocean-reference",
+    "decision": "identity",
+    "initial_distance": 0.11121420392156862,
+    "trials": [
+      {
+        "strength": 1.0,
+        "distance": 0.03340690196078432,
+        "protected": [
+          {
+            "chroma_shift": 0.2128027379512787,
+            "local_chroma_shift_p95": 0.23267975449562073,
+            "added_clipping": -0.002566750478927203,
+            "luma_shift": 0.1024608388543129
+          }
+        ],
+        "safe": false,
+        "improves": true
+      },
+      {
+        "strength": 0.5,
+        "distance": 0.0725381176470588,
+        "protected": [
+          {
+            "chroma_shift": 0.12289262562990189,
+            "local_chroma_shift_p95": 0.13333334028720856,
+            "added_clipping": -0.002566750478927203,
+            "luma_shift": 0.051496997475624084
+          }
+        ],
+        "safe": false,
+        "improves": true
+      },
+      {
+        "strength": 0.25,
+        "distance": 0.09176610196078436,
+        "protected": [
+          {
+            "chroma_shift": 0.06551442295312881,
+            "local_chroma_shift_p95": 0.07189542800188065,
+            "added_clipping": -0.002566750478927203,
+            "luma_shift": 0.025833193212747574
+          }
+        ],
+        "safe": false,
+        "improves": true
+      }
+    ]
+  }
+}

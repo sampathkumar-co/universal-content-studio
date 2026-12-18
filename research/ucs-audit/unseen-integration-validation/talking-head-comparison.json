@@ -1,0 +1,149 @@
+{
+  "case": "talking-head",
+  "brief": "Make a continuous vertical excerpt introducing a farmer and the market. Preserve existing identity text and all speech, and keep context shots legible.",
+  "candidate_labels": [
+    {
+      "id": "interview-intro",
+      "file": "work/ucs-new-footage/interview.webm",
+      "start": 6.2,
+      "end": 11.2,
+      "tags": [
+        "speaker",
+        "embedded-title"
+      ],
+      "framing": {
+        "mode": "fit"
+      }
+    },
+    {
+      "id": "interview-market",
+      "file": "work/ucs-new-footage/interview.webm",
+      "start": 11.2,
+      "end": 20,
+      "tags": [
+        "speaker-audio",
+        "market",
+        "b-roll"
+      ],
+      "framing": {
+        "mode": "face",
+        "hint": 0.48,
+        "scan_cuts": true
+      }
+    }
+  ],
+  "rankings": [
+    {
+      "candidates": [
+        {
+          "id": "interview-intro",
+          "matched": [
+            "speaker"
+          ],
+          "relevance": 1.0,
+          "technical": {
+            "status": "ok",
+            "frames": 30,
+            "roughness": 0.043,
+            "bad_track_fraction": 0.0,
+            "focus": 1014.423,
+            "extreme_luma_fraction": 0.013
+          }
+        },
+        {
+          "id": "interview-market",
+          "matched": [],
+          "relevance": 0.0,
+          "technical": {
+            "status": "ok",
+            "frames": 53,
+            "roughness": 0.187,
+            "bad_track_fraction": 0.019,
+            "focus": 1946.947,
+            "extreme_luma_fraction": 0.004
+          }
+        }
+      ],
+      "omitted": 0,
+      "unknown_requirements": [],
+      "method": "Observed brief tags determine order. Technical metrics are advisory."
+    },
+    {
+      "candidates": [
+        {
+          "id": "interview-market",
+          "matched": [
+            "b-roll"
+          ],
+          "relevance": 1.0,
+          "technical": {
+            "status": "ok",
+            "frames": 53,
+            "roughness": 0.187,
+            "bad_track_fraction": 0.019,
+            "focus": 1946.947,
+            "extreme_luma_fraction": 0.004
+          }
+        },
+        {
+          "id": "interview-intro",
+          "matched": [],
+          "relevance": 0.0,
+          "technical": {
+            "status": "ok",
+            "frames": 30,
+            "roughness": 0.043,
+            "bad_track_fraction": 0.0,
+            "focus": 1014.423,
+            "extreme_luma_fraction": 0.013
+          }
+        }
+      ],
+      "omitted": 0,
+      "unknown_requirements": [],
+      "method": "Observed brief tags determine order. Technical metrics are advisory."
+    }
+  ],
+  "baseline_order": [
+    "interview-intro",
+    "interview-market"
+  ],
+  "upgrade_order": [
+    "interview-intro",
+    "interview-market"
+  ],
+  "reframe": [
+    {
+      "start": 6.2,
+      "end": 11.2,
+      "layout": "fit",
+      "reason": "fit"
+    },
+    {
+      "start": 11.2,
+      "end": 19.082,
+      "layout": "fit",
+      "reason": "rotated_or_non_square_pixel_source"
+    },
+    {
+      "start": 19.082,
+      "end": 20,
+      "layout": "fit",
+      "reason": "rotated_or_non_square_pixel_source"
+    }
+  ],
+  "grade": null,
+  "analysis_seconds": 0.128,
+  "deterministic_model_calls": 0,
+  "rank_payload_bytes": 1030,
+  "baseline": {
+    "render_seconds": 1.824,
+    "seconds": 13.821333,
+    "integrated_summary": "Integrated loudness:\n    I:         -23.3 LUFS\n    Threshold: -33.4 LUFS\n\n  Loudness range:\n    LRA:         1.3 LU\n    Threshold: -43.3 LUFS\n    LRA low:   -24.0 LUFS\n    LRA high:  -22.6 LUFS\n\n  True peak:\n    Peak:       -4.3 dBFS\n[out#0/null @ 0000020f2637a740] video:0KiB audio:2598KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:00:13.82 bitrate=N/A speed= 173x elapsed=0:00:00.08"
+  },
+  "upgrade": {
+    "render_seconds": 1.833,
+    "seconds": 13.821333,
+    "integrated_summary": "Integrated loudness:\n    I:         -23.3 LUFS\n    Threshold: -33.4 LUFS\n\n  Loudness range:\n    LRA:         1.3 LU\n    Threshold: -43.3 LUFS\n    LRA low:   -24.0 LUFS\n    LRA high:  -22.6 LUFS\n\n  True peak:\n    Peak:       -4.3 dBFS\n[out#0/null @ 0000012aa1e09400] video:0KiB audio:2598KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:00:13.82 bitrate=N/A speed= 170x elapsed=0:00:00.08"
+  }
+}

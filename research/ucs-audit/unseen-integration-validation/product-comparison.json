@@ -1,0 +1,274 @@
+{
+  "case": "product",
+  "brief": "Profile a camera motion rig in a nine-second vertical showcase. Reveal the apparatus, demonstrate motion, then show its components together.",
+  "candidate_labels": [
+    {
+      "id": "product-rig",
+      "file": "work/ucs-new-footage/product.webm",
+      "start": 16,
+      "end": 19,
+      "tags": [
+        "apparatus",
+        "component",
+        "spotlight"
+      ],
+      "framing": {
+        "mode": "region",
+        "anchor": 0.46,
+        "coverage": 0.5
+      }
+    },
+    {
+      "id": "product-motion",
+      "file": "work/ucs-new-footage/product.webm",
+      "start": 5.8,
+      "end": 8.8,
+      "tags": [
+        "motion",
+        "camera"
+      ],
+      "framing": {
+        "mode": "region",
+        "anchor": 0.48,
+        "coverage": 0.55
+      }
+    },
+    {
+      "id": "product-context",
+      "file": "work/ucs-new-footage/product.webm",
+      "start": 23,
+      "end": 26,
+      "tags": [
+        "camera",
+        "apparatus",
+        "context"
+      ],
+      "framing": {
+        "mode": "fit"
+      }
+    }
+  ],
+  "rankings": [
+    {
+      "candidates": [
+        {
+          "id": "product-rig",
+          "matched": [
+            "spotlight"
+          ],
+          "relevance": 1.0,
+          "technical": {
+            "status": "ok",
+            "frames": 18,
+            "roughness": 0.385,
+            "bad_track_fraction": 0.0,
+            "focus": 535.119,
+            "extreme_luma_fraction": 0.01
+          }
+        },
+        {
+          "id": "product-motion",
+          "matched": [],
+          "relevance": 0.0,
+          "technical": {
+            "status": "ok",
+            "frames": 18,
+            "roughness": 0.7,
+            "bad_track_fraction": 0.0,
+            "focus": 707.816,
+            "extreme_luma_fraction": 0.012
+          }
+        },
+        {
+          "id": "product-context",
+          "matched": [],
+          "relevance": 0.0,
+          "technical": {
+            "status": "ok",
+            "frames": 18,
+            "roughness": 18.703,
+            "bad_track_fraction": 1.0,
+            "focus": 395.116,
+            "extreme_luma_fraction": 0.012
+          }
+        }
+      ],
+      "omitted": 0,
+      "unknown_requirements": [],
+      "method": "Observed brief tags determine order. Technical metrics are advisory."
+    },
+    {
+      "candidates": [
+        {
+          "id": "product-motion",
+          "matched": [
+            "motion"
+          ],
+          "relevance": 1.0,
+          "technical": {
+            "status": "ok",
+            "frames": 18,
+            "roughness": 0.7,
+            "bad_track_fraction": 0.0,
+            "focus": 707.816,
+            "extreme_luma_fraction": 0.012
+          }
+        },
+        {
+          "id": "product-rig",
+          "matched": [],
+          "relevance": 0.0,
+          "technical": {
+            "status": "ok",
+            "frames": 18,
+            "roughness": 0.385,
+            "bad_track_fraction": 0.0,
+            "focus": 535.119,
+            "extreme_luma_fraction": 0.01
+          }
+        },
+        {
+          "id": "product-context",
+          "matched": [],
+          "relevance": 0.0,
+          "technical": {
+            "status": "ok",
+            "frames": 18,
+            "roughness": 18.703,
+            "bad_track_fraction": 1.0,
+            "focus": 395.116,
+            "extreme_luma_fraction": 0.012
+          }
+        }
+      ],
+      "omitted": 0,
+      "unknown_requirements": [],
+      "method": "Observed brief tags determine order. Technical metrics are advisory."
+    },
+    {
+      "candidates": [
+        {
+          "id": "product-context",
+          "matched": [
+            "context"
+          ],
+          "relevance": 1.0,
+          "technical": {
+            "status": "ok",
+            "frames": 18,
+            "roughness": 18.703,
+            "bad_track_fraction": 1.0,
+            "focus": 395.116,
+            "extreme_luma_fraction": 0.012
+          }
+        },
+        {
+          "id": "product-rig",
+          "matched": [],
+          "relevance": 0.0,
+          "technical": {
+            "status": "ok",
+            "frames": 18,
+            "roughness": 0.385,
+            "bad_track_fraction": 0.0,
+            "focus": 535.119,
+            "extreme_luma_fraction": 0.01
+          }
+        },
+        {
+          "id": "product-motion",
+          "matched": [],
+          "relevance": 0.0,
+          "technical": {
+            "status": "ok",
+            "frames": 18,
+            "roughness": 0.7,
+            "bad_track_fraction": 0.0,
+            "focus": 707.816,
+            "extreme_luma_fraction": 0.012
+          }
+        }
+      ],
+      "omitted": 0,
+      "unknown_requirements": [],
+      "method": "Observed brief tags determine order. Technical metrics are advisory."
+    }
+  ],
+  "baseline_order": [
+    "product-motion",
+    "product-rig",
+    "product-context"
+  ],
+  "upgrade_order": [
+    "product-rig",
+    "product-motion",
+    "product-context"
+  ],
+  "reframe": [
+    {
+      "start": 16,
+      "end": 19,
+      "layout": "crop",
+      "reason": "region"
+    },
+    {
+      "start": 5.8,
+      "end": 8.8,
+      "layout": "crop",
+      "reason": "region"
+    },
+    {
+      "start": 23,
+      "end": 26,
+      "layout": "fit",
+      "reason": "fit"
+    }
+  ],
+  "grade": {
+    "decision": "candidate",
+    "initial_distance": 0.13661580392156863,
+    "trials": [
+      {
+        "strength": 1.0,
+        "distance": 0.06809831372549016,
+        "protected": [
+          {
+            "chroma_shift": 0.00963413156569004,
+            "local_chroma_shift_p95": 0.0235294122248888,
+            "added_clipping": 0.11499726723251028,
+            "luma_shift": 0.021339166909456253
+          }
+        ],
+        "safe": false,
+        "improves": true
+      },
+      {
+        "strength": 0.5,
+        "distance": 0.10255368627450982,
+        "protected": [
+          {
+            "chroma_shift": 0.005304181482642889,
+            "local_chroma_shift_p95": 0.01568627543747425,
+            "added_clipping": 0.010316197273662554,
+            "luma_shift": 0.0108921118080616
+          }
+        ],
+        "safe": true,
+        "improves": true
+      }
+    ]
+  },
+  "analysis_seconds": 1.043,
+  "deterministic_model_calls": 0,
+  "rank_payload_bytes": 2060,
+  "baseline": {
+    "render_seconds": 1.49,
+    "seconds": 9.021333,
+    "integrated_summary": "Integrated loudness:\n    I:         -70.0 LUFS\n    Threshold:   0.0 LUFS\n\n  Loudness range:\n    LRA:         0.0 LU\n    Threshold:   0.0 LUFS\n    LRA low:     0.0 LUFS\n    LRA high:    0.0 LUFS\n\n  True peak:\n    Peak:       -inf dBFS\n[out#0/null @ 00000272a7659c80] video:0KiB audio:1702KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:00:09.02 bitrate=N/A speed= 169x elapsed=0:00:00.05"
+  },
+  "upgrade": {
+    "render_seconds": 2.528,
+    "seconds": 9.021333,
+    "integrated_summary": "Integrated loudness:\n    I:         -70.0 LUFS\n    Threshold:   0.0 LUFS\n\n  Loudness range:\n    LRA:         0.0 LU\n    Threshold:   0.0 LUFS\n    LRA low:     0.0 LUFS\n    LRA high:    0.0 LUFS\n\n  True peak:\n    Peak:       -inf dBFS\n[out#0/null @ 000001df3f42d4c0] video:0KiB audio:1702KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:00:09.02 bitrate=N/A speed= 171x elapsed=0:00:00.05"
+  }
+}

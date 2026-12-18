@@ -1,0 +1,30 @@
+test_beat_gate_refuses_unsupported_telugu_normalization (test_advanced.AdvancedTests.test_beat_gate_refuses_unsupported_telugu_normalization) ... ok
+test_editable_timeline_keeps_original_media_and_exact_offsets (test_advanced.AdvancedTests.test_editable_timeline_keeps_original_media_and_exact_offsets) ... ok
+test_growth_separates_public_peers_and_deduplicates_owned (test_advanced.AdvancedTests.test_growth_separates_public_peers_and_deduplicates_owned) ... ok
+test_real_transition_frames_and_audio_crossfade (test_advanced.AdvancedTests.test_real_transition_frames_and_audio_crossfade) ... ok
+test_resolve_import_requires_matching_project (test_advanced.AdvancedTests.test_resolve_import_requires_matching_project) ... ok
+test_unsupported_timeline_effects_require_explicit_choice (test_advanced.AdvancedTests.test_unsupported_timeline_effects_require_explicit_choice) ... ok
+test_voice_input_preserves_telugu_and_rejects_unbounded_pause (test_advanced.AdvancedTests.test_voice_input_preserves_telugu_and_rejects_unbounded_pause) ... ok
+test_brief_prior_rejects_large_crop_excursion (test_edit_assist.EditingDecisionsTests.test_brief_prior_rejects_large_crop_excursion) ... ok
+test_changed_brief_changes_order_without_technical_override (test_edit_assist.EditingDecisionsTests.test_changed_brief_changes_order_without_technical_override) ... ok
+test_grade_cannot_colour_the_generated_padding (test_edit_assist.EditingDecisionsTests.test_grade_cannot_colour_the_generated_padding) ... ok
+test_reframe_resets_and_falls_back_at_cut (test_edit_assist.EditingDecisionsTests.test_reframe_resets_and_falls_back_at_cut) ... ok
+test_renderer_enforces_numeric_crop_anchor (test_edit_assist.EditingDecisionsTests.test_renderer_enforces_numeric_crop_anchor) ... ok
+test_import (test_intelligence.Tests.test_import) ... ok
+test_media (test_intelligence.Tests.test_media) ... ok
+test_analytics_rejects_unrecognized_destinations_before_sending (test_release.ReleaseTests.test_analytics_rejects_unrecognized_destinations_before_sending) ... ok
+test_cache_rejects_source_path (test_release.ReleaseTests.test_cache_rejects_source_path) ... ok
+test_inspection_cache_reuses_bytes_and_invalidates_after_edit (test_release.ReleaseTests.test_inspection_cache_reuses_bytes_and_invalidates_after_edit) ... ok
+test_local_media_arguments_limit_protocols (test_release.ReleaseTests.test_local_media_arguments_limit_protocols) ... ok
+test_batch_rolls_back_on_late_error (test_sol_core.CoreTests.test_batch_rolls_back_on_late_error) ... ok
+test_experiment_result_links_to_brand_plan (test_sol_core.CoreTests.test_experiment_result_links_to_brand_plan) ... ok
+test_instagram_keeps_values_and_excludes_paging (test_sol_core.CoreTests.test_instagram_keeps_values_and_excludes_paging) ... ok
+test_retimed_segment_with_audio (test_sol_core.CoreTests.test_retimed_segment_with_audio) ... ok
+test_youtube_retention_storage (test_sol_core.CoreTests.test_youtube_retention_storage) ... ok
+test_db (test_studio.Tests.test_db) ... ok
+test_pipeline (test_studio.Tests.test_pipeline) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 2.064s
+
+OK

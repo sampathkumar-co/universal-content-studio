@@ -1,0 +1,8 @@
+Windows build: 10.0.19045.0
+wsl.exe --list --quiet exit code: 1
+No docker or podman executable detected. Existing Cutscene Windows import failure documented in the prior audit.
+Copyright (c) Microsoft Corporation. All rights reserved.
+Usage: wsl.exe [Argument]
+Arguments:
+    --install <Options>
+        Install Windows Subsystem for Linux features. If no options are specified,
