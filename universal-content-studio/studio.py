@@ -57,7 +57,14 @@ def segment_filters(clip, start, end, width, height, fps, has_audio, lut_name=No
         video.append(f'eq=saturation={saturation}:contrast={contrast}:brightness={brightness}')
     audio = ['asetpts=PTS-STARTPTS']
     if has_audio:
-        audio += [f'atrim=duration={end-start}', f'atempo={speed}', f'volume={gain}dB']
+        audio.append(f'atrim=duration={end-start}')
+        if speed in (0.5, 2):
+            # Stay clear of implementation edge cases at the endpoints of one tempo stage.
+            factor = math.sqrt(speed)
+            audio.extend([f'atempo={factor:.12g}'] * 2)
+        else:
+            audio.append(f'atempo={speed}')
+        audio.append(f'volume={gain}dB')
     # Give the filter graph its own finite endpoint. Some FFmpeg builds keep
     # pulling an unbounded apad when output -t interleaves a retimed video and audio.
     audio.extend([f'apad=whole_dur={duration}', f'atrim=duration={duration}'])
@@ -96,8 +103,22 @@ def render(plan,out):
                 write_cube(P(c['grade_lut']), P(d) / lut_name)
             duration, video_filter, audio_filter = segment_filters(c,a,b,w,h,fps,audio,lut_name)
             args=['ffmpeg','-v','error','-nostdin','-filter_threads','1','-ss',str(a),*local_input(p)]
-            if not audio: args+=['-f','lavfi','-i','anullsrc=r=48000:cl=stereo']
-            args+=['-t',str(duration),'-map','0:v:0','-map','0:a:0' if audio else '1:a:0','-vf',video_filter,'-af',audio_filter,'-c:v','libx264','-pix_fmt','yuv420p','-threads','2','-c:a','aac','-ar','48000','-ac','2',str(P(d)/f'{i}.mp4')]; run(args,cwd=d)
+            staged_audio = audio and c.get('speed', 1) != 1
+            if staged_audio:
+                # Run the tempo path independently of FFmpeg's video filter scheduler.
+                wave = P(d) / f'{i}.wav'
+                run([*args, '-map','0:a:0','-vn','-af',audio_filter,'-t',str(duration),
+                     '-c:a','pcm_f32le','-ar','48000','-ac','2',str(wave)],cwd=d)
+                args += local_input(wave)
+            elif not audio:
+                args += ['-f','lavfi','-i','anullsrc=r=48000:cl=stereo']
+            args += ['-t',str(duration),'-map','0:v:0','-map',
+                     '1:a:0' if staged_audio or not audio else '0:a:0','-vf',video_filter]
+            if not staged_audio:
+                args += ['-af',audio_filter]
+            args += ['-c:v','libx264','-pix_fmt','yuv420p','-threads','2','-c:a','aac',
+                     '-ar','48000','-ac','2',str(P(d)/f'{i}.mp4')]
+            run(args,cwd=d)
         manifest=P(d)/'list.txt'; manifest.write_text(''.join(f"file '{i}.mp4'\n" for i in range(len(clips))))
         temp=P(d)/'result.mp4'
         run(['ffmpeg','-v','error','-nostdin','-f','concat','-safe','1',*local_input(manifest),'-c','copy',str(temp)])
