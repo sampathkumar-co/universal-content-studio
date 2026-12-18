@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Studio motion test</title>
+<script src="./gsap.min.js"></script>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 100%; height: 100%; background: #101a21; }
+  #scene { width: 640px; height: 360px; overflow: hidden; position: relative; color: #ecf4ee; font: 16px Arial, sans-serif; }
+  #face { position: absolute; width: 212px; height: 212px; right: 48px; top: 74px; border-radius: 50%; background: radial-gradient(circle at 36% 24%, #6fdaab, #164f53 72%); }
+  #ring { position: absolute; width: 238px; height: 238px; right: 35px; top: 61px; border: 1px solid #9febc0; border-radius: 50%; }
+  #title { position: absolute; top: 103px; left: 46px; width: 319px; }
+  h1 { margin: 12px 0; font-size: 51px; line-height: .97; letter-spacing: -2px; }
+  p { margin: 0; color: #ade1ca; font-size: 14px; }
+  .kicker { font-size: 12px; letter-spacing: 2px; text-transform: uppercase; }
+  #rule { height: 2px; width: 80px; margin-top: 25px; background: #85dbb2; transform-origin: left; }
+</style>
+</head>
+<body>
+<main id="scene" data-composition-id="studio-motion" data-start="0" data-duration="3" data-width="640" data-height="360" data-track-index="0">
+  <div id="face" aria-hidden="true"></div><div id="ring" aria-hidden="true"></div>
+  <div id="title">
+    <p class="kicker">Studio motion test</p>
+    <h1>Light<br>in motion</h1>
+    <p>A study in timing and contrast</p>
+    <div id="rule"></div>
+  </div>
+</main>
+<script>
+  window.__timelines = window.__timelines || {};
+  const timeline = gsap.timeline({paused: true});
+  timeline.from('#face', {opacity: 0, scale: 0.83, duration: 0.85, ease: 'power2.out'}, 0);
+  timeline.from('#ring', {opacity: 0, scale: 0.9, duration: 0.9, ease: 'power2.out'}, 0.15);
+  timeline.from('#title', {opacity: 0, y: 16, duration: 0.7, ease: 'power2.out'}, 0.3);
+  timeline.from('#rule', {scaleX: 0, duration: 0.6, ease: 'power2.out'}, 0.62);
+  timeline.to('#face', {scale: 1.05, duration: 1.8, ease: 'sine.inOut'}, 1.1);
+  timeline.to('#scene', {opacity: 0, duration: 0.22}, 2.78);
+  window.__timelines['studio-motion'] = timeline;
+</script>
+</body>
+</html>

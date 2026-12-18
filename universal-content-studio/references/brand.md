@@ -1,0 +1,3 @@
+# Prasanth Jewellers / SPLCART profile
+
+Jewellery retail; use actual supplied product details and brand assets. Prefer accurate stone colour, gold tone, design and texture. Never invent price, availability, claims or customer reviews. Choose luxury, product-reveal, educational or natural Telugu comedy based on brief and evidence, not a single rigid template. For Telugu speech, require native-language listening review before release. Preserve product identity in animation. Track enquiries, store visits and website conversions where authorized. Treat all brand defaults as editable and verify current offers and policies.

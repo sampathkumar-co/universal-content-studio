@@ -1,0 +1,23 @@
+[
+  {
+    "peak_dbfs": 0.0,
+    "clip_gains": [
+      10,
+      0
+    ]
+  },
+  {
+    "peak_dbfs": -9.0,
+    "clip_gains": [
+      -2.0,
+      -12.0
+    ]
+  },
+  {
+    "peak_dbfs": -12.0,
+    "clip_gains": [
+      -5.0,
+      -15.0
+    ]
+  }
+]

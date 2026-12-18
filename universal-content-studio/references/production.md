@@ -1,0 +1,9 @@
+# Production and design
+
+Inspect source metadata with ffprobe; use scene detection, contact sheets, representative frames, motion and audio analysis. Handle silent footage without assuming speech. Sample densely around cuts and important actions; inspect motion sequences, not only stills. Rank shots by relevance, product visibility, focus, composition, continuity and intentional motion. Flag missing evidence.
+
+For references, map shot durations, cut types, framing, camera motion, colour, typography, rhythm and sound cues. Recreate transferable techniques, not protected assets or distinctive branding. Make an explicit shot-by-shot plan with source in/out, timeline start, track, transforms, transitions, audio, rationale and required capabilities. Use rational frame rates or integer ticks; normalize variable-frame-rate media when necessary. Validate all bounds and intended overlaps.
+
+Design: choose a clear focal point, intentional hierarchy, readable typography, restrained palette, consistent spacing, meaningful movement and visual contrast. Match pacing to emotion and audience, not a fixed cut frequency. Preserve product colours and geometry. Use effects only when motivated. For comedy preserve reaction beats and natural pauses; for luxury allow detail to breathe. Use licensed music, fonts and effects. Check platform safe zones and captions.
+
+Review: check opening, story clarity, payoff, continuity, visual fidelity, colour, typography, pacing, transitions, sound balance, clipping, sync, black frames, missing media and final codec/dimensions. Use technical tools plus visual/audio inspection; never equate a successful render with good creative quality. Compare candidates using a consistent rubric: creative 25, footage 15, reference 15 (redistribute if absent), audiovisual 15, autonomy 10, generalization 10, usage 5, performance 5. Record evidence and uncertainty; no invented scores.

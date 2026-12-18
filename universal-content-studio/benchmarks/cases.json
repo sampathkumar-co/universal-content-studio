@@ -1,0 +1,6 @@
+[
+  {"id":"jewellery","file":"jewellery.mp4","start":2,"end":6,"size":[540,960],"fps":30},
+  {"id":"product","file":"product.mp4","start":2,"end":6,"size":[960,540],"fps":25},
+  {"id":"talking-head","file":"talking-head.mp4","start":1,"end":5,"size":[540,960],"fps":25},
+  {"id":"cinematic","file":"cinematic.webm","start":54,"end":60,"size":[864,360],"fps":24}
+]

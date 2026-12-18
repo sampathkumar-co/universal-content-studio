@@ -1,0 +1,242 @@
+[
+  {
+    "id": "jewellery",
+    "source_sha256": "2e4cc139be5094cd11044141e4ccfc201634fb6a7e6735d14e8df61c35588a03",
+    "expected_seconds": 4,
+    "expected_size": [
+      540,
+      960
+    ],
+    "expected_fps": 30,
+    "attempts": [
+      {
+        "studio": {
+          "seconds": 4.3644,
+          "duration": 4.021354,
+          "checks_passed": true
+        },
+        "video_editing": {
+          "seconds": 5.016,
+          "duration": 4.0,
+          "checks_passed": true
+        }
+      },
+      {
+        "video_editing": {
+          "seconds": 4.5283,
+          "duration": 4.0,
+          "checks_passed": true
+        },
+        "studio": {
+          "seconds": 4.3877,
+          "duration": 4.021354,
+          "checks_passed": true
+        }
+      },
+      {
+        "studio": {
+          "seconds": 4.8082,
+          "duration": 4.021354,
+          "checks_passed": true
+        },
+        "video_editing": {
+          "seconds": 4.5754,
+          "duration": 4.0,
+          "checks_passed": true
+        }
+      }
+    ],
+    "medians": {
+      "studio": 4.3877,
+      "video_editing": 4.5754
+    },
+    "cold_inspection_seconds": 0.2391,
+    "warm_inspection_seconds": 0.0068,
+    "review_seconds": 1.6,
+    "decoded": true,
+    "peak": {
+      "mean_volume": "-91.0 dB",
+      "max_volume": "-91.0 dB"
+    }
+  },
+  {
+    "id": "product",
+    "source_sha256": "24efea730549a169e49b0316e94e730478082a054cf4bcc2fe9b9a9ac5bf85bf",
+    "expected_seconds": 4,
+    "expected_size": [
+      960,
+      540
+    ],
+    "expected_fps": 25,
+    "attempts": [
+      {
+        "studio": {
+          "seconds": 3.5472,
+          "duration": 4.021333,
+          "checks_passed": true
+        },
+        "video_editing": {
+          "seconds": 3.6263,
+          "duration": 4.0,
+          "checks_passed": true
+        }
+      },
+      {
+        "video_editing": {
+          "seconds": 3.6686,
+          "duration": 4.0,
+          "checks_passed": true
+        },
+        "studio": {
+          "seconds": 3.9649,
+          "duration": 4.021333,
+          "checks_passed": true
+        }
+      },
+      {
+        "studio": {
+          "seconds": 3.7518,
+          "duration": 4.021333,
+          "checks_passed": true
+        },
+        "video_editing": {
+          "seconds": 3.5837,
+          "duration": 4.0,
+          "checks_passed": true
+        }
+      }
+    ],
+    "medians": {
+      "studio": 3.7518,
+      "video_editing": 3.6263
+    },
+    "cold_inspection_seconds": 0.1985,
+    "warm_inspection_seconds": 0.0053,
+    "review_seconds": 1.1816,
+    "decoded": true,
+    "peak": {
+      "mean_volume": "-91.0 dB",
+      "max_volume": "-91.0 dB"
+    }
+  },
+  {
+    "id": "talking-head",
+    "source_sha256": "71ea86cb618df1a36ca3a2e9ef88fc74c229d86e8033f4905826e394b2ce8f53",
+    "expected_seconds": 4,
+    "expected_size": [
+      540,
+      960
+    ],
+    "expected_fps": 25,
+    "attempts": [
+      {
+        "studio": {
+          "seconds": 2.4692,
+          "duration": 4.021333,
+          "checks_passed": true
+        },
+        "video_editing": {
+          "seconds": 2.3225,
+          "duration": 4.0,
+          "checks_passed": true
+        }
+      },
+      {
+        "video_editing": {
+          "seconds": 2.3465,
+          "duration": 4.0,
+          "checks_passed": true
+        },
+        "studio": {
+          "seconds": 2.1792,
+          "duration": 4.021333,
+          "checks_passed": true
+        }
+      },
+      {
+        "studio": {
+          "seconds": 2.6738,
+          "duration": 4.021333,
+          "checks_passed": true
+        },
+        "video_editing": {
+          "seconds": 2.5242,
+          "duration": 4.0,
+          "checks_passed": true
+        }
+      }
+    ],
+    "medians": {
+      "studio": 2.4692,
+      "video_editing": 2.3465
+    },
+    "cold_inspection_seconds": 0.249,
+    "warm_inspection_seconds": 0.009,
+    "review_seconds": 1.5747,
+    "decoded": true,
+    "peak": {
+      "mean_volume": "-91.0 dB",
+      "max_volume": "-91.0 dB"
+    }
+  },
+  {
+    "id": "cinematic",
+    "source_sha256": "4a787dcd18245b5741e8fb1484de28aa157b9ff5ea4f6aa879d51673b9672b4a",
+    "expected_seconds": 6,
+    "expected_size": [
+      864,
+      360
+    ],
+    "expected_fps": 24,
+    "attempts": [
+      {
+        "studio": {
+          "seconds": 1.7872,
+          "duration": 6.021333,
+          "checks_passed": true
+        },
+        "video_editing": {
+          "seconds": 2.3396,
+          "duration": 6.0,
+          "checks_passed": true
+        }
+      },
+      {
+        "video_editing": {
+          "seconds": 2.375,
+          "duration": 6.0,
+          "checks_passed": true
+        },
+        "studio": {
+          "seconds": 1.7287,
+          "duration": 6.021333,
+          "checks_passed": true
+        }
+      },
+      {
+        "studio": {
+          "seconds": 1.7591,
+          "duration": 6.021333,
+          "checks_passed": true
+        },
+        "video_editing": {
+          "seconds": 2.3898,
+          "duration": 6.0,
+          "checks_passed": true
+        }
+      }
+    ],
+    "medians": {
+      "studio": 1.7591,
+      "video_editing": 2.375
+    },
+    "cold_inspection_seconds": 0.2124,
+    "warm_inspection_seconds": 0.0066,
+    "review_seconds": 1.3197,
+    "decoded": true,
+    "peak": {
+      "mean_volume": "-22.3 dB",
+      "max_volume": "-9.6 dB"
+    }
+  }
+]
