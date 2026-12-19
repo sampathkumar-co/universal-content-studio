@@ -2,13 +2,14 @@
 import tempfile
 from pathlib import Path
 import unittest
+from unittest.mock import patch
 
 from ass_titles import ass_document, overlay
 from creative_plan import compile_story
 from delivery_checks import delivery_checks, issues_for_luma, masking_candidates
 from reference_style import pacing_profile
 from review_render import review
-from studio import local_input, probe, render, run
+from studio import local_input, media_capabilities, probe, render, run
 from triage import luma_metrics, recommendations
 
 
@@ -95,3 +96,18 @@ class RemediationTests(unittest.TestCase):
             run(["ffmpeg","-v","error","-f","lavfi","-i",f"sine=f={frequency}:r=48000:d=1",
                  "-c:a","pcm_s16le",str(target)])
         self.assertEqual(masking_candidates(speech,music)[0]["at"],0)
+
+    def test_build_without_libass_has_an_explicit_diagnostic(self):
+        picture=self.root/"source.mp4"
+        picture.touch()
+        with patch("ass_titles.media_capabilities",return_value={"filters":{"ass":False}}):
+            with self.assertRaisesRegex(RuntimeError,"with libass"):
+                overlay(picture,self.root/"new.mp4",[])
+
+    def test_filter_listing_handles_both_ffmpeg_flag_widths(self):
+        from subprocess import CompletedProcess
+        for flags in ("..","..."):
+            version=CompletedProcess([],0,stdout="ffmpeg version test")
+            filters=CompletedProcess([],0,stdout=f" {flags} ass V->V\n")
+            with patch("studio.executable",return_value="ffmpeg"), patch("studio.run",side_effect=[version,filters]):
+                self.assertTrue(media_capabilities()["filters"]["ass"])

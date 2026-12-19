@@ -8,7 +8,7 @@ import shutil
 import tempfile
 
 from _editing_algorithms.fontcov import missing
-from studio import local_input, probe, run
+from studio import local_input, media_capabilities, probe, run
 
 
 def timestamp(value):
@@ -100,6 +100,9 @@ def overlay(picture, output, cues, family="Arial", font=None):
     picture, output = Path(picture).resolve(strict=True), Path(output).resolve()
     if output.exists() or output.suffix.lower() != ".mp4":
         raise ValueError("Choose a new MP4 path")
+    filters = media_capabilities().get("filters", {})
+    if not filters.get("ass"):
+        raise RuntimeError("Local captions need an FFmpeg build with libass. See studio.py doctor.")
     meta = probe(picture)
     video = next(s for s in meta["streams"] if s["codec_type"] == "video")
     font = Path(font).resolve(strict=True) if font is not None else None
@@ -116,7 +119,8 @@ def overlay(picture, output, cues, family="Arial", font=None):
             shutil.copyfile(font,work/"fonts"/("face"+font.suffix))
             font_option = ":fontsdir=fonts"
         graph = f"ass=titles.ass{font_option}:shaping=complex"
-        safety = caption_bounds(video["width"],video["height"],cues,graph,work)
+        safety = (caption_bounds(video["width"],video["height"],cues,graph,work) if filters.get("bbox")
+                  else {"status":"review_required","reason":"FFmpeg bbox is unavailable"})
         temporary = work/"titles.mp4"
         run(["ffmpeg","-v","error","-nostdin","-filter_threads","1",*local_input(picture),
              "-vf",graph,"-map","0:v:0","-map","0:a:0?",

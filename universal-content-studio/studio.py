@@ -294,9 +294,9 @@ def media_capabilities():
         return {}
     version = run(['ffmpeg','-version'],timeout=10).stdout.splitlines()[0]
     listing = run(['ffmpeg','-hide_banner','-filters'],timeout=10).stdout
-    installed = set(re.findall(r'^\s*[TSC.]{3}\s+(\w+)\s',listing,re.M))
+    installed = set(re.findall(r'^\s*[TSC.]{2,3}\s+(\w+)\s',listing,re.M))
     return {"version":version,"filters":{key:key in installed for key in
-            ('xfade','acrossfade','ass','zoompan','blackdetect','freezedetect','ebur128')}}
+            ('xfade','acrossfade','ass','bbox','zoompan','blackdetect','freezedetect','ebur128')}}
 
 
 def main():

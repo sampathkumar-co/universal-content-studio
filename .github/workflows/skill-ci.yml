@@ -38,8 +38,10 @@ jobs:
         if: runner.os == 'macOS'
         shell: bash
         run: |
-          if ! command -v ffmpeg || ! command -v ffprobe; then
-            brew install ffmpeg
+          # Homebrew's standard ffmpeg formula does not include libass.
+          if ! command -v ffmpeg || ! ffmpeg -hide_banner -filters 2>/dev/null | awk '$2 == "ass" {found=1} END {exit !found}'; then
+            brew install ffmpeg-full
+            echo "$(brew --prefix ffmpeg-full)/bin" >> "$GITHUB_PATH"
           fi
       - name: Install FFmpeg on Windows
         if: runner.os == 'Windows'
