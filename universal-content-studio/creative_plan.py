@@ -32,7 +32,10 @@ def compile_story(job):
     music = sorted({round(setting(s, 0, 600, "music accent seconds") * fps)
                     for s in job.get("music_accents", [])})
     ref = job.get("reference", {})
-    timing = ref.get("beat_weights", [])
+    pacing = ref.get("pacing_profile", {})
+    timing = ref.get("beat_weights", pacing.get("shot_seconds", []) if ref.get("match_cadence") else [])
+    if ref.get("match_cadence") and not timing:
+        raise ValueError("Cadence requires an inspected reference profile or explicit beat weights")
     if timing and len(timing) != len(job["beats"]):
         raise ValueError("Reference beat weights need one value per beat")
     design = ref.get("title_style", "editorial")
@@ -48,15 +51,18 @@ def compile_story(job):
         if not isinstance(required, list) or any(not isinstance(tag, str) for tag in required):
             raise ValueError("required_tags must be a list of observed tags")
         ordered = [item for item in beat["candidates"] if set(required).issubset(item["tags"])]
+        if beat.get('exclude_rejected', True):
+            ordered = [item for item in ordered if item.get('triage') != 'reject' or item.get('protected')]
         if not ordered:
-            raise ValueError(f"No candidate preserves the required evidence for {beat['purpose']}")
+            raise ValueError(f"No qualified candidate for {beat['purpose']}; inspect triage or protect an intentional shot.")
+        ordered = sorted(ordered, key=lambda item: item.get('triage') == 'review')
         if selected:
             # At equal relevance, prefer a distinct angle over a repeat of the exact source range.
             def repeats_previous(item):
                 previous = selected[-1]
                 return (item["file"] == previous["file"]
                         and item["start"] < previous["end"] and item["end"] > previous["start"])
-            ordered = sorted(ordered, key=repeats_previous)
+            ordered = sorted(ordered, key=lambda item: (item.get('triage') == 'review', repeats_previous(item)))
         result = shortlist(ordered, beat["weights"])
         winner = result["candidates"][0]
         if not winner["matched"]:
@@ -98,6 +104,16 @@ def compile_story(job):
             part["crop_anchor"] = setting(anchor, 0, 1, "composition anchor")
             if "crop_coverage" in candidate:
                 part["crop_coverage"] = setting(candidate["crop_coverage"], .25, 1, "composition coverage")
+        if "motion" in candidate:
+            part["motion"] = candidate["motion"]
+        if "speed" in candidate:
+            speed = setting(candidate["speed"], .5, 2, "shot speed")
+            if speed != 1 and role == "speech":
+                raise ValueError("Keep intelligible speech at natural speed")
+            if start + length * speed / fps > candidate["end"] + 1e-7:
+                raise ValueError("Retime needs more source frames for the selected beat")
+            part["speed"] = speed
+            part["end"] = round(start + length * speed / fps, 8)
         selected.append(part)
         if index:
             overlaps.append(boundary)

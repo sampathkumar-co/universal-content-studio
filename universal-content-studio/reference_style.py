@@ -52,6 +52,38 @@ def shot_signature(source, start, end):
                 frame_change_per_second=round(statistics.median(motion), 4) if motion else None)
 
 
+def pacing_profile(path, *, cache=None, start=0.0, end=None, observations=None):
+    """Build an editable cadence profile without optional vision or music packages."""
+    metrics = inspect_media(path, cache=cache)
+    end = min(metrics["duration"], end) if end is not None else metrics["duration"]
+    if not 0 <= start < end or end-start > 120:
+        raise ValueError("Choose a reference window of up to 120 seconds")
+    observations = observations or {}
+    allowed = {"composition","typography","transitions","music","emphasis","narrative"}
+    if not isinstance(observations, dict) or set(observations) - allowed:
+        raise ValueError("Use named reference observation axes")
+    for key, values in observations.items():
+        if not isinstance(values, list) or len(values) > 30:
+            raise ValueError(f"Invalid {key} reference notes")
+        for item in values:
+            if (not isinstance(item,dict) or type(item.get("at")) not in (int,float)
+                    or not start <= item["at"] <= end or not isinstance(item.get("note"),str)
+                    or not 1 <= len(item["note"]) <= 240):
+                raise ValueError(f"Add timestamped evidence for {key}")
+    boundaries = [start]
+    for cut in sorted(set(metrics["scene_candidates"])):
+        if boundaries[-1]+.28 <= cut <= end-.28:
+            boundaries.append(cut)
+    boundaries.append(end)
+    spans = [round(b-a,4) for a,b in zip(boundaries,boundaries[1:])]
+    return {"reference_sha256":metrics["sha256"],"window":[start,end],
+            "cut_candidates":boundaries[1:-1],"shot_seconds":spans,
+            "median_shot_seconds":statistics.median(spans),
+            "cuts_per_minute":round(max(0,len(spans)-1)*60/(end-start),3),
+            "audio_volume_full_source":metrics["audio"],"observations":observations,
+            "limitations":"Cuts are scene-change candidates. Creative axes are timestamped reviewer observations."}
+
+
 def profile(path, *, cache=None, start=0.0, end=None):
     path = Path(path).resolve(strict=True)
     metrics = inspect_media(path, cache=cache)
@@ -124,12 +156,24 @@ def main():
     parser.add_argument("--end", type=float)
     parser.add_argument("--replacements", type=Path, help="JSON with size, fps, and ordered clips")
     parser.add_argument("--render", type=Path)
+    parser.add_argument("--pacing-only",action="store_true")
+    parser.add_argument("--observations",type=Path,help="Timestamped notes for reference axes")
     args = parser.parse_args()
     if args.new_report.exists():
         parser.error("Report must be a new file")
     if args.render and not args.replacements:
         parser.error("--render needs ordered replacement clips")
-    result = profile(args.reference, cache=args.cache, start=args.start, end=args.end)
+    observations = json.loads(args.observations.read_text(encoding="utf-8-sig")) if args.observations else None
+    if args.pacing_only:
+        if args.replacements:
+            parser.error("Use the pacing profile in the creative story plan")
+        result = pacing_profile(args.reference,cache=args.cache,start=args.start,end=args.end,
+                                observations=observations)
+    else:
+        result = profile(args.reference, cache=args.cache, start=args.start, end=args.end)
+        if observations:
+            result["pacing"] = pacing_profile(args.reference,cache=args.cache,start=args.start,
+                                              end=args.end,observations=observations)
     if args.replacements:
         config = json.loads(args.replacements.read_text(encoding="utf-8-sig"))
         result["reconstruction"] = derive(result, config["clips"], config.get("size",[1080,1920]),

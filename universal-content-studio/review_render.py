@@ -6,29 +6,43 @@ from pathlib import Path
 import shutil
 import tempfile
 
+from delivery_checks import delivery_checks
 from intelligence import inspect_media
 from studio import local_input, probe, render, run
 
 
-def review(source, directory, cache=None):
+def review(source, directory, cache=None, *, expected=None):
     source = Path(source).resolve(strict=True)
     directory = Path(directory).resolve()
-    info = inspect_media(source, cache=cache)
-    run(['ffmpeg', '-v', 'error', '-nostdin', '-xerror', *local_input(source), '-f', 'null', '-'])
+    checks = delivery_checks(source, **(expected or {}))
     directory.mkdir()
+    if not checks["decode_verified"]:
+        (directory / 'review.json').write_text(json.dumps(checks, indent=2), encoding='utf-8')
+        return checks
+    info = inspect_media(source, cache=cache)
+    info["quality"] = checks
     duration = info['duration']
-    # Sample at regular intervals plus both sides of detected cuts.
-    timestamps = {round(duration * i / 12, 3) for i in range(12)}
-    for cut in info['scene_candidates'][:24]:
-        timestamps.update(round(max(0, cut + offset), 3) for offset in (-0.12, 0.12))
+    # Give both sides of flagged boundaries priority, then fill with even samples.
+    marks = [item["at"] for item in checks["issues"] if "at" in item]
+    marks.extend(info["scene_candidates"])
+    timestamps = [duration/2, 0]
+    for cut in marks:
+        timestamps += [cut-.12, cut+.12]
+    timestamps += [duration * i / 12 for i in range(1,12)]
+    selected = list(dict.fromkeys(round(t,3) for t in timestamps if 0 <= t < max(.001,duration-.10)))[:12]
     frames = []
-    for seconds in sorted(t for t in timestamps if t < duration - 0.10 or t == 0):
+    for seconds in sorted(selected):
         name = f'frame-{len(frames):02d}.jpg'
         run(['ffmpeg', '-v', 'error', '-nostdin', '-ss', str(seconds), *local_input(source),
              '-map', '0:v:0', '-frames:v', '1', '-vf', 'scale=640:-2', '-q:v', '3',
              str(directory / name)])
         if (directory / name).is_file():
             frames.append(dict(seconds=seconds, file=name))
+    if frames:
+        run(['ffmpeg','-v','error','-nostdin','-framerate','1','-i','frame-%02d.jpg',
+             '-vf',f'scale=240:-2,tile=4x3:nb_frames={len(frames)}:margin=2:padding=2',
+             '-frames:v','1','-threads','1','contact-sheet.jpg'],cwd=directory)
+        info['contact_sheet'] = 'contact-sheet.jpg'
     streams = probe(source)['streams']
     if any(stream['codec_type'] == 'audio' for stream in streams):
         run(['ffmpeg', '-v', 'error', '-nostdin', *local_input(source),
@@ -78,6 +92,7 @@ def main():
     parser.add_argument('--correct-peak-to', type=Path, metavar='NEW_MP4',
                         help='Treat source as a render plan and correct near-full-scale audio')
     parser.add_argument('--cache', type=Path, help='Project-local SQLite cache for review')
+    parser.add_argument('--expected', type=Path, help='JSON with delivery constraints such as size, frames, expect_audio')
     args = parser.parse_args()
     if args.correct_peak_to:
         if args.cache is not None:
@@ -85,7 +100,8 @@ def main():
         plan = json.loads(Path(args.source).read_text(encoding='utf-8-sig'))
         result = render_with_peak_correction(plan, args.correct_peak_to, args.new_directory)
     else:
-        result = review(args.source, args.new_directory, cache=args.cache)
+        expected = json.loads(args.expected.read_text(encoding='utf-8-sig')) if args.expected else None
+        result = review(args.source, args.new_directory, cache=args.cache, expected=expected)
     print(json.dumps(result, indent=2))
 
 

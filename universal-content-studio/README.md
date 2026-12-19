@@ -96,3 +96,12 @@ requires browser sandboxing, disables automatic installation and telemetry, and
 uses a per-job cache and temporary directory. These settings do not isolate
 untrusted HTML from the network. Optional H.264 encoders use your installed
 FFmpeg build and drivers. No new dependencies are distributed.
+
+
+## Audit remediation
+
+Use [practical qualification](references/qualification.md) for the targeted
+workflow. FFmpeg 7.0.2 and 9.1 Windows builds were exercised. Native transitions
+normalize frame-rate metadata explicitly before each overlap. The doctor reports
+optional filters, and the local ASS path has no browser or cloud dependency.
+The creative journal supports private, timestamped edit decisions.

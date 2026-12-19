@@ -10,7 +10,7 @@ Confirm audience, deliverable, footage and evidence. Run `python studio.py docto
 
 | Task | Read and run |
 | --- | --- |
-| Select, frame or render shots | Start with the brief and inspect source windows. Use `edit_assist.py` to shortlist by observed brief tags or compile portrait framing. Read [editing decisions](references/editing-decisions.md) when using either helper. Use `studio.py render` for the resulting cut plan and `studio.py hyperframes` for audited motion graphics. Read [production and design](references/production.md) when designing titles, graphics or transitions. |
+| Select, frame or render shots | Start with the brief and inspect source windows. Use `triage.py` for local technical triage and `edit_assist.py` to shortlist by observed brief tags or compile portrait framing. Read [editing decisions](references/editing-decisions.md) when using either helper. Use `studio.py render` for the resulting cut plan and `studio.py hyperframes` for audited motion graphics. Read [production and design](references/production.md) when designing titles, graphics or transitions. |
 | Shape a story, sync music, or finish picture and sound | Read [creative finishing](references/creative-finishing.md). Use `creative_plan.py` for approved beat choices, `creative_titles.py` for editorial motion graphics, and `audio_finish.py` for stems, ducking, and mastering. Use the existing overlap renderer when the plan calls for a motivated dissolve. |
 | Review or match a reference | Read [creative workflows](references/creative.md) for the axes the brief requests. Use `intelligence.py inspect INPUT --cache CACHE.db` for repeatable measurements and `review_render.py INPUT NEW_DIRECTORY --cache CACHE.db` for time-linked frames and WAV. For colour proposals, use the protected-region checks in [editing decisions](references/editing-decisions.md). |
 | Diagnose performance or plan a test | [Growth workflow](references/growth.md). Use authorized exports or read-only reports, and log trial plans and results with `learning.py`. Load the project's approved brand profile only when the task needs it. |
@@ -24,4 +24,4 @@ Confirm audience, deliverable, footage and evidence. Run `python studio.py docto
 - Keep observations, explanations, and experiment results distinct. Preserve unavailable metrics and use comparable windows before interpreting differences.
 - Keep media and credentials local by default. Use trusted input files and trusted composition code. Obtain authorization for private account access, uploads, publishing or purchases. Keep external models and unusual dependencies optional.
 
-For practical briefs and a compact private project record, read [daily use](references/daily-use.md).
+For practical briefs, read [daily use](references/daily-use.md). For local triage, fallback captions, reference pacing or delivery checks, open [practical qualification](references/qualification.md).

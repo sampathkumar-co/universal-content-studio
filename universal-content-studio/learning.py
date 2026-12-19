@@ -8,6 +8,7 @@ import sqlite3
 
 
 FIELDS = {
+    'creative_decision': ('brief_id', 'timestamp_seconds', 'change', 'reason', 'review_status'),
     'observation': ('metric', 'window', 'source'),
     'hypothesis': ('prediction', 'evidence'),
     'experiment_plan': ('variable', 'control', 'variant', 'metric', 'window', 'assignment'),

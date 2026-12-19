@@ -1,4 +1,5 @@
 import os
+import re
 from runtime import executable
 from encoding import CPU, FAILURES, hardware_status, qualify
 
@@ -80,6 +81,28 @@ def segment_filters(clip, start, end, width, height, fps, has_audio, lut_name=No
         video += [f'scale={width}:{height}:force_original_aspect_ratio=decrease:force_divisible_by=2',
                   f'pad={width}:{height}:(ow-iw)/2:(oh-ih)/2']
     video += ['setsar=1', f'fps={fps}']
+    if 'motion' in clip:
+        motion = clip['motion']
+        if not isinstance(motion, dict) or motion.get('type') not in ('push_in','pull_out'):
+            raise ValueError('motion must be push_in or pull_out')
+        if 'protected_region' in clip or clip.get('native_fit'):
+            raise ValueError('Keep protected context and native-fit shots free of digital zoom')
+        def motion_value(name, default, low, high):
+            value = motion.get(name, default)
+            if type(value) not in (float,int) or not low <= value <= high:
+                raise ValueError(f'invalid motion {name}')
+            return value
+        scale_from = motion_value('from',1 if motion['type']=='push_in' else 1.10,1,1.15)
+        scale_to = motion_value('to',1.10 if motion['type']=='push_in' else 1,1,1.15)
+        if (motion['type']=='push_in' and scale_from >= scale_to or
+                motion['type']=='pull_out' and scale_from <= scale_to):
+            raise ValueError('Motion scale direction does not match its type')
+        x, y = (motion_value(key,.5,0,1) for key in ('x','y'))
+        t = f'min(on/{max(1,round(duration*fps)-1)},1)'
+        ease = f'({t})*({t})*(3-2*({t}))'
+        video += [f"zoompan=z='{scale_from}+({scale_to-scale_from})*{ease}':"
+                  f"x='(iw-iw/zoom)*{x}':y='(ih-ih/zoom)*{y}':d=1:s={width}x{height}:fps={fps}",
+                  'setsar=1']
     if (saturation, contrast, brightness) != (1, 1, 0):
         video.append(f'eq=saturation={saturation}:contrast={contrast}:brightness={brightness}')
     audio = ['asetpts=PTS-STARTPTS']
@@ -266,12 +289,23 @@ def hyperframes(project,out,*,runtime=None,fps=None):
         with temporary.open('rb') as source, out.open('xb') as destination:
             shutil.copyfileobj(source, destination)
     return probe(out)
+def media_capabilities():
+    if not executable('ffmpeg'):
+        return {}
+    version = run(['ffmpeg','-version'],timeout=10).stdout.splitlines()[0]
+    listing = run(['ffmpeg','-hide_banner','-filters'],timeout=10).stdout
+    installed = set(re.findall(r'^\s*[TSC.]{3}\s+(\w+)\s',listing,re.M))
+    return {"version":version,"filters":{key:key in installed for key in
+            ('xfade','acrossfade','ass','zoompan','blackdetect','freezedetect','ebur128')}}
+
+
 def main():
     p=argparse.ArgumentParser(); p.add_argument('command',choices=['doctor','probe','render','record','report','hyperframes']); p.add_argument('args',nargs='*'); a=p.parse_args(); x=a.args
     if a.command=='doctor':
         required = {k:executable(k) for k in ('python','ffmpeg','ffprobe')}
         result = {'required': required,
                   'optional': {k:executable(k) for k in ('node','chrome','hyperframes','git')},
+                  'ffmpeg_capabilities': media_capabilities(),
                   'hardware_h264': hardware_status(run) if required['ffmpeg'] else {},
                   'core_ready': bool(required['ffmpeg'] and required['ffprobe'] and sys.version_info >= (3,11))}
     elif a.command=='probe': result=probe(x[0])

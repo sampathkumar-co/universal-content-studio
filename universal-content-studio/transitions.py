@@ -48,17 +48,19 @@ def transition_render(plan, output):
                 raise ValueError("Clip is too short for its requested overlaps")
             durations.append(frames)
             args += local_input(segment)
-            graph += [f"[{i}:v]settb=1/{fps},setpts=N,format=yuv444p[v{i}]",
+            # Some FFmpeg builds clear the advertised frame rate at setpts.
+            # Reassert CFR on every input and join so an xfade receives valid links.
+            graph += [f"[{i}:v]settb=1/{fps},setpts=N,fps={fps},format=yuv444p[v{i}]",
                       f"[{i}:a]aresample=48000,apad,atrim=end_sample={frames*48000//fps},asetpts=N/SR/TB[a{i}]"]
         counter = durations[0]
         video, audio = "v0", "a0"
         for i, (name, frames) in enumerate(zip(names,overlaps), start=1):
             start = (counter-frames)/fps
             if name == "cut":
-                graph += [f"[{video}][v{i}]concat=n=2:v=1:a=0,settb=1/{fps},setpts=N[x{i}]",
+                graph += [f"[{video}][v{i}]concat=n=2:v=1:a=0,settb=1/{fps},setpts=N,fps={fps}[x{i}]",
                           f"[{audio}][a{i}]concat=n=2:v=0:a=1,asetpts=N/SR/TB[m{i}]"]
             else:
-                graph += [f"[{video}][v{i}]xfade=transition={name}:duration={frames/fps:.9f}:offset={start:.9f}[x{i}]",
+                graph += [f"[{video}][v{i}]xfade=transition={name}:duration={frames/fps:.9f}:offset={start:.9f},fps={fps}[x{i}]",
                           f"[{audio}][a{i}]acrossfade=ns={frames*48000//fps}:c1=tri:c2=tri[m{i}]"]
             video, audio = f"x{i}", f"m{i}"
             counter += durations[i]-frames

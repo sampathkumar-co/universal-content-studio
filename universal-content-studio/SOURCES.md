@@ -30,3 +30,12 @@
 | [Indic-Speak](https://github.com/Bodhan-AI/bodhan_genai/tree/8efb044efe68aa5f2138941cee2b5994475cbfa2) | Pending | `src/bodhan_genai/tts/README.md` and sibling inference modules describe a Llama-3.2-3B/SNAC voice backend. Weight license and RAM/VRAM qualification remain separate. |
 | [Indic Tiny TTS Telugu](https://huggingface.co/sulabhkatiyar/indic-tiny-tts-telugu/tree/135ea08dcf0ecae4c6df164598e9cc1d3091fbc4) | Integrated | `indic_tiny_tts/export/onnx_infer.py` and three ONNX graphs run through `telugu_voice.py`. Produced a 24 kHz spoken WAV and timed SRT on CPU. Its learned delivery is calm. Acoustic weights permit commercial use with attribution, and the vocoder is MIT. |
 | [OpenCV](https://github.com/opencv/opencv) | Integrated | The tested headless Python 4.12.0.88 build powers local KLT/RANSAC tracking, GrabCut masks, active crop motion and reference colour measurements. Wheels are optional and external. |
+
+
+### Audit remediation decisions
+
+- OpenKatana revision `3f8237979c52585725fe597894426c18ed1c7347`. Extracted `openkatana/fontcov.py` as `_editing_algorithms/fontcov.py`. Its licence and notice already accompany the protected colour-matching excerpt. The caller verifies a local font and libass shapes the text. No second OpenKatana renderer is loaded.
+- God Mode revision `45b6518b1a221e3564787304555c15adcf602f48`. Reviewed `.agents/skills/ghost-editor/scripts/transitions.py`, `framecheck.py`, `qa.py` and the xfade-easing bundle notices. The standalone renderer adds a separate engine and expression vendor library with mixed notices. The current scope repairs the native CFR link and adds a smaller luma flash check. No code from those three modules or the easing bundle was copied.
+- Video Editing revision `8b633c2d698410e523f95335aa6433766264cc7f`. `skills/analyze-video-editing/scripts/video_analyzer.py` has `scene_changes`, `estimate_motion`, `beat_analysis` and optional OCR. UCS reuses its own cached scene measurements, existing ShotPilot motion and authored accent controls. No new OCR or librosa default was added. The existing MIT mixer extraction remains in use.
+- Cutscene revision `f1b011dd253f25dcd2048ab1198321e6c3de7fa5`. The local review command uses its one-call problem-reporting idea. No Cutscene code or POSIX storage layer is imported.
+- Noto Sans Telugu is an optional external font with a pinned hash and SIL OFL 1.1, documented under practical qualification.
